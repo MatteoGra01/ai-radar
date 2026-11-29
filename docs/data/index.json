@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "headline": "Desktop per agenti in locale, Antigravity e due modelli open che girano sulla RTX 5090",
+   "n_items": 9,
+   "n_models": 2
+  },
+  {
    "date": "2026-11-28",
    "headline": "Inkling 2 Mini a 101 tok/s su GB10 e modelli GGUF con malware su Hugging Face",
    "n_items": 18,
@@ -85,7 +91,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-11-28T14:19:46Z",
+ "updated": "2026-11-29T14:23:26Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -109,23 +115,19 @@
  },
  "status": {
   "sources": {
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-   },
-   "rss:Ollama Blog": {
-    "ok": true,
-    "n": 0
-   },
    "rss:Simon Willison": {
     "ok": true,
     "n": 1
    },
-   "rss:OpenAI News": {
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
+   "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:Hugging Face Blog": {
+   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
@@ -133,11 +135,11 @@
     "ok": true,
     "n": 0
    },
-   "hackernews": {
-    "ok": true,
-    "n": 13
-   },
    "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -145,9 +147,13 @@
     "ok": true,
     "n": 0
    },
+   "hackernews": {
+    "ok": true,
+    "n": 11
+   },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 2
+    "n": 1
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -159,11 +165,11 @@
    },
    "github": {
     "ok": true,
-    "n": 47
+    "n": 45
    },
    "openrouter": {
     "ok": true,
-    "n": 476
+    "n": 475
    },
    "hf_trending": {
     "ok": true,
@@ -183,11 +189,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 214
+    "n": 141
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 315
+    "n": 179
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -199,21 +205,21 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 7
+    "n": 8
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 8,
-   "cost_usd": 0.0088,
+   "calls": 6,
+   "cost_usd": 0.004,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 5,
+    "openrouter/deepseek/deepseek-v4.1-flash": 3,
     "openrouter/anthropic/claude-haiku-5.5": 3
    },
    "log": []
   },
-  "duration_s": 84
+  "duration_s": 73
  },
  "new_model_days": 14,
  "benchmarks_meta": {
