@@ -48,7 +48,7 @@ contexts = [8192, 32768, 131072]
 timezone = "Europe/Rome"
 lookback_hours = 30      # finestra delle notizie per ogni esecuzione giornaliera
 bootstrap_days = 7       # alla prima esecuzione guarda indietro di N giorni
-new_model_days = 14      # un modello è "nuovo" se creato negli ultimi N giorni
+new_model_days = 10      # un modello è "nuovo" se creato negli ultimi N giorni (e solo il primo giorno in cui compare)
 max_items_per_day = 150  # quante notizie tenere nella pagina del giorno
 min_relevance = 3        # sotto questa soglia (0-10) le notizie vengono scartate (solo con LLM)
 

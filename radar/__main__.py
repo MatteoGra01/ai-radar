@@ -6,6 +6,7 @@
   python3 -m radar check <org/modello> # verdetto VRAM per un modello Hugging Face qualsiasi
   python3 -m radar validate            # controllo qualità delle schede (senza LLM): stato repo, duplicati, verdetti
   python3 -m radar deep <id> [<id>…]   # rifà l'analisi approfondita (benchmark, requisiti dichiarati) di alcuni modelli
+  python3 -m radar digest [--date AAAA-MM-GG]  # rifà solo l'editoriale di un giorno già generato (1 chiamata LLM)
 """
 from __future__ import annotations
 
@@ -47,6 +48,9 @@ def main():
     dp = sub.add_parser("deep", help="rifà l'analisi approfondita di alcuni modelli")
     dp.add_argument("ids", nargs="+")
     dp.add_argument("--config", default=str(ROOT / "config.toml"))
+    dg = sub.add_parser("digest", help="rifà solo l'editoriale di un giorno già generato")
+    dg.add_argument("--date", default=None, help="giorno AAAA-MM-GG (default: oggi)")
+    dg.add_argument("--config", default=str(ROOT / "config.toml"))
     s = sub.add_parser("serve", help="anteprima locale del sito")
     s.add_argument("--port", type=int, default=8000)
     c = sub.add_parser("check", help="verdetto VRAM per un repo HF")
@@ -60,6 +64,10 @@ def main():
         from .pipeline import run
         run(ROOT, load_config(Path(args.config)), use_llm=not args.no_llm, bootstrap_days=args.days,
             refresh_deep=args.refresh_deep)
+    elif args.cmd == "digest":
+        from .config import load_config
+        from .pipeline import regenerate_digest
+        regenerate_digest(ROOT, load_config(Path(args.config)), args.date)
     elif args.cmd == "papers":
         if not (args.reclassify or args.overviews):
             raise SystemExit("Usa: python3 -m radar papers --reclassify | --overviews [--limit N]")

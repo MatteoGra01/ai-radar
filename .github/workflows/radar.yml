@@ -23,6 +23,11 @@ on:
         type: boolean
         required: false
         default: false
+      solo_editoriale:
+        description: "Rifà solo l'editoriale di oggi (1 chiamata LLM) senza raccogliere nulla, poi ripubblica il sito"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -58,8 +63,14 @@ jobs:
         with:
           python-version: "3.13"
 
+      - name: Rifai solo l'editoriale
+        if: steps.guard.outputs.skip != 'true' && inputs.solo_editoriale == true
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python -m radar digest
+
       - name: Genera la rassegna
-        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
+        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true && inputs.solo_editoriale != true
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}

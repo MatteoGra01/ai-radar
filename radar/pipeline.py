@@ -421,9 +421,24 @@ def item_out(it: dict) -> dict:
     }
 
 
-def model_line(e: dict, new_cut: str) -> str:
-    fresh = (e.get("released") or e.get("first_seen") or "") >= new_cut
-    parts = [e.get("org", ""), e["kind"], ("NUOVO" if fresh else f"già uscito il {e.get('released') or '?'}")]
+def is_new_model(e: dict, new_cut: str, today: str) -> bool:
+    """Un modello è una novità se è uscito dopo new_cut E non è già stato presentato come novità in un giorno
+    precedente (first_seen = giorno in cui è comparso per la prima volta nel registro): una nuova citazione
+    in una notizia di oggi non lo rende di nuovo "nuovo"."""
+    if (e.get("released") or e.get("first_seen") or "") < new_cut:
+        return False
+    return (e.get("first_seen") or today) >= today
+
+
+def model_line(e: dict, new_cut: str, today: str) -> str:
+    fresh = is_new_model(e, new_cut, today)
+    if fresh:
+        label = "NUOVO"
+    elif (e.get("released") or e.get("first_seen") or "") >= new_cut:
+        label = f"già uscito il {e.get('released') or '?'} e già presentato come novità il {e.get('first_seen')}"
+    else:
+        label = f"già uscito il {e.get('released') or '?'}"
+    parts = [e.get("org", ""), e["kind"], label]
     if e.get("params_b"):
         parts.append(f"{e['params_b']:g}B" + (f" ({e['active_b']:g}B attivi)" if e.get("active_b") else ""))
     if e.get("vram"):
@@ -443,7 +458,7 @@ def make_digest(llm: LLM, cfg: dict, date: str, items: list[dict], models_today:
         return None
     top = sorted(items, key=lambda i: (-i["rel"], -i["engagement"]))[:25]
     news = "\n".join(f"- [rel {i['rel']}] {i['title']} — {i['summary']}" for i in top)
-    mods = "\n".join(model_line(e, new_cut) for e in models_today[:14]) or "(nessuno)"
+    mods = "\n".join(model_line(e, new_cut, date) for e in models_today[:14]) or "(nessuno)"
     paps = "\n".join(f"- [imp {p.get('imp')}] {p.get('title_it') or p['title']} — {p.get('summary_it') or ''}"
                       for p in (papers or [])[:5]) or "(nessuno)"
     sysmsg = system_prompt(cfg, "Scrivi l'apertura della rassegna AI quotidiana per questo lettore: concreta, senza enfasi.")
@@ -457,6 +472,44 @@ def make_digest(llm: LLM, cfg: dict, date: str, items: list[dict], models_today:
         "gpu_note": one_line(str(res.get("gpu_note") or ""), 300),
         "by": llm.last_model,
     }
+
+
+def regenerate_digest(root: Path, cfg: dict, date: str | None = None) -> dict:
+    """Rifà SOLO l'editoriale (1 chiamata LLM) di un giorno già generato, con le regole attuali su cosa è "nuovo",
+    e aggiorna di conseguenza models_new/models_cited e il titolo nell'indice. Non raccoglie nulla e non tocca lo stato."""
+    tz = ZoneInfo(cfg["run"]["timezone"])
+    date = date or datetime.now(timezone.utc).astimezone(tz).date().isoformat()
+    data_dir = root / "docs" / "data"
+    day_path = data_dir / "days" / f"{date}.json"
+    day = load_json(day_path, None)
+    if not day:
+        raise SystemExit(f"Nessuna rassegna per il {date}: {day_path}")
+    reg = M.Registry(data_dir / "models.json")
+    models_today = [reg.models[mid] for mid in dict.fromkeys(reg.canon(x) for x in day.get("models", [])) if mid in reg.models]
+    new_cut = (datetime.fromisoformat(date) - timedelta(days=int(cfg["run"]["new_model_days"]))).date().isoformat()
+
+    pdata = load_json(data_dir / "papers.json", {"papers": {}})
+    deftop = set(pdata.get("default_topics", []))
+    top_papers = sorted((p for p in pdata["papers"].values() if p.get("first_seen") == date
+                         and (not deftop or deftop & set(p.get("topics", [])))), key=lambda p: -p["score"])
+
+    llm = LLM(cfg)
+    digest = make_digest(llm, cfg, date, day.get("items", []), models_today, top_papers, new_cut)
+    log(f"Editoriale {date}: {'rigenerato' if digest else 'NON rigenerato (LLM non disponibile o risposta non valida)'} "
+        f"— chiamate {llm.calls}, spesa ${llm.cost:.4f}")
+    if digest:
+        day["digest"] = digest
+    day["models_new"] = [e["id"] for e in models_today if is_new_model(e, new_cut, date)]
+    day["models_cited"] = [e["id"] for e in models_today if not is_new_model(e, new_cut, date)]
+    save_json(day_path, day)
+    if digest:
+        idx_path = data_dir / "index.json"
+        index = load_json(idx_path, {"days": []})
+        for d in index.get("days", []):
+            if d["date"] == date:
+                d["headline"] = digest.get("headline", d.get("headline", ""))
+        save_json(idx_path, index)
+    return day
 
 
 def local_models(reg: M.Registry) -> list[dict]:
@@ -667,8 +720,8 @@ def run(root: Path, cfg: dict, *, use_llm: bool = True, bootstrap_days: int | No
         "digest": digest,
         "items": out_items,
         "models": [e["id"] for e in models_today],
-        "models_new": [e["id"] for e in models_today if (e.get("released") or e.get("first_seen") or "") >= new_cut],
-        "models_cited": [e["id"] for e in models_today if (e.get("released") or e.get("first_seen") or "") < new_cut],
+        "models_new": [e["id"] for e in models_today if is_new_model(e, new_cut, today)],
+        "models_cited": [e["id"] for e in models_today if not is_new_model(e, new_cut, today)],
         "models_superseded": [{"id": e["id"], "name": e["name"], "newer": e["newer"]} for e in superseded_today],
         "model_tags": predecessors(reg, [e["id"] for e in models_today]),
         "quants_new": quants_new + [q for q in (prev or {}).get("quants_new", []) if q["id"] not in {x["id"] for x in quants_new}],
