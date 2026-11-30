@@ -18,6 +18,11 @@ on:
         type: boolean
         required: false
         default: false
+      solo_deploy:
+        description: "Ripubblica il sito con i dati già nel repository, senza rigenerare la rassegna (per un deploy fallito)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -49,12 +54,12 @@ jobs:
           fi
 
       - uses: actions/setup-python@v7
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
         with:
           python-version: "3.13"
 
       - name: Genera la rassegna
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -63,7 +68,7 @@ jobs:
         run: python -m radar run ${DAYS:+--days "$DAYS"}
 
       - name: Salva dati e stato nel repository
-        if: steps.guard.outputs.skip != 'true'
+        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
         run: |
           git config user.name "ai-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
