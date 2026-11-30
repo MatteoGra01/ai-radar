@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-11-30",
+   "headline": "Rassegna AI del 30 novembre 2026: PocketRL, modelli nuovi e agenti di coding",
+   "n_items": 12,
+   "n_models": 5
+  },
+  {
    "date": "2026-11-29",
    "headline": "Desktop per agenti in locale, Antigravity e due modelli open che girano sulla RTX 5090",
    "n_items": 9,
@@ -91,7 +97,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-11-29T14:23:26Z",
+ "updated": "2026-11-30T09:22:09Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -117,21 +123,21 @@
   "sources": {
    "rss:Simon Willison": {
     "ok": true,
-    "n": 1
+    "n": 2
    },
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   "rss:Interconnects": {
+    "ok": true,
+    "n": 0
    },
    "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:Ollama Blog": {
-    "ok": true,
-    "n": 0
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Interconnects": {
+   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -139,7 +145,7 @@
     "ok": true,
     "n": 0
    },
-   "rss:OpenAI News": {
+   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
@@ -153,7 +159,7 @@
    },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -165,11 +171,11 @@
    },
    "github": {
     "ok": true,
-    "n": 45
+    "n": 65
    },
    "openrouter": {
     "ok": true,
-    "n": 475
+    "n": 472
    },
    "hf_trending": {
     "ok": true,
@@ -189,11 +195,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 141
+    "n": 126
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 179
+    "n": 317
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -205,21 +211,21 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 8
+    "n": 7
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 6,
-   "cost_usd": 0.004,
+   "calls": 42,
+   "cost_usd": 0.0668,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 3,
-    "openrouter/anthropic/claude-haiku-5.5": 3
+    "openrouter/deepseek/deepseek-v4.1-flash": 37,
+    "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 73
+  "duration_s": 151
  },
  "new_model_days": 14,
  "benchmarks_meta": {
