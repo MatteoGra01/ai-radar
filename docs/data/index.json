@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "headline": "Amazon Ergo: MoE da 1,1T open-weight, troppo grande per la RTX 5090",
+   "n_items": 21,
+   "n_models": 6
+  },
+  {
    "date": "2026-12-01",
    "headline": "Nuovi modelli open per la RTX 5090: Granite Docling V2 e Olmicro in primo piano",
    "n_items": 28,
@@ -103,7 +109,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-01T10:53:22Z",
+ "updated": "2026-12-01T23:59:41Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -127,47 +133,39 @@
  },
  "status": {
   "sources": {
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 1
-   },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 1
-   },
-   "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 5
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 0
    },
    "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:Ollama releases": {
+   "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
-   "rss:Interconnects": {
+   "rss:Hugging Face Blog": {
+    "ok": true,
+    "n": 3
+   },
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 5
+   },
+   "rss:OpenAI News": {
     "ok": true,
     "n": 1
+   },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 2
    },
    "rss:NVIDIA Developer": {
     "ok": true,
-    "n": 1
+    "n": 4
    },
-   "rss:Transformers releases": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:vLLM releases": {
+   "rss:Ollama releases": {
     "ok": true,
     "n": 0
    },
@@ -175,13 +173,21 @@
     "ok": true,
     "n": 22
    },
+   "rss:vLLM releases": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Transformers releases": {
+    "ok": true,
+    "n": 1
+   },
    "github": {
     "ok": true,
-    "n": 61
+    "n": 63
    },
    "openrouter": {
     "ok": true,
-    "n": 472
+    "n": 469
    },
    "hf_trending": {
     "ok": true,
@@ -201,15 +207,16 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 165
+    "n": 188
    },
    "papers:arxiv": {
-    "ok": true,
-    "n": 363
+    "ok": false,
+    "n": 0,
+    "error": "alignment: HTTP 403 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22AI%20ali; embalign: HTTP 403 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22embeddin; interp: HTTP 40"
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "embeddings:mteb": {
     "ok": true,
@@ -217,25 +224,25 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 11
+    "n": 12
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 51,
-   "cost_usd": 0.0923,
+   "calls": 20,
+   "cost_usd": 0.036,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 41,
-    "openrouter/anthropic/claude-haiku-5.5": 10
+    "openrouter/deepseek/deepseek-v4.1-flash": 14,
+    "openrouter/anthropic/claude-haiku-5.5": 6
    },
    "log": []
   },
-  "duration_s": 181
+  "duration_s": 108
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-01T00:00:27.753Z",
+  "as_of": "2026-12-01T12:00:28.352Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
