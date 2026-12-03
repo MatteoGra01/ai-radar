@@ -2,9 +2,9 @@
  "days": [
   {
    "date": "2026-12-03",
-   "headline": "Oggi: KV-cache sparse per VRAM limitata, molmoweb2 27B e flint-v1.1 da quantizzare",
+   "headline": "Oggi: KV-cache sparse per VRAM limitata, molmoweb2 27B e Flint v1.1 per la RTX 5090",
    "n_items": 25,
-   "n_models": 13
+   "n_models": 14
   },
   {
    "date": "2026-12-02",
@@ -115,7 +115,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-03T05:15:05Z",
+ "updated": "2026-12-03T09:32:00Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -147,33 +147,37 @@
     "ok": true,
     "n": 0
    },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 3
+   },
+   "rss:Interconnects": {
+    "ok": true,
+    "n": 1
+   },
    "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 4
+    "n": 3
    },
    "rss:Simon Willison": {
     "ok": true,
-    "n": 4
+    "n": 3
    },
    "rss:OpenAI News": {
-    "ok": true,
-    "n": 7
-   },
-   "rss:Interconnects": {
-    "ok": true,
-    "n": 1
-   },
-   "rss:NVIDIA Developer": {
     "ok": true,
     "n": 3
    },
    "rss:Ollama releases": {
     "ok": true,
     "n": 1
+   },
+   "hackernews": {
+    "ok": true,
+    "n": 19
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -183,13 +187,9 @@
     "ok": true,
     "n": 1
    },
-   "hackernews": {
-    "ok": true,
-    "n": 17
-   },
    "github": {
     "ok": true,
-    "n": 52
+    "n": 51
    },
    "openrouter": {
     "ok": true,
@@ -213,11 +213,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 277
+    "n": 301
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 370
+    "n": 368
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -234,16 +234,16 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 47,
-   "cost_usd": 0.07,
+   "calls": 14,
+   "cost_usd": 0.0228,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 35,
-    "openrouter/anthropic/claude-haiku-5.5": 12
+    "openrouter/deepseek/deepseek-v4.1-flash": 12,
+    "openrouter/anthropic/claude-haiku-5.5": 2
    },
    "log": []
   },
-  "duration_s": 171
+  "duration_s": 129
  },
  "new_model_days": 10,
  "benchmarks_meta": {
