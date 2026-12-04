@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "headline": "Qwen4-35B-A3B su Ollama e le nuove release per la RTX 5090",
+   "n_items": 28,
+   "n_models": 8
+  },
+  {
    "date": "2026-12-03",
    "headline": "Oggi: KV-cache sparse per VRAM limitata, molmoweb2 27B e Flint v1.1 per la RTX 5090",
    "n_items": 25,
@@ -115,7 +121,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-03T09:32:00Z",
+ "updated": "2026-12-04T06:04:18Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -139,57 +145,57 @@
  },
  "status": {
   "sources": {
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-   },
-   "rss:Ollama Blog": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:NVIDIA Developer": {
-    "ok": true,
-    "n": 3
-   },
    "rss:Interconnects": {
     "ok": true,
-    "n": 1
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
     "n": 0
-   },
-   "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 3
    },
    "rss:Simon Willison": {
     "ok": true,
     "n": 3
    },
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
+   "rss:Hugging Face Blog": {
+    "ok": true,
+    "n": 3
+   },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Ollama Blog": {
+    "ok": true,
+    "n": 0
+   },
    "rss:OpenAI News": {
     "ok": true,
     "n": 3
    },
-   "rss:Ollama releases": {
+   "rss:NVIDIA Developer": {
     "ok": true,
-    "n": 1
+    "n": 3
    },
    "hackernews": {
     "ok": true,
-    "n": 19
+    "n": 18
    },
-   "rss:vLLM releases": {
+   "rss:Ollama releases": {
     "ok": true,
-    "n": 0
+    "n": 5
    },
    "rss:Transformers releases": {
     "ok": true,
     "n": 1
    },
+   "rss:vLLM releases": {
+    "ok": true,
+    "n": 0
+   },
    "github": {
     "ok": true,
-    "n": 51
+    "n": 47
    },
    "openrouter": {
     "ok": true,
@@ -205,7 +211,7 @@
    },
    "benchmarks:artificial-analysis": {
     "ok": true,
-    "n": 259
+    "n": 260
    },
    "benchmarks:openrouter": {
     "ok": true,
@@ -213,15 +219,15 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 301
+    "n": 352
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 368
+    "n": 380
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 0
+    "n": 2
    },
    "embeddings:mteb": {
     "ok": true,
@@ -234,25 +240,25 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 14,
-   "cost_usd": 0.0228,
+   "calls": 42,
+   "cost_usd": 0.0638,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 12,
-    "openrouter/anthropic/claude-haiku-5.5": 2
+    "openrouter/deepseek/deepseek-v4.1-flash": 36,
+    "openrouter/anthropic/claude-haiku-5.5": 6
    },
    "log": []
   },
-  "duration_s": 129
+  "duration_s": 140
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-03T00:00:30.161Z",
+  "as_of": "2026-12-03T20:35:58.980Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
   "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
-  "model_count": 259,
+  "model_count": 260,
   "task_type": null
  },
  "site": {
