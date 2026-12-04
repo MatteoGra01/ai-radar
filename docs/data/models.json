@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:06:38Z",
+ "updated": "2026-12-04T13:59:12Z",
  "models": {
   "inclusionAI/Ling-3.2-flash": {
    "id": "inclusionAI/Ling-3.2-flash",
@@ -6289,7 +6289,7 @@
     "slug": "qwen/qwen3.8-27b-20260814"
    },
    "or_evals": {
-    "gpqa_diamond": 82.2,
+    "gpqa_diamond": 82.0,
     "tau_bench_verified_airline": 76.7
    }
   },
@@ -9103,7 +9103,7 @@
     "slug": "anthropic/claude-fable-5.1-20260831"
    },
    "or_evals": {
-    "gpqa_diamond": 89.9,
+    "gpqa_diamond": 89.7,
     "tau_bench_verified_airline": 79.2
    }
   },
@@ -9145,7 +9145,7 @@
     "slug": "anthropic/claude-opus-5-20260723"
    },
    "or_evals": {
-    "gpqa_diamond": 88.7,
+    "gpqa_diamond": 88.8,
     "tau_bench_verified_airline": 77.8
    }
   },
@@ -11251,7 +11251,7 @@
     "slug": "z-ai/glm-5.3-flash-20260826"
    },
    "or_evals": {
-    "gpqa_diamond": 84.0,
+    "gpqa_diamond": 83.4,
     "tau_bench_verified_airline": 70.0
    }
   },
@@ -13209,7 +13209,7 @@
     "slug": "moonshotai/kimi-k3-20260715"
    },
    "or_evals": {
-    "gpqa_diamond": 92.3,
+    "gpqa_diamond": 92.4,
     "tau_bench_verified_airline": 74.9
    }
   },
@@ -14025,7 +14025,7 @@
     "slug": "thinkingmachines/inkling-20260715"
    },
    "or_evals": {
-    "gpqa_diamond": 83.2,
+    "gpqa_diamond": 83.6,
     "tau_bench_verified_airline": 66.9
    }
   },
@@ -14329,7 +14329,7 @@
     "slug": "anthropic/claude-4.5-haiku-20251001"
    },
    "or_evals": {
-    "gpqa_diamond": 73.3,
+    "gpqa_diamond": 73.4,
     "tau_bench_verified_airline": 66.1
    }
   },
@@ -14576,7 +14576,7 @@
     "slug": "meta/muse-glimmer-30b-20260810"
    },
    "or_evals": {
-    "gpqa_diamond": 81.2,
+    "gpqa_diamond": 81.0,
     "tau_bench_verified_airline": 76.7
    }
   },
@@ -15077,7 +15077,7 @@
     "slug": "nvidia/nemotron-3.5-lightning-20260807"
    },
    "or_evals": {
-    "gpqa_diamond": 70.7,
+    "gpqa_diamond": 70.9,
     "tau_bench_verified_airline": 65.6
    }
   },
@@ -16965,7 +16965,7 @@
    },
    "newer_checked": "2026-12-01",
    "or_evals": {
-    "gpqa_diamond": 89.7,
+    "gpqa_diamond": 89.8,
     "tau_bench_verified_airline": 76.3
    }
   },
@@ -17281,7 +17281,7 @@
     "slug": "qwen/qwen3.8-2.4t-a95b-20260812"
    },
    "or_evals": {
-    "gpqa_diamond": 87.8,
+    "gpqa_diamond": 87.9,
     "tau_bench_verified_airline": 74.6
    }
   },
@@ -17316,7 +17316,7 @@
    },
    "newer_checked": "2026-12-01",
    "or_evals": {
-    "gpqa_diamond": 86.1,
+    "gpqa_diamond": 87.2,
     "tau_bench_verified_airline": 74.2
    }
   },
@@ -17711,7 +17711,7 @@
     "slug": "deepseek/deepseek-v4-flash-20260731"
    },
    "or_evals": {
-    "gpqa_diamond": 87.9,
+    "gpqa_diamond": 88.1,
     "tau_bench_verified_airline": 75.0
    }
   },
@@ -17984,7 +17984,7 @@
     "slug": "z-ai/glm-5.2-20260616"
    },
    "or_evals": {
-    "gpqa_diamond": 85.1,
+    "gpqa_diamond": 84.9,
     "tau_bench_verified_airline": 70.2
    }
   },
@@ -18303,7 +18303,7 @@
    "gated": false,
    "hf_checked": "2026-12-01",
    "or_evals": {
-    "gpqa_diamond": 88.1,
+    "gpqa_diamond": 87.9,
     "tau_bench_verified_airline": 75.0
    }
   },
@@ -18345,7 +18345,7 @@
     "slug": "anthropic/claude-4.6-sonnet-20260217"
    },
    "or_evals": {
-    "gpqa_diamond": 75.9,
+    "gpqa_diamond": 78.6,
     "tau_bench_verified_airline": 73.7
    }
   },
@@ -18844,7 +18844,7 @@
     "slug": "moonshotai/kimi-k2.7-code-20260612"
    },
    "or_evals": {
-    "gpqa_diamond": 87.1,
+    "gpqa_diamond": 87.3,
     "tau_bench_verified_airline": 74.2
    }
   },
@@ -19075,7 +19075,7 @@
     "slug": "xiaomi/mimo-v2.5-pro-20260422"
    },
    "or_evals": {
-    "gpqa_diamond": 82.1,
+    "gpqa_diamond": 81.4,
     "tau_bench_verified_airline": 73.6
    }
   },
@@ -21038,7 +21038,7 @@
     "slug": "anthropic/claude-4.5-sonnet-20250929"
    },
    "or_evals": {
-    "gpqa_diamond": 81.3,
+    "gpqa_diamond": 81.5,
     "tau_bench_verified_airline": 72.7
    }
   },
@@ -22466,7 +22466,7 @@
     "slug": "qwen/qwen3.5-122b-a10b-20260224"
    },
    "or_evals": {
-    "gpqa_diamond": 85.1,
+    "gpqa_diamond": 85.3,
     "tau_bench_verified_airline": 77.9
    }
   },
@@ -29945,7 +29945,7 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3183,
+    "likes": 3184,
     "downloads": 216903,
     "trending": null
    },
@@ -32697,7 +32697,7 @@
     "slug": "anthropic/claude-4.6-opus-20260205"
    },
    "or_evals": {
-    "gpqa_diamond": 87.0,
+    "gpqa_diamond": 87.1,
     "tau_bench_verified_airline": 74.3
    }
   },
@@ -32739,7 +32739,7 @@
     "slug": "anthropic/claude-4.5-opus-20251124"
    },
    "or_evals": {
-    "gpqa_diamond": 86.4,
+    "gpqa_diamond": 86.3,
     "tau_bench_verified_airline": 75.8
    }
   },
@@ -35234,7 +35234,7 @@
     "slug": "qwen/qwen3-vl-30b-a3b-instruct"
    },
    "or_evals": {
-    "gpqa_diamond": 64.8,
+    "gpqa_diamond": 65.1,
     "tau_bench_verified_airline": 36.0
    }
   },
@@ -37499,8 +37499,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3147,
-    "downloads": 607488,
+    "likes": 3149,
+    "downloads": 610675,
     "trending": null
    },
    "score": 12.65,
@@ -37511,42 +37511,42 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 196016
-    },
-    {
-     "id": "unsloth/Llama-3.2-3B-Instruct-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 119786
+     "downloads": 192758
     },
     {
      "id": "lmstudio-community/Llama-3.2-3B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 111882
+     "downloads": 114448
+    },
+    {
+     "id": "unsloth/Llama-3.2-3B-Instruct-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 112612
     },
     {
      "id": "RedHatAI/Llama-3.2-3B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 2328
+     "downloads": 2210
     },
     {
      "id": "RedHatAI/Llama-3.2-3B-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1518
+     "downloads": 1497
     },
     {
      "id": "fbaldassarri/meta-llama_Llama-3.2-3B-Instruct-auto_round-int4-gs128-asym",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 358
+     "downloads": 360
     },
     {
      "id": "unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit",
@@ -37882,8 +37882,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 8247,
-    "downloads": 3705693,
+    "likes": 8251,
+    "downloads": 3682503,
     "trending": null
    },
    "links": {
@@ -38004,21 +38004,21 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 396386
+     "downloads": 396675
     },
     {
      "id": "MaziyarPanahi/Meta-Llama-3.1-8B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 92215
+     "downloads": 92871
     },
     {
      "id": "lmstudio-community/Meta-Llama-3.1-8B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 35431
+     "downloads": 35742
     },
     {
      "id": "GaleneAI/llama-3.1-nemoguard-8b-content-safety-merged-NVFP4",
@@ -38039,21 +38039,21 @@
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 66381
+     "downloads": 66947
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 13458
+     "downloads": 13524
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 10667
+     "downloads": 10599
     },
     {
      "id": "mlx-community/Llama-3.1-8B-Instruct-4bit",
@@ -38067,7 +38067,7 @@
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 51019
+     "downloads": 51898
     }
    ],
    "first_seen": "2026-11-15",
@@ -62574,9 +62574,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 374,
+    "likes": 381,
     "downloads": 2443,
-    "trending": 216,
+    "trending": 200,
     "trend_rank": 26,
     "watched_org": true
    },
@@ -65106,9 +65106,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 158,
+    "likes": 162,
     "downloads": 9270,
-    "trending": 50,
+    "trending": 43,
     "trend_rank": 53
    },
    "links": {
@@ -65246,7 +65246,7 @@
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.98,
+   "score": 6.99,
    "newer": null,
    "newer_checked": "2026-11-28",
    "deep": {
@@ -66710,8 +66710,17 @@
     "openrouter": "https://openrouter.ai/~google/gemini-neon-latest"
    },
    "first_seen": "2026-12-01",
-   "mentions": [],
-   "score": 3.5,
+   "mentions": [
+    {
+     "item": "4e7576e2fca5",
+     "rel": 5,
+     "date": "2026-11-28",
+     "title": "declaude: scanner forense per override silenziosi e regole piantate da Claude",
+     "url": "https://github.com/tornikeo/declaude",
+     "source": "GitHub"
+    }
+   ],
+   "score": 7.5,
    "newer": null,
    "newer_checked": "2026-12-01",
    "updated": "2026-12-01"
@@ -66814,9 +66823,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1633,
+    "likes": 1712,
     "downloads": 20060,
-    "trending": 1374,
+    "trending": 1443,
     "trend_rank": 8,
     "watched_org": true
    },
@@ -66966,7 +66975,7 @@
    "first_seen": "2026-12-01",
    "mentions": [],
    "hf_checked": "2026-12-01",
-   "score": 10.39,
+   "score": 10.41,
    "newer": null,
    "newer_checked": "2026-12-01",
    "deep": {
@@ -67235,9 +67244,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 335,
+    "likes": 339,
     "downloads": 0,
-    "trending": 258,
+    "trending": 262,
     "trend_rank": 18
    },
    "links": {
@@ -67252,7 +67261,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 5.27,
+   "score": 5.28,
    "newer": null,
    "newer_checked": "2026-12-01",
    "deep": {
@@ -67345,9 +67354,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 163,
+    "likes": 164,
     "downloads": 998,
-    "trending": 52,
+    "trending": 52.5,
     "trend_rank": 35
    },
    "links": {
@@ -67362,7 +67371,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 4.99,
+   "score": 5.0,
    "newer": null,
    "newer_checked": "2026-12-01",
    "deep": {
@@ -68845,9 +68854,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 131,
+    "likes": 133,
     "downloads": 2097,
-    "trending": 35.5,
+    "trending": 36.5,
     "trend_rank": 92
    },
    "links": {
@@ -69887,7 +69896,14 @@
    "score": 5.0,
    "newer": null,
    "newer_checked": "2026-12-02",
-   "updated": "2026-12-02"
+   "updated": "2026-12-02",
+   "aa": {
+    "intelligence": 42,
+    "coding": null,
+    "agentic": null,
+    "variant": "Max",
+    "slug": "z-ai/glm-5.4-20261202"
+   }
   },
   "PramaLLC/BEN3": {
    "id": "PramaLLC/BEN3",
@@ -69906,9 +69922,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 204,
+    "likes": 207,
     "downloads": 736,
-    "trending": 67.5,
+    "trending": 69,
     "trend_rank": 61
    },
    "links": {
@@ -69931,7 +69947,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 5.08,
+   "score": 5.09,
    "newer": null,
    "newer_checked": "2026-12-02",
    "deep": {
@@ -70279,9 +70295,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 124,
+    "likes": 133,
     "downloads": 217,
-    "trending": 88,
+    "trending": 97,
     "watched_org": true
    },
    "links": {
@@ -70410,7 +70426,7 @@
    "first_seen": "2026-12-02",
    "mentions": [],
    "hf_checked": "2026-12-02",
-   "score": 8.39,
+   "score": 8.41,
    "newer": null,
    "newer_checked": "2026-12-02",
    "deep": {
@@ -70549,9 +70565,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 144,
+    "likes": 153,
     "downloads": 693,
-    "trending": 112,
+    "trending": 120,
     "trend_rank": 56
    },
    "vram": {
@@ -70696,7 +70712,7 @@
    ],
    "quants_checked": "2026-12-03",
    "hf_checked": "2026-12-03",
-   "score": 7.95,
+   "score": 7.97,
    "newer": null,
    "newer_checked": "2026-12-03",
    "deep": {
@@ -70789,9 +70805,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 115,
+    "likes": 117,
     "downloads": 1060,
-    "trending": 85,
+    "trending": 87,
     "trend_rank": 65
    },
    "links": {
@@ -71510,9 +71526,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 47,
+    "likes": 50,
     "downloads": 1941,
-    "trending": 44,
+    "trending": 46,
     "trend_rank": 99
    },
    "links": {
@@ -71632,7 +71648,7 @@
    "first_seen": "2026-12-03",
    "mentions": [],
    "hf_checked": "2026-12-03",
-   "score": 7.51,
+   "score": 7.54,
    "newer": null,
    "newer_checked": "2026-12-03",
    "deep": {
@@ -72950,7 +72966,7 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 14,
+    "likes": 15,
     "downloads": 109,
     "trending": null,
     "watched_org": true
@@ -73075,7 +73091,7 @@
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.56,
+   "score": 6.58,
    "newer": null,
    "newer_checked": "2026-12-03",
    "deep": {
@@ -73260,9 +73276,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1637,
+    "likes": 3222,
     "downloads": 12,
-    "trending": 1523,
+    "trending": 2980,
     "trend_rank": 2,
     "watched_org": true
    },
@@ -73487,7 +73503,7 @@
     }
    ],
    "hf_checked": "2026-12-04",
-   "score": 17.39,
+   "score": 17.66,
    "newer": null,
    "newer_checked": "2026-12-04",
    "deep": {
@@ -73522,9 +73538,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 148,
+    "likes": 200,
     "downloads": 1,
-    "trending": 137,
+    "trending": 182,
     "trend_rank": 29,
     "watched_org": true
    },
@@ -73694,7 +73710,7 @@
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 16.66,
+   "score": 16.77,
    "newer": null,
    "newer_checked": "2026-12-04",
    "deep": {
@@ -73734,9 +73750,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 94,
+    "likes": 128,
     "downloads": 10,
-    "trending": 86,
+    "trending": 114,
     "trend_rank": 36,
     "watched_org": true
    },
@@ -73896,7 +73912,7 @@
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 9.28,
+   "score": 9.4,
    "newer": null,
    "newer_checked": "2026-12-04",
    "updated": "2026-12-04"
@@ -74395,6 +74411,407 @@
     "local_tips": "",
     "hw_claims": "Supporto in Ollama solo su Apple silicon in questa release; nessun requisito di VRAM, RAM o velocità misurata dichiarato nel testo",
     "source": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "date": "2026-12-04",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-04"
+  },
+  "FunAudioLLM/Qwen-Audio-3.1-Jev": {
+   "id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+   "name": "Qwen-Audio-3.1-Jev",
+   "org": "FunAudioLLM",
+   "kind": "open",
+   "released": "2026-11-30",
+   "hf_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+   "pipeline": "feature-extraction",
+   "license": "cc-by-nc-sa-4.0",
+   "gated": false,
+   "params_b": 34.84,
+   "params_source": "safetensors",
+   "active_b": 3.6,
+   "context": 32768,
+   "arch": {
+    "layers": 40,
+    "hidden": 2048,
+    "heads": 16,
+    "kv_heads": 2,
+    "head_dim": 256,
+    "full_layers": 10,
+    "sliding_layers": 0,
+    "window": null,
+    "linear_layers": 30,
+    "linear_state_bytes": 2097152,
+    "mla_dim": null,
+    "experts": 256,
+    "experts_active": 8,
+    "moe_inter": 512,
+    "dense_layers": 0,
+    "inter": null,
+    "vocab": 248576,
+    "tied": false,
+    "max_ctx": 32768
+   },
+   "weights_available": true,
+   "signals": {
+    "likes": 38,
+    "downloads": 440,
+    "trending": 35,
+    "trend_rank": 99
+   },
+   "links": {
+    "hf": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev"
+   },
+   "vram": {
+    "level": "ok",
+    "mode": "quant",
+    "label": "NVFP4",
+    "text": "Serve quantizzazione (in BF16 i pesi sono ~65 GB). NVFP4 (formato nativo della RTX 5090): 18.3 GB di pesi · GGUF Q6_K: 26.6 GB di pesi — nessun checkpoint NVFP4 pubblicato: va convertito (es. NVIDIA ModelOpt o llm-compressor)",
+    "best_quant": "NVFP4",
+    "quantized": true,
+    "native_best": "NVFP4",
+    "gguf_best": "Q6_K",
+    "tight": null,
+    "native_gb": 64.9,
+    "ref_ctx": 32768,
+    "tok_s": null,
+    "kv_known": true,
+    "is_moe": true,
+    "offload": null,
+    "options": [
+     {
+      "q": "BF16",
+      "native": false,
+      "gb": 67.6,
+      "fits": false,
+      "comfy": false,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q8_0",
+      "native": false,
+      "gb": 36.6,
+      "fits": false,
+      "comfy": false,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q6_K",
+      "native": false,
+      "gb": 28.6,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "Q5_K_M",
+      "native": false,
+      "gb": 25.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "Q4_K_M",
+      "native": false,
+      "gb": 21.5,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "IQ4_XS",
+      "native": false,
+      "gb": 19.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "Q3_K_M",
+      "native": false,
+      "gb": 17.7,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "IQ2_M",
+      "native": false,
+      "gb": 12.7,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     },
+     {
+      "q": "FP8",
+      "native": true,
+      "gb": 35.6,
+      "fits": false,
+      "comfy": false,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "NVFP4",
+      "native": true,
+      "gb": 20.1,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 32768,
+      "tok_s": null
+     }
+    ],
+    "native_ready": null
+   },
+   "quants": [
+    {
+     "id": "MarcoGiacobbe99/Qwen-Audio-3.1-Jev-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 1519
+    }
+   ],
+   "quants_checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "mentions": [],
+   "hf_checked": "2026-12-04",
+   "score": 7.43,
+   "newer": null,
+   "newer_checked": "2026-12-04",
+   "deep": {
+    "tldr": "Qwen-Audio-3.1-Jev è un modello di decisione audio di FunAudioLLM: dato un audio e una domanda in linguaggio naturale, produce decisioni strutturate tramite tre interfacce (Choice, Noul, Score) invece di generare testo. Combina un encoder audio con un backbone MoE Qwen3.5-35B-A3B e teste di decisione dedicate. È adatto a classificazione, verifica di proposizioni e valutazione ordinale di attributi audio (es. qualità del parlato), non alla generazione di risposte testuali.",
+    "features": [
+     "Tre interfacce di decisione: Choice (selezione tra fino a 64 candidati con probabilità), Noul (probabilità 0–1 che una proposizione sull'audio sia vera), Score (probabilità per livelli ordinati fino a 10, con valore atteso e punteggio mappato opzionale)",
+     "Architettura: encoder audio + backbone linguistico Qwen3.5-35B-A3B (MoE) + teste di decisione dedicate",
+     "Inferenza su audio completo; non genera risposte testuali",
+     "Varianti: Qwen-Audio-3.1-Jev-Tiny per l'interfaccia in streaming",
+     "Accesso tramite SDK/CLI del repository di inferenza o tramite AutoModel di Hugging Face con trust_remote_code=True",
+     "Licenza CC BY-NC-SA 4.0 sui pesi"
+    ],
+    "benchmarks": [],
+    "params": "35B totali / 3.6B attivi (ricavati dal nome del backbone Qwen3.5-35B-A3B e dai dati noti forniti; il testo non riporta…",
+    "context": "",
+    "availability": "Pesi aperti su Hugging Face (FunAudioLLM/Qwen-Audio-3.1-Jev), repository di inferenza su GitHub (QwenAudio/Qwen-Audio-Jev), pagina progetto con demo e report tecnico arXiv 2610.21614. Licenza CC BY-NC-SA 4.0 (uso non commerciale). Nessuna API o prezzo dichiarati.",
+    "local_tips": "Impostare CUDA_VISIBLE_DEVICES per selezionare una GPU con memoria sufficiente per modello e audio; ambiente di riferimento Linux, Python 3.10–3.12, Transformers 5.3.0, PyTorch e TorchAudio con build CUDA corrispondenti, FFmpeg. Per inferenza diretta con AutoModel usare dtype=torch.bfloat16, device_map su cuda:0, model.eval() e torch.inference_mode(). Nessuna quantizzazione ufficiale citata.",
+    "hw_claims": "",
+    "source": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+    "date": "2026-12-04",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-04"
+  },
+  "black-forest-labs/flung-8b": {
+   "id": "black-forest-labs/flung-8b",
+   "name": "flung-8b",
+   "org": "black-forest-labs",
+   "kind": "open",
+   "released": "2026-12-04",
+   "hf_id": "black-forest-labs/flung-8b",
+   "pipeline": "text-generation",
+   "license": "cc-by-nc-4.0",
+   "gated": false,
+   "params_b": 9.03,
+   "params_source": "safetensors",
+   "active_b": null,
+   "context": null,
+   "arch": null,
+   "weights_available": true,
+   "signals": {
+    "likes": 9,
+    "downloads": 0,
+    "trending": null,
+    "watched_org": true
+   },
+   "links": {
+    "hf": "https://huggingface.co/black-forest-labs/flung-8b"
+   },
+   "vram": {
+    "level": "ok",
+    "mode": "bf16",
+    "label": "BF16 nativo",
+    "text": "Gira su RTX 5090 senza quantizzare (BF16), 16.8 GB di pesi, contesto non stimabile",
+    "best_quant": "BF16",
+    "quantized": false,
+    "native_best": "FP8",
+    "gguf_best": "BF16",
+    "tight": null,
+    "native_gb": 16.8,
+    "ref_ctx": 32768,
+    "tok_s": 69,
+    "kv_known": false,
+    "is_moe": false,
+    "offload": null,
+    "options": [
+     {
+      "q": "BF16",
+      "native": false,
+      "gb": 17.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 69
+     },
+     {
+      "q": "Q8_0",
+      "native": false,
+      "gb": 9.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 131
+     },
+     {
+      "q": "Q6_K",
+      "native": false,
+      "gb": 7.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 169
+     },
+     {
+      "q": "Q5_K_M",
+      "native": false,
+      "gb": 6.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 195
+     },
+     {
+      "q": "Q4_K_M",
+      "native": false,
+      "gb": 6.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 229
+     },
+     {
+      "q": "IQ4_XS",
+      "native": false,
+      "gb": 5.3,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 261
+     },
+     {
+      "q": "Q3_K_M",
+      "native": false,
+      "gb": 4.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 284
+     },
+     {
+      "q": "IQ2_M",
+      "native": false,
+      "gb": 3.6,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 412
+     },
+     {
+      "q": "FP8",
+      "native": true,
+      "gb": 9.6,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 135
+     },
+     {
+      "q": "NVFP4",
+      "native": true,
+      "gb": 5.5,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": 247
+     }
+    ]
+   },
+   "quants": [],
+   "quants_checked": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "mentions": [],
+   "hf_checked": "2026-12-04",
+   "checks": [
+    "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
+   ],
+   "score": 7.4,
+   "newer": null,
+   "newer_checked": "2026-12-04",
+   "deep": {
+    "tldr": "FLUNG 8B è un modello linguistico a flusso (flow model) di Black Forest Labs, che porta al testo l'approccio dei modelli FLUX: invece di generare un token alla volta, disegna blocchi di 128 token come rumore e li raffina in parallelo, decodificando fino a 6,5 token per passo forward. È rilasciato come artefatto di ricerca con licenza CC BY-NC 4.0, quindi adatto a ricerca non commerciale su generazione non autoregressiva e non alla produzione.",
+    "features": [
+     "Architettura: transformer a flusso con 7,9B parametri non-embedding (9,0B includendo gli embedding), addestrato da zero con variational flow matching su circa 1T token di dati open-source",
+     "Decodifica parallela: 4,8 token per forward pass con il sampler di default e 6,5 a 32 step con early stop, entro 2 punti dal denoising completo a 64 step su ogni benchmark riportato",
+     "Post-training per chat: SFT su 4,7B token, distillazione (guidance e flow-map step distillation) e preference tuning con DPO offline e GRPO online",
+     "Funziona su una singola GPU secondo il testo, con esempio d'uso tramite transformers (torch, transformers 4.57.6, bfloat16, generate_chat)",
+     "Licenza: pesi e codice CC BY-NC 4.0, tokenizer Qwen3 sotto Apache 2.0; esplicitamente non destinato a uso commerciale o deployment in produzione",
+     "Limiti dichiarati: addestrato prevalentemente su testo e codice inglese, altre lingue non valutate"
+    ],
+    "benchmarks": [
+     {
+      "name": "GSM8K",
+      "score": "88,9 (64 step, senza ES);…",
+      "vs": []
+     },
+     {
+      "name": "MATH",
+      "score": "51,0 (64 step); 50,5 con…",
+      "vs": []
+     },
+     {
+      "name": "HumanEval",
+      "score": "70,7 (64 step + ES default) o…",
+      "vs": []
+     },
+     {
+      "name": "HumanEval+",
+      "score": "65,7 (64 step + ES default) o…",
+      "vs": []
+     },
+     {
+      "name": "MBPP",
+      "score": "60,8 (64 step + ES default) o…",
+      "vs": []
+     },
+     {
+      "name": "MBPP+",
+      "score": "56,5 (64 step + ES default) o…",
+      "vs": []
+     },
+     {
+      "name": "IFEval",
+      "score": "76,0 (64 step + ES default) o…",
+      "vs": []
+     },
+     {
+      "name": "MT-Bench",
+      "score": "5,68 (64 step + ES default) o…",
+      "vs": []
+     }
+    ],
+    "params": "7,9B non-embedding / 9,0B incluso embedding",
+    "context": "",
+    "availability": "Pesi aperti su Hugging Face (black-forest-labs/flung-8b) per ricerca non commerciale sotto CC BY-NC 4.0; codice tramite trust_remote_code; articolo arXiv 2612.06003. Nessuna API o prezzo dichiarato.",
+    "local_tips": "Esempio d'uso con AutoModel/AutoTokenizer, dtype bfloat16 su 'cuda'; generate_chat con default 64 step per blocco da 128 token ed early stop n=4; per velocità si può usare steps=32, stable_stop=0, max_new_tokens=512, seed sovrascrivibili per chiamata; sampler dei benchmark: temperatura 0,3, top-p 0,9. Nessuna quantizzazione ufficiale o supporto a llama.cpp/Ollama/vLLM/LM Studio dichiarato.",
+    "hw_claims": "Il testo dichiara solo che il modello 'runs on a single GPU', senza indicare GPU specifica, VRAM, RAM, offload o velocità misurate in token/s; è citato il dtype bfloat16 e la versione di transformers 4.57.6.",
+    "source": "https://huggingface.co/black-forest-labs/flung-8b",
     "date": "2026-12-04",
     "by": "anthropic/claude-haiku-5.5"
    },
