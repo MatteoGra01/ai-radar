@@ -127,10 +127,15 @@ state/seen.json   notizie già viste (evita duplicati tra un giorno e l'altro)
 - Se una fonte non risponde la rassegna prosegue lo stesso; lo stato delle fonti è nel footer del sito.
 - GitHub non garantisce l'orario dei workflow pianificati (possono slittare anche di un'ora o saltare): per questo
   oltre all'orario principale (06:23 in inverno) ci sono due riserve (07:47 e 10:17), che non fanno nulla se la
-  rassegna del giorno esiste già. Puoi sempre lanciarla a mano da *Actions → Run workflow*.
+  rassegna del giorno esiste già e il sito la mostra. Puoi sempre lanciarla a mano da *Actions → Run workflow*.
   Sui repo nuovi i cron di GitHub possono saltare per giorni interi: per un avvio affidabile un pianificatore esterno
   può lanciare il workflow (`workflow_dispatch`) con `automatico=true`, che come le riserve non fa nulla se la
-  rassegna del giorno esiste già.
+  rassegna del giorno esiste già e il sito la mostra.
+- Se la rassegna è stata salvata ma il deploy su Pages è fallito (a volte GitHub risponde «No artifacts named
+  github-pages» subito dopo l'upload), il deploy viene ritentato fino a 3 volte nella stessa esecuzione (attese di
+  30 e 90 secondi). Se fallisce comunque, la prima riserva o esecuzione `automatico=true` successiva si accorge che il
+  sito pubblicato è indietro (confronta il giorno più recente di `data/index.json`) e ripubblica solo il sito, senza
+  rigenerare la rassegna né chiamare l'LLM. Lo stesso a mano con l'input `solo_deploy`.
 - GitHub sospende i workflow pianificati dei repo senza attività per 60 giorni: i commit giornalieri del bot
   contano come attività, ma se vedi il workflow disattivato basta riattivarlo da *Actions*.
 - I benchmark sono quelli **dichiarati** nelle fonti (estratti dall'LLM con l'istruzione di non inventare):

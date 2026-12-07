@@ -2,7 +2,8 @@ name: AI Radar giornaliero
 
 on:
   # GitHub non garantisce l'orario dei cron (possono slittare o saltare): oltre all'orario principale ci sono
-  # due riserve, che non fanno nulla se la rassegna del giorno esiste già.
+  # due riserve, che non fanno nulla se la rassegna del giorno esiste già e il sito la mostra; se la rassegna
+  # esiste ma il sito è rimasto indietro (deploy fallito) ripubblicano soltanto il sito.
   schedule:
     - cron: "23 5 * * *"   # 05:23 UTC = 06:23 in inverno, 07:23 in estate
     - cron: "47 6 * * *"   # riserva
@@ -14,7 +15,7 @@ on:
         required: false
         default: ""
       automatico:
-        description: "Avvio da pianificatore esterno: non fa nulla se la rassegna di oggi esiste già"
+        description: "Avvio da pianificatore esterno: non fa nulla se la rassegna di oggi esiste già e il sito la mostra (se il sito è indietro lo ripubblica)"
         type: boolean
         required: false
         default: false
@@ -44,7 +45,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy3.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -53,13 +54,24 @@ jobs:
         run: |
           D=$(TZ=Europe/Rome date +%F)
           AUTO=${{ github.event_name == 'schedule' || inputs.automatico == true }}
-          if [ "$AUTO" = "true" ] && [ -f "docs/data/days/$D.json" ]; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "La rassegna del $D esiste già: questa esecuzione di riserva non fa nulla."
+          if [ "${{ inputs.solo_deploy }}" = "true" ]; then
+            echo "deploy_only=true" >> "$GITHUB_OUTPUT"
+          elif [ "$AUTO" = "true" ] && [ -f "docs/data/days/$D.json" ]; then
+            # La rassegna esiste: se anche il sito pubblicato la mostra non c'è nulla da fare, altrimenti
+            # (deploy fallito dopo il salvataggio dei dati) si ripubblica il sito senza rigenerare nulla.
+            OWNER=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')
+            LIVE=$(curl -fsS --max-time 30 "https://$OWNER.github.io/${GITHUB_REPOSITORY#*/}/data/index.json?t=$(date +%s)" | jq -r '.days[0].date' || true)
+            if [ "$LIVE" = "$D" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "La rassegna del $D esiste già e il sito la mostra: questa esecuzione di riserva non fa nulla."
+            else
+              echo "deploy_only=true" >> "$GITHUB_OUTPUT"
+              echo "La rassegna del $D esiste ma il sito mostra '${LIVE:-n/d}': ripubblico il sito senza rigenerarla."
+            fi
           fi
 
       - uses: actions/setup-python@v7
-        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.deploy_only != 'true'
         with:
           python-version: "3.13"
 
@@ -70,7 +82,7 @@ jobs:
         run: python -m radar digest
 
       - name: Genera la rassegna
-        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true && inputs.solo_editoriale != true
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.deploy_only != 'true' && inputs.solo_editoriale != true
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -79,7 +91,7 @@ jobs:
         run: python -m radar run ${DAYS:+--days "$DAYS"}
 
       - name: Salva dati e stato nel repository
-        if: steps.guard.outputs.skip != 'true' && inputs.solo_deploy != true
+        if: steps.guard.outputs.skip != 'true' && steps.guard.outputs.deploy_only != 'true'
         run: |
           git config user.name "ai-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -101,6 +113,26 @@ jobs:
         with:
           path: docs
 
+      # A volte l'API degli artifact di GitHub non mostra subito l'artifact appena caricato e il deploy fallisce con
+      # "No artifacts named github-pages": si aspetta e si ritenta (fino a 3 tentativi in tutto).
       - id: deploy
         if: steps.guard.outputs.skip != 'true'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Deploy fallito, attendo 30 s
+        if: steps.guard.outputs.skip != 'true' && steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy2
+        if: steps.guard.outputs.skip != 'true' && steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Secondo deploy fallito, attendo 90 s
+        if: steps.guard.outputs.skip != 'true' && steps.deploy2.outcome == 'failure'
+        run: sleep 90
+
+      - id: deploy3
+        if: steps.guard.outputs.skip != 'true' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
