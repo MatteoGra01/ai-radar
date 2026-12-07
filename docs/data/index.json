@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "headline": "Qwen4-35B-A3B su consumer GPU e nuove API Gemini: la giornata AI",
+   "n_items": 17,
+   "n_models": 2
+  },
+  {
    "date": "2026-12-06",
    "headline": "QuireAi, Vibe di Mistral e mcpfs di OpenAI: agenti di coding e tool MCP",
    "n_items": 19,
@@ -133,7 +139,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-06T14:30:32Z",
+ "updated": "2026-12-07T10:18:55Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -161,23 +167,27 @@
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 1
-   },
-   "rss:Ollama Blog": {
-    "ok": true,
-    "n": 0
-   },
    "rss:Simon Willison": {
     "ok": true,
-    "n": 3
+    "n": 2
+   },
+   "rss:Ollama releases": {
+    "ok": true,
+    "n": 0
    },
    "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
+   "rss:Ollama Blog": {
+    "ok": true,
+    "n": 0
+   },
    "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -189,25 +199,21 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama releases": {
+   "hackernews": {
     "ok": true,
-    "n": 1
+    "n": 9
    },
    "rss:vLLM releases": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
    "rss:Transformers releases": {
     "ok": true,
     "n": 0
    },
-   "hackernews": {
-    "ok": true,
-    "n": 17
-   },
    "github": {
     "ok": true,
-    "n": 48
+    "n": 44
    },
    "openrouter": {
     "ok": true,
@@ -231,7 +237,7 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 230
+    "n": 175
    },
    "papers:arxiv": {
     "ok": true,
@@ -247,21 +253,21 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 13
+    "n": 10
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 10,
-   "cost_usd": 0.0115,
+   "calls": 33,
+   "cost_usd": 0.0514,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 8,
-    "openrouter/anthropic/claude-haiku-5.5": 2
+    "openrouter/deepseek/deepseek-v4.1-flash": 32,
+    "openrouter/anthropic/claude-haiku-5.5": 1
    },
    "log": []
   },
-  "duration_s": 91
+  "duration_s": 171
  },
  "new_model_days": 10,
  "benchmarks_meta": {
