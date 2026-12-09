@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "headline": "Earshot porta la trascrizione on-device a 290 MB; SPECTER3 e recall-eval nuovi",
+   "n_items": 18,
+   "n_models": 14
+  },
+  {
    "date": "2026-12-08",
    "headline": "Cohere Transcribe 2 in Apache 2.0 e vLLM v0.35.0 con Kimi K3.1 Pro e Tencent HY4",
    "n_items": 22,
@@ -145,7 +151,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-08T16:28:13Z",
+ "updated": "2026-12-09T14:34:23Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -169,29 +175,25 @@
  },
  "status": {
   "sources": {
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 5
+   },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Ollama releases": {
+   "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
    "rss:Google DeepMind": {
     "ok": true,
-    "n": 0
-   },
-   "rss:vLLM releases": {
-    "ok": true,
     "n": 1
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 2
    },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 1
+    "n": 2
    },
    "rss:OpenAI News": {
     "ok": true,
@@ -201,25 +203,29 @@
     "ok": true,
     "n": 0
    },
-   "rss:Interconnects": {
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 4
+   },
+   "hackernews": {
+    "ok": true,
+    "n": 12
+   },
+   "rss:Ollama releases": {
+    "ok": true,
+    "n": 1
+   },
+   "rss:vLLM releases": {
     "ok": true,
     "n": 1
    },
    "rss:Transformers releases": {
     "ok": true,
-    "n": 1
-   },
-   "hackernews": {
-    "ok": true,
-    "n": 11
-   },
-   "rss:NVIDIA Developer": {
-    "ok": true,
     "n": 0
    },
    "github": {
     "ok": true,
-    "n": 44
+    "n": 42
    },
    "openrouter": {
     "ok": true,
@@ -235,7 +241,7 @@
    },
    "benchmarks:artificial-analysis": {
     "ok": true,
-    "n": 267
+    "n": 268
    },
    "benchmarks:openrouter": {
     "ok": true,
@@ -243,11 +249,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 193
+    "n": 183
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 355
+    "n": 356
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -259,17 +265,17 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 9
+    "n": 8
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 53,
-   "cost_usd": 0.0731,
+   "calls": 44,
+   "cost_usd": 0.066,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 41,
-    "openrouter/anthropic/claude-haiku-5.5": 12
+    "openrouter/deepseek/deepseek-v4.1-flash": 35,
+    "openrouter/anthropic/claude-haiku-5.5": 9
    },
    "log": []
   },
@@ -277,12 +283,12 @@
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-08T12:00:32.835Z",
+  "as_of": "2026-12-09T12:00:27.502Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
   "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
-  "model_count": 267,
+  "model_count": 268,
   "task_type": null
  },
  "site": {
