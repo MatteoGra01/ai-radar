@@ -2,9 +2,9 @@
  "days": [
   {
    "date": "2026-12-10",
-   "headline": "Qwen4-35B-A3B su iPhone e Theta: novità open per il 2026-12-10",
-   "n_items": 20,
-   "n_models": 8
+   "headline": "TensorFold porta Qwen4-35B-A3B su iPhone 8 GB; nuovi modelli Ideogram e LongCat",
+   "n_items": 29,
+   "n_models": 14
   },
   {
    "date": "2026-12-09",
@@ -157,7 +157,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-10T00:07:55Z",
+ "updated": "2026-12-10T09:54:30Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -183,7 +183,7 @@
   "sources": {
    "rss:Simon Willison": {
     "ok": true,
-    "n": 5
+    "n": 7
    },
    "rss:r/LocalLLaMA": {
     "ok": false,
@@ -195,9 +195,9 @@
    },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 4
+    "n": 3
    },
-   "rss:Ollama Blog": {
+   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
@@ -205,19 +205,19 @@
     "ok": true,
     "n": 0
    },
+   "rss:Ollama Blog": {
+    "ok": true,
+    "n": 0
+   },
    "rss:NVIDIA Developer": {
-    "ok": true,
-    "n": 2
-   },
-   "hackernews": {
-    "ok": true,
-    "n": 13
-   },
-   "rss:Ollama releases": {
     "ok": true,
     "n": 1
    },
-   "rss:Google DeepMind": {
+   "hackernews": {
+    "ok": true,
+    "n": 11
+   },
+   "rss:Ollama releases": {
     "ok": true,
     "n": 0
    },
@@ -231,11 +231,11 @@
    },
    "github": {
     "ok": true,
-    "n": 51
+    "n": 52
    },
    "openrouter": {
     "ok": true,
-    "n": 475
+    "n": 474
    },
    "hf_trending": {
     "ok": true,
@@ -255,15 +255,15 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 186
+    "n": 229
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 354
+    "n": 363
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
    "embeddings:mteb": {
     "ok": true,
@@ -271,21 +271,21 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 9
+    "n": 14
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 15,
-   "cost_usd": 0.0184,
+   "calls": 38,
+   "cost_usd": 0.0507,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 13,
-    "openrouter/anthropic/claude-haiku-5.5": 2
+    "openrouter/deepseek/deepseek-v4.1-flash": 33,
+    "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 112
+  "duration_s": 141
  },
  "new_model_days": 10,
  "benchmarks_meta": {
