@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "headline": "ZAYA1.5-8B-Diffusion: 61,1% su SWE-bench Verified e decodifica 2,1x più veloce",
+   "n_items": 23,
+   "n_models": 4
+  },
+  {
    "date": "2026-12-10",
    "headline": "TensorFold porta Qwen4-35B-A3B su iPhone 8 GB; nuovi modelli Ideogram e LongCat",
    "n_items": 29,
@@ -157,7 +163,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-10T09:54:30Z",
+ "updated": "2026-12-10T23:36:15Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -181,41 +187,41 @@
  },
  "status": {
   "sources": {
-   "rss:Simon Willison": {
+   "rss:Ollama Blog": {
     "ok": true,
-    "n": 7
+    "n": 0
    },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 3
-   },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 3
+    "n": 7
+   },
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 5
+   },
+   "rss:OpenAI News": {
+    "ok": true,
+    "n": 5
    },
    "rss:Google DeepMind": {
     "ok": true,
-    "n": 0
+    "n": 2
    },
    "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
-   "rss:Ollama Blog": {
-    "ok": true,
-    "n": 0
-   },
    "rss:NVIDIA Developer": {
     "ok": true,
-    "n": 1
+    "n": 3
    },
    "hackernews": {
     "ok": true,
-    "n": 11
+    "n": 19
    },
    "rss:Ollama releases": {
     "ok": true,
@@ -231,7 +237,7 @@
    },
    "github": {
     "ok": true,
-    "n": 52
+    "n": 55
    },
    "openrouter": {
     "ok": true,
@@ -255,11 +261,12 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 229
+    "n": 251
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 363
+    "n": 302,
+    "error": "reasoning: HTTP 429 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22reasonin; agents: HTTP 429 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22LLM%20ag"
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -276,20 +283,20 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 38,
-   "cost_usd": 0.0507,
+   "calls": 20,
+   "cost_usd": 0.0226,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 33,
+    "openrouter/deepseek/deepseek-v4.1-flash": 15,
     "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 141
+  "duration_s": 376
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-10T00:00:41.613Z",
+  "as_of": "2026-12-10T12:00:26.076Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
