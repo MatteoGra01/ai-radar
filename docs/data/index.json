@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "headline": "Qwen4-35B-A3B su iPhone e Theta: novità open per il 2026-12-10",
+   "n_items": 20,
+   "n_models": 8
+  },
+  {
    "date": "2026-12-09",
    "headline": "Earshot porta la trascrizione on-device a 290 MB; SPECTER3 e recall-eval nuovi",
    "n_items": 18,
@@ -151,7 +157,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-09T14:34:23Z",
+ "updated": "2026-12-10T00:07:55Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -183,41 +189,41 @@
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Interconnects": {
+   "rss:OpenAI News": {
     "ok": true,
-    "n": 0
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 1
+    "n": 3
    },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 2
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 1
+    "n": 4
    },
    "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
+   "rss:Interconnects": {
+    "ok": true,
+    "n": 0
+   },
    "rss:NVIDIA Developer": {
     "ok": true,
-    "n": 4
+    "n": 2
    },
    "hackernews": {
     "ok": true,
-    "n": 12
+    "n": 13
    },
    "rss:Ollama releases": {
     "ok": true,
     "n": 1
    },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
    "rss:vLLM releases": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "rss:Transformers releases": {
     "ok": true,
@@ -225,7 +231,7 @@
    },
    "github": {
     "ok": true,
-    "n": 42
+    "n": 51
    },
    "openrouter": {
     "ok": true,
@@ -249,11 +255,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 183
+    "n": 186
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 356
+    "n": 354
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -265,25 +271,25 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 8
+    "n": 9
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 44,
-   "cost_usd": 0.066,
+   "calls": 15,
+   "cost_usd": 0.0184,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 35,
-    "openrouter/anthropic/claude-haiku-5.5": 9
+    "openrouter/deepseek/deepseek-v4.1-flash": 13,
+    "openrouter/anthropic/claude-haiku-5.5": 2
    },
    "log": []
   },
-  "duration_s": 163
+  "duration_s": 112
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-09T12:00:27.502Z",
+  "as_of": "2026-12-10T00:00:41.613Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
