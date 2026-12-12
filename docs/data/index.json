@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "headline": "GPT-6.3 Astra vicino a Claude Fable 5.2; Qwen4-35B su Android via Vulkan",
+   "n_items": 28,
+   "n_models": 8
+  },
+  {
    "date": "2026-12-11",
    "headline": "ZAYA1.5-8B-Diffusion: 61,1% su SWE-bench Verified e decodifica 2,1x più veloce",
    "n_items": 23,
@@ -163,7 +169,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-10T23:36:15Z",
+ "updated": "2026-12-11T23:57:28Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -187,45 +193,45 @@
  },
  "status": {
   "sources": {
-   "rss:Ollama Blog": {
+   "rss:Simon Willison": {
     "ok": true,
-    "n": 0
+    "n": 3
+   },
+   "rss:OpenAI News": {
+    "ok": true,
+    "n": 2
    },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 7
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 5
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 5
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 2
-   },
    "rss:Interconnects": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
-   "rss:NVIDIA Developer": {
+   "rss:Hugging Face Blog": {
     "ok": true,
     "n": 3
    },
+   "rss:Ollama Blog": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 1
+   },
    "hackernews": {
     "ok": true,
-    "n": 19
+    "n": 21
    },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 0
+    "n": 2
+   },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 1
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -233,15 +239,15 @@
    },
    "rss:Transformers releases": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
    "github": {
     "ok": true,
-    "n": 55
+    "n": 53
    },
    "openrouter": {
     "ok": true,
-    "n": 474
+    "n": 466
    },
    "hf_trending": {
     "ok": true,
@@ -261,16 +267,15 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 251
+    "n": 304
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 302,
-    "error": "reasoning: HTTP 429 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22reasonin; agents: HTTP 429 su https://export.arxiv.org/api/query?search_query=%28abs%3A%22LLM%20ag"
+    "n": 360
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 1
+    "n": 2
    },
    "embeddings:mteb": {
     "ok": true,
@@ -278,25 +283,28 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 14
+    "n": 12
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 20,
-   "cost_usd": 0.0226,
-   "failures": 0,
+   "calls": 40,
+   "cost_usd": 0.0475,
+   "failures": 1,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 15,
-    "openrouter/anthropic/claude-haiku-5.5": 5
+    "openrouter/deepseek/deepseek-v4.1-flash": 8,
+    "openrouter/anthropic/claude-haiku-5.5": 7,
+    "openrouter/openai/gpt-6-luna": 24
    },
-   "log": []
+   "log": [
+    "deepseek/deepseek-v4.1-flash: risposta non valida (1258 caratteri)"
+   ]
   },
-  "duration_s": 376
+  "duration_s": 161
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-10T12:00:26.076Z",
+  "as_of": "2026-12-11T12:00:29.790Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
