@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "headline": "GPT-6.3 Astra sopra Fable 5.2 su Terminal-Bench a un decimo del costo",
+   "n_items": 18,
+   "n_models": 10
+  },
+  {
    "date": "2026-12-12",
    "headline": "GPT-6.3 Astra vicino a Claude Fable 5.2; Qwen4-35B su Android via Vulkan",
    "n_items": 28,
@@ -169,7 +175,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-11T23:57:28Z",
+ "updated": "2026-12-13T01:12:06Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -195,43 +201,43 @@
   "sources": {
    "rss:Simon Willison": {
     "ok": true,
-    "n": 3
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 2
+    "n": 5
    },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
+   "rss:OpenAI News": {
+    "ok": true,
+    "n": 0
+   },
    "rss:Interconnects": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 3
-   },
-   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
    "rss:Google DeepMind": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
-   "hackernews": {
+   "rss:Ollama Blog": {
     "ok": true,
-    "n": 21
-   },
-   "rss:Ollama releases": {
-    "ok": true,
-    "n": 2
+    "n": 0
    },
    "rss:NVIDIA Developer": {
     "ok": true,
     "n": 1
+   },
+   "hackernews": {
+    "ok": true,
+    "n": 11
+   },
+   "rss:Ollama releases": {
+    "ok": true,
+    "n": 0
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -239,7 +245,7 @@
    },
    "rss:Transformers releases": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "github": {
     "ok": true,
@@ -259,7 +265,7 @@
    },
    "benchmarks:artificial-analysis": {
     "ok": true,
-    "n": 268
+    "n": 269
    },
    "benchmarks:openrouter": {
     "ok": true,
@@ -267,19 +273,19 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 304
+    "n": 174
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 360
+    "n": 332
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 2
+    "n": 3
    },
    "embeddings:mteb": {
     "ok": true,
-    "n": 538
+    "n": 537
    },
    "embeddings:hf": {
     "ok": true,
@@ -288,28 +294,25 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 40,
-   "cost_usd": 0.0475,
-   "failures": 1,
+   "calls": 15,
+   "cost_usd": 0.0171,
+   "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 8,
-    "openrouter/anthropic/claude-haiku-5.5": 7,
-    "openrouter/openai/gpt-6-luna": 24
+    "openrouter/deepseek/deepseek-v4.1-flash": 11,
+    "openrouter/anthropic/claude-haiku-5.5": 4
    },
-   "log": [
-    "deepseek/deepseek-v4.1-flash: risposta non valida (1258 caratteri)"
-   ]
+   "log": []
   },
-  "duration_s": 161
+  "duration_s": 97
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-11T12:00:29.790Z",
+  "as_of": "2026-12-12T12:00:30.847Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
   "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
-  "model_count": 268,
+  "model_count": 269,
   "task_type": null
  },
  "site": {
