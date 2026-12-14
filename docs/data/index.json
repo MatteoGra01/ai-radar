@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "headline": "Ledger su KV-cache sublineare e ACE-Music V1 Flash eseguibile in locale",
+   "n_items": 12,
+   "n_models": 3
+  },
+  {
    "date": "2026-12-13",
    "headline": "GPT-6.3 Astra sopra Fable 5.2 su Terminal-Bench a un decimo del costo",
    "n_items": 18,
@@ -175,7 +181,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-13T01:12:06Z",
+ "updated": "2026-12-14T00:57:10Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -199,10 +205,6 @@
  },
  "status": {
   "sources": {
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 5
-   },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
@@ -211,11 +213,15 @@
     "ok": true,
     "n": 0
    },
-   "rss:Interconnects": {
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 4
+   },
+   "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:Hugging Face Blog": {
+   "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
@@ -229,11 +235,11 @@
    },
    "rss:NVIDIA Developer": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "hackernews": {
     "ok": true,
-    "n": 11
+    "n": 10
    },
    "rss:Ollama releases": {
     "ok": true,
@@ -249,7 +255,7 @@
    },
    "github": {
     "ok": true,
-    "n": 53
+    "n": 55
    },
    "openrouter": {
     "ok": true,
@@ -273,11 +279,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 174
+    "n": 118
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 332
+    "n": 279
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -294,12 +300,12 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 15,
-   "cost_usd": 0.0171,
+   "calls": 6,
+   "cost_usd": 0.0051,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 11,
-    "openrouter/anthropic/claude-haiku-5.5": 4
+    "openrouter/deepseek/deepseek-v4.1-flash": 3,
+    "openrouter/anthropic/claude-haiku-5.5": 3
    },
    "log": []
   },
@@ -307,7 +313,7 @@
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-12T12:00:30.847Z",
+  "as_of": "2026-12-14T00:00:32.450Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
