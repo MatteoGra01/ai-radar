@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:53:42Z",
+ "updated": "2026-12-16T01:24:16Z",
  "models": {
   "inclusionAI/Ling-3.2-flash": {
    "id": "inclusionAI/Ling-3.2-flash",
@@ -25,7 +25,7 @@
    "first_seen": "2026-11-15",
    "mentions": [],
    "note": "OpenRouter indica pesi su Hugging Face, ma il repository non è (ancora) pubblico: verrà ricontrollato ogni giorno.",
-   "score": 5.77,
+   "score": 5.78,
    "updated": "2026-11-15",
    "newer": null,
    "newer_checked": "2026-12-09",
@@ -57,8 +57,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 336,
-    "downloads": 4777,
+    "likes": 338,
+    "downloads": 5233,
     "trending": null,
     "trend_rank": 53,
     "watched_org": true
@@ -174,29 +174,71 @@
    },
    "quants": [
     {
+     "id": "vultr/Ling-3.2-flash-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 36229
+    },
+    {
+     "id": "Xylolabs/Ling-3.2-flash-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 13935
+    },
+    {
      "id": "Baekpica/Ling-3.2-flash-VQ-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 7984
     },
     {
      "id": "Tech2wild/Ling-3.2-flash-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 30
+     "downloads": 264
     },
     {
-     "id": "Hygaard/Ling-3.2-flash-oQ3h-mtp",
+     "id": "Xylolabs/Ling-3.2-flash-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 101
+    },
+    {
+     "id": "kindlingai/ling-3.2-flash-exlr8-k2-k3-k4",
+     "format": "FP8",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 153400
+    },
+    {
+     "id": "tiny-random/ling-3.2-flash",
+     "format": "FP8",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 48
+    },
+    {
+     "id": "inferencerlabs/Ling-3.2-flash-MLX-Q6i",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 5
+     "downloads": 639
+    },
+    {
+     "id": "BobClawblaw/Ling-3.2-flash-EXL3-4bpw",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 117
     }
    ],
-   "quants_checked": "2026-12-08",
-   "hf_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
+   "hf_checked": "2026-12-16",
    "aa": {
     "intelligence": 33,
     "coding": null,
@@ -9046,7 +9088,7 @@
    ],
    "score": 11.4,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Il testo è la pagina GitHub di 'nonhuman', un plugin/skill open source per agenti di coding che riduce i token fatturati, non un annuncio di un modello. Riporta che, su Claude Opus 5.5, la skill abbassa il costo medio del 18% (0,82× rispetto a nessuna skill) mantenendo 16/16 task risolti su SWE-Bench Pro. Non fornisce dati tecnici sull'architettura o sul modello stesso.",
     "features": [
@@ -9156,8 +9198,17 @@
     "openrouter": "https://openrouter.ai/openai/gpt-6.1-sol"
    },
    "first_seen": "2026-11-15",
-   "mentions": [],
-   "score": 6.5,
+   "mentions": [
+    {
+     "item": "b998739adf02",
+     "rel": 5,
+     "date": "2026-12-15",
+     "title": "Meesho usa GPT-6.1 Sol e Codex SDK per revisionare pull request a basso rischio",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "source": "OpenAI News"
+    }
+   ],
+   "score": 10.5,
    "newer": {
     "id": "or:openai/gpt-6.2-sol",
     "name": "GPT-6.2 Sol",
@@ -9601,7 +9652,7 @@
     "intelligence": 35,
     "coding": null,
     "agentic": null,
-    "variant": "High",
+    "variant": "Xhigh",
     "slug": "x-ai/grok-4.7-20260916"
    },
    "or_evals": {
@@ -12163,8 +12214,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 767,
-    "downloads": 9340,
+    "likes": 768,
+    "downloads": 9309,
     "trending": null
    },
    "score": 8.6,
@@ -12177,66 +12228,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 85137
+     "downloads": 85198
     },
     {
      "id": "ggml-org/Muse-Spark-Open-816B-A42B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 12307
+     "downloads": 12339
     },
     {
      "id": "unsloth/Muse-Spark-Open-816B-A42B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 11411
+     "downloads": 10738
     },
     {
      "id": "meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": true,
-     "downloads": 217961
+     "downloads": 217247
     },
     {
      "id": "unsloth/Muse-Spark-Open-816B-A42B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 2477
+     "downloads": 2407
     },
     {
      "id": "amd/Muse-Spark-Open-816B-A42B-Quark-PTPC-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1059
+     "downloads": 1141
     },
     {
      "id": "amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4",
      "format": "MXFP4",
      "nvfp4": false,
      "official": false,
-     "downloads": 10357
+     "downloads": 10645
     },
     {
      "id": "mlx-community/Muse-Spark-Open-816B-A42B-oQ3e",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 1704
+     "downloads": 2540
     },
     {
      "id": "wrldsuksgo2mars/Muse-Spark-Open-EXL3-K4-MC",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 193
+     "downloads": 194
     }
    ],
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -13642,8 +13693,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 149,
-    "downloads": 93354,
+    "likes": 150,
+    "downloads": 92824,
     "trending": null
    },
    "score": 16.06,
@@ -13656,66 +13707,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 111917
+     "downloads": 104827
     },
     {
      "id": "unsloth/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 45556
+     "downloads": 43630
     },
     {
      "id": "vultr/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 19703
+     "downloads": 19959
     },
     {
      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": true,
-     "downloads": 98117
+     "downloads": 91138
     },
     {
      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-NVFP4-LiLiCorr",
      "format": "NVFP4",
      "nvfp4": true,
      "official": true,
-     "downloads": 3728
+     "downloads": 3694
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 707
+     "downloads": 742
     },
     {
      "id": "RelaxingSnorlax/nemotron35-dspark-5l-fp8block",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 45
+     "downloads": 46
     },
     {
      "id": "Duckets/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 1447
+     "downloads": 1391
     },
     {
      "id": "halt95/Nemotron-3.5-Super-VL-120B-A12B-W4A16-Merlin",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 479
+     "downloads": 485
     }
    ],
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
@@ -14009,17 +14060,6 @@
    "quants_checked": "2026-12-09",
    "gated": false,
    "hf_checked": "2026-12-09",
-   "aa": {
-    "intelligence": 13,
-    "coding": null,
-    "agentic": null,
-    "variant": null,
-    "slug": "thinkingmachines/inkling-small-20260730"
-   },
-   "or_evals": {
-    "gpqa_diamond": 86.8,
-    "tau_bench_verified_airline": 60.3
-   },
    "deep": {
     "tldr": "Inkling Small è un modello multimodale (image-text-to-text) di Thinking Machines rilasciato con licenza Apache 2.0, citato nel testo come circa 594B totali con 17B attivi, quindi molto diverso dai 265.96B totali / 1.7B attivi indicati nei dati già noti. Il testo lo presenta come il modello open americano più forte con licenza non restrittiva, vicino a DeepSeek V4.1-Flash in molti benchmark. Il testo non fornisce benchmark numerici specifici per Inkling Small.",
     "features": [
@@ -14039,6 +14079,17 @@
     "source": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
     "date": "2026-12-15",
     "by": "anthropic/claude-haiku-5.5"
+   },
+   "aa": {
+    "intelligence": 13,
+    "coding": null,
+    "agentic": null,
+    "variant": null,
+    "slug": "thinkingmachines/inkling-small-20260730"
+   },
+   "or_evals": {
+    "gpqa_diamond": 86.8,
+    "tau_bench_verified_airline": 60.3
    }
   },
   "thinkingmachines/Inkling": {
@@ -14471,8 +14522,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 430,
-    "downloads": 371266,
+    "likes": 432,
+    "downloads": 356621,
     "trending": null
    },
    "score": 9.87,
@@ -14485,66 +14536,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 28509
-    },
-    {
-     "id": "DevQuasar/nvidia.NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 3406
+     "downloads": 30149
     },
     {
      "id": "vultr/NVIDIA-Nemotron-3-Ultra-550B-A55B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1718
+     "downloads": 5173
+    },
+    {
+     "id": "DevQuasar/nvidia.NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 3442
     },
     {
      "id": "OpenYourMind/OpenYourMind-NVIDIA-Nemotron-3-Ultra-550B-A55B-abliterated-uncensored-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 154406
+     "downloads": 145322
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 212
+     "downloads": 213
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-FP8-block",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 836
+     "downloads": 862
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 398
+     "downloads": 417
     },
     {
      "id": "mlx-community/Nemotron-3-Ultra-550B-A55B-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 430
+     "downloads": 459
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 3048
+     "downloads": 3311
     }
    ],
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
@@ -26118,6 +26169,14 @@
    "first_seen": "2026-11-15",
    "mentions": [
     {
+     "item": "f7f2bb39a460",
+     "rel": 7,
+     "date": "2026-12-07",
+     "title": "prosode: LoRA su Qwen3.5-9B-Base per imitare il tuo stile di scrittura",
+     "url": "https://github.com/jordan-gibbs/prosode",
+     "source": "GitHub"
+    },
+    {
      "item": "21c8b2b44c9b",
      "rel": 8,
      "date": "2026-11-16",
@@ -26268,7 +26327,7 @@
    },
    "score": 18.95,
    "newer": null,
-   "newer_checked": "2026-12-12",
+   "newer_checked": "2026-12-16",
    "quants": [
     {
      "id": "unsloth/Qwen3.5-9B-GGUF",
@@ -28382,7 +28441,7 @@
    "weights_available": true,
    "signals": {
     "likes": 253,
-    "downloads": 3535,
+    "downloads": 3575,
     "trending": null
    },
    "score": 8.66,
@@ -28393,26 +28452,26 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 14861
+     "downloads": 15255
     },
     {
      "id": "bartowski/mistralai_Mistral-Large-3-675B-Instruct-2512-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 3286
+     "downloads": 3414
     },
     {
      "id": "DevQuasar/mistralai.Mistral-Large-3-675B-Instruct-2512-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1502
+     "downloads": 1677
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
@@ -28611,7 +28670,7 @@
    "weights_available": true,
    "signals": {
     "likes": 536,
-    "downloads": 21836,
+    "downloads": 21297,
     "trending": null
    },
    "score": 9.96,
@@ -28622,68 +28681,68 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 40225
+     "downloads": 41707
     },
     {
      "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF-UD",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 4812
+     "downloads": 4877
     },
     {
      "id": "DevQuasar-12/meta-llama.Llama-4-Maverick-17B-128E-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1607
+     "downloads": 1780
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 472
+     "downloads": 471
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 311
+     "downloads": 318
     },
     {
      "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 180
+     "downloads": 183
     },
     {
      "id": "kishizaki-sci/Llama-4-Maverick-17B-128E-Instruct-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 19
+     "downloads": 21
     },
     {
      "id": "mlx-community/Llama-4-Maverick-17B-16E-Instruct-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 134
+     "downloads": 131
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 4897
+     "downloads": 4893
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -30253,8 +30312,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3204,
-    "downloads": 366004,
+    "likes": 3205,
+    "downloads": 366135,
     "trending": null
    },
    "score": 11.66,
@@ -30265,75 +30324,75 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 165900
+     "downloads": 166370
     },
     {
      "id": "MaziyarPanahi/Llama-3.3-70B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 78604
+     "downloads": 71420
     },
     {
      "id": "Mungert/watt-tool-70B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 44871
+     "downloads": 44913
     },
     {
-     "id": "Kaleto/Llama-3.3-70B-Instruct-NVFP4",
+     "id": "Xylolabs/Llama-3.3-70B-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 61
+     "downloads": 54
     },
     {
      "id": "RedHatAI/Llama-3.3-70B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 35701
+     "downloads": 35673
     },
     {
      "id": "amd/Llama-3.3-70B-Instruct-FP8-KV",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 8077
+     "downloads": 8259
     },
     {
      "id": "amd/Llama-3.3-70B-Instruct-MXFP4-Preview",
      "format": "MXFP4",
      "nvfp4": false,
      "official": false,
-     "downloads": 859
+     "downloads": 854
     },
     {
      "id": "ibnzterrell/Meta-Llama-3.3-70B-Instruct-AWQ-INT4",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 117052
+     "downloads": 119146
     },
     {
      "id": "mlx-community/Llama-3.3-70B-Instruct-3bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 33226
+     "downloads": 33286
     },
     {
      "id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 6889
+     "downloads": 6677
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -30577,7 +30636,7 @@
    "weights_available": true,
    "signals": {
     "likes": 2090,
-    "downloads": 208877,
+    "downloads": 214660,
     "trending": null
    },
    "score": 18.09,
@@ -30591,65 +30650,65 @@
      "downloads": 404
     },
     {
-     "id": "MaziyarPanahi/gemma-3-27b-it-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 78377
-    },
-    {
      "id": "unsloth/gemma-3-27b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 70793
+     "downloads": 73752
+    },
+    {
+     "id": "MaziyarPanahi/gemma-3-27b-it-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 71035
     },
     {
      "id": "RedHatAI/gemma-3-27b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 28966
+     "downloads": 29962
     },
     {
      "id": "leon-se/gemma-3-27b-it-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 3178
+     "downloads": 3443
     },
     {
      "id": "gaunernst/gemma-3-27b-it-int4-awq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 952182
+     "downloads": 930381
     },
     {
      "id": "ISTA-DASLab/gemma-3-27b-it-GPTQ-4b-128g",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 111976
+     "downloads": 121094
     },
     {
      "id": "Outlier-Ai/gemma-3-27b-it-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 870
+     "downloads": 866
     },
     {
      "id": "RedHatAI/gemma-3-27b-it-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 4597
+     "downloads": 4574
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-12",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -31082,11 +31141,11 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 1410,
-    "downloads": 103483,
+    "likes": 1412,
+    "downloads": 102884,
     "trending": null
    },
-   "score": 16.93,
+   "score": 16.94,
    "gated": true,
    "quants": [
     {
@@ -31094,75 +31153,75 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 63085
+     "downloads": 66189
     },
     {
      "id": "bartowski/meta-llama_Llama-4-Scout-17B-16E-Instruct-old-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 10799
+     "downloads": 10868
     },
     {
      "id": "mradermacher/Llama-4-Scout-17B-16E-Instruct-i1-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 6811
+     "downloads": 6841
     },
     {
      "id": "nvidia/Llama-4-Scout-17B-16E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 3914
+     "downloads": 4190
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 888
+     "downloads": 863
     },
     {
      "id": "nvidia/Llama-4-Scout-17B-16E-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 7015
+     "downloads": 7317
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1182
+     "downloads": 1161
     },
     {
      "id": "kishizaki-sci/Llama-4-Scout-17B-16E-Instruct-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 26
+     "downloads": 29
     },
     {
      "id": "lmstudio-community/Llama-4-Scout-17B-16E-MLX-text-8bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 1375
+     "downloads": 1385
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 6935
+     "downloads": 6887
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-12",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -31360,7 +31419,7 @@
    "weights_available": true,
    "signals": {
     "likes": 958,
-    "downloads": 312546,
+    "downloads": 302366,
     "trending": null
    },
    "score": 12.18,
@@ -31371,56 +31430,56 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 1262
+     "downloads": 1451
     },
     {
      "id": "unsloth/gemma-3-12b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 132646
+     "downloads": 134608
     },
     {
      "id": "MaziyarPanahi/gemma-3-12b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 80044
+     "downloads": 72717
     },
     {
      "id": "NeoChen1024/gemma-3-12b-it-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 740
+     "downloads": 738
     },
     {
      "id": "RedHatAI/gemma-3-12b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 2153
+     "downloads": 1990
     },
     {
      "id": "gaunernst/gemma-3-12b-it-int4-awq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 25261
+     "downloads": 21170
     },
     {
      "id": "ISTA-DASLab/gemma-3-12b-it-GPTQ-4b-128g",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 620
+     "downloads": 632
     },
     {
      "id": "unsloth/gemma-3-12b-it-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 7032
+     "downloads": 7035
     }
    ],
    "newer": {
@@ -31430,7 +31489,7 @@
     "url": "https://huggingface.co/google/gemma-4-12B"
    },
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -32039,8 +32098,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 1771,
-    "downloads": 906936,
+    "likes": 1774,
+    "downloads": 908585,
     "trending": null
    },
    "score": 12.42,
@@ -32051,54 +32110,54 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 1255
+     "downloads": 1318
     },
     {
      "id": "unsloth/gemma-3-4b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 195424
+     "downloads": 195953
     },
     {
      "id": "ggml-org/gemma-3-4b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 191338
+     "downloads": 190264
     },
     {
      "id": "RedHatAI/gemma-3-4b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1568
+     "downloads": 1570
     },
     {
      "id": "gaunernst/gemma-3-4b-it-qat-autoawq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 53423
+     "downloads": 53468
     },
     {
      "id": "positron-ai/google_gemma-3-4b-it-ingest-best-gptq",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 965
+     "downloads": 958
     },
     {
      "id": "unsloth/gemma-3-4b-it-unsloth-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 23811
+     "downloads": 23357
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-09",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -32474,19 +32533,19 @@
    "org": "Qwen",
    "kind": "open",
    "released": "2026-08-26",
-   "or_id": "qwen/qwen3.8-flash",
+   "or_id": "qwen/qwen3.8-flash-next",
    "hf_id": "Qwen/Qwen3.8-Flash-Next",
    "context": 1000000,
    "modality": "text+image+video->text",
    "pricing": {
     "in": 0.15,
-    "out": 0.47
+    "out": 0.5
    },
    "free_on_openrouter": false,
    "knowledge_cutoff": null,
-   "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
+   "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
    "links": {
-    "openrouter": "https://openrouter.ai/qwen/qwen3.8-flash",
+    "openrouter": "https://openrouter.ai/qwen/qwen3.8-flash-next",
     "hf": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
    },
    "first_seen": "2026-11-15",
@@ -32875,18 +32934,7 @@
     "by": "anthropic/claude-haiku-5.5"
    },
    "active_b": 6.0,
-   "active_source": "dichiarato",
-   "aa": {
-    "intelligence": 28,
-    "coding": null,
-    "agentic": null,
-    "variant": null,
-    "slug": "qwen/qwen3.8-flash-20260826"
-   },
-   "or_evals": {
-    "gpqa_diamond": 88.6,
-    "tau_bench_verified_airline": 71.3
-   }
+   "active_source": "dichiarato"
   },
   "or:google/gemini-3-flash-preview": {
    "id": "or:google/gemini-3-flash-preview",
@@ -37807,8 +37855,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3213,
-    "downloads": 577929,
+    "likes": 3218,
+    "downloads": 583391,
     "trending": null
    },
    "score": 12.66,
@@ -37819,47 +37867,47 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 191520
+     "downloads": 193485
     },
     {
      "id": "lmstudio-community/Llama-3.2-3B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 113191
+     "downloads": 114461
     },
     {
      "id": "MaziyarPanahi/Llama-3.2-3B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 81032
+     "downloads": 73702
     },
     {
      "id": "RedHatAI/Llama-3.2-3B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1405
+     "downloads": 1344
     },
     {
      "id": "RedHatAI/Llama-3.2-3B-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1274
+     "downloads": 1267
     },
     {
      "id": "unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 33684
+     "downloads": 32488
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-09",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -38188,8 +38236,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 8393,
-    "downloads": 3443437,
+    "likes": 8413,
+    "downloads": 3453081,
     "trending": null
    },
    "links": {
@@ -38310,70 +38358,70 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 462420
+     "downloads": 463859
     },
     {
      "id": "MaziyarPanahi/Meta-Llama-3.1-8B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 79595
+     "downloads": 72207
     },
     {
      "id": "lmstudio-community/Meta-Llama-3.1-8B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 36192
+     "downloads": 36880
     },
     {
      "id": "GaleneAI/llama-3.1-nemoguard-8b-content-safety-merged-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 127881
+     "downloads": 122834
     },
     {
      "id": "RedHatAI/Llama-3.1-8B-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 14318
+     "downloads": 13645
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 41541
+     "downloads": 42950
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 13416
+     "downloads": 13245
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 5398
+     "downloads": 5424
     },
     {
      "id": "mlx-community/Llama-3.1-8B-Instruct-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 3956
+     "downloads": 3965
     },
     {
      "id": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 56608
+     "downloads": 56163
     }
    ],
    "first_seen": "2026-11-15",
@@ -38382,7 +38430,7 @@
    "newer": null,
    "newer_checked": "2026-12-09",
    "updated": "2026-11-15",
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -46298,73 +46346,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 518226
+     "downloads": 542090
     },
     {
      "id": "AngelSlim/Hy4-flash-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 316097
+     "downloads": 342512
     },
     {
      "id": "alesha-pro/Hy4-flash-Uncensored-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 159066
+     "downloads": 190403
     },
     {
      "id": "byobChat/Hy4-flash-NVFP4-GPTQ-Basalt",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 5318
+     "downloads": 6890
     },
     {
-     "id": "Avifenesh/Hy4-flash-NVFP4",
+     "id": "Maximilian228/Hy4-flash-NVFP4-GPTQ-Basalt",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 992
-    },
-    {
-     "id": "Beling86/Hy4-Flash-3.03BPW",
-     "format": "FP8",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 251
+     "downloads": 1320
     },
     {
      "id": "philbert440/Hy4-flash-W4A16-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 453
+     "downloads": 511
     },
     {
-     "id": "Jundot/Hy4-flash-oQ4h-mtp",
+     "id": "nace-ai/Hy4-flash-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 3272
+     "downloads": 4607
     },
     {
-     "id": "bertholomus/Hy4-flash-exlr8-k2-k3-k4",
+     "id": "jesdga/Hy4-flash-Basalt",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 44390
+     "downloads": 389504
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "hf_checked": "2026-12-12",
    "checks": [
     "Parametri attivi presi dalla dichiarazione del produttore, non dall'architettura."
    ],
    "score": 15.21,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Hy4-flash è il modello MoE open-weight di Tencent da 220B parametri totali (12B attivi per token), multimodale (testo+immagini in input), con finestra di contesto fino a 1M token. Introduce architettura ibrida di attenzione, LatentMoE e Engram (embedding n-gram), ed è pensato come modello economico per attività di produttività quotidiana (deep search, documenti, slide, computer use). Per compiti di ingegneria del software a lungo orizzonte il testo consiglia invece Hy4.",
     "features": [
@@ -52998,7 +53039,7 @@
    "weights_available": true,
    "signals": {
     "likes": 396,
-    "downloads": 1893,
+    "downloads": 1851,
     "trending": null
    },
    "links": {
@@ -53126,35 +53167,35 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 7372
+     "downloads": 7410
     },
     {
      "id": "mradermacher/c4ai-command-a-03-2025-i1-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1364
+     "downloads": 1385
     },
     {
      "id": "mmnga/c4ai-command-a-03-2025-gguf",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1116
+     "downloads": 1148
     },
     {
      "id": "Firworks/c4ai-command-a-03-2025-nvfp4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 20
+     "downloads": 21
     },
     {
      "id": "aikitoria/c4ai-command-a-03-2025-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 14
+     "downloads": 15
     },
     {
      "id": "gghfez/c4ai-command-a-03-2025-AWQ",
@@ -53168,24 +53209,24 @@
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 19
+     "downloads": 18
     },
     {
      "id": "mlx-community/c4ai-command-a-03-2025-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 100
+     "downloads": 99
     },
     {
      "id": "unsloth/c4ai-command-a-03-2025-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 141
+     "downloads": 140
     }
    ],
-   "quants_checked": "2026-12-15",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-19",
    "mentions": [],
    "hf_checked": "2026-12-13",
@@ -54978,6 +55019,14 @@
    "first_seen": "2026-11-20",
    "mentions": [
     {
+     "item": "cb6abc3bd12f",
+     "rel": 5,
+     "date": "2026-12-15",
+     "title": "ChatGPT: limiti di utilizzo unificati tra Chat, Work e Codex",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+     "source": "Hacker News"
+    },
+    {
      "item": "250fe17bbcbb",
      "rel": 6,
      "date": "2026-12-14",
@@ -56497,8 +56546,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 73,
-    "downloads": 1300,
+    "likes": 77,
+    "downloads": 1587,
     "trending": 52,
     "trend_rank": 68
    },
@@ -56623,16 +56672,16 @@
      "downloads": 0
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-22",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.68,
+   "score": 6.7,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "LiliPixel-V1-190M è un modello text-to-image diffusion transformer (single-stream DiT, flow matching) addestrato da zero per generare pixel art a risoluzione nativa 16x16, 32x32 o 64x64. Il modello dichiara circa 191M parametri addestrabili e circa 1GB di memoria con inferenza BF16 lossless, più un text encoder congelato (MongoDB/voyage-4-nano, ~346M) scaricato automaticamente. È adatto a sprite e piccole scene in pixel art, non a scene complesse o testo.",
     "features": [
@@ -56692,8 +56741,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 32,
-    "downloads": 688,
+    "likes": 33,
+    "downloads": 799,
     "trending": 29,
     "trend_rank": 87
    },
@@ -56810,13 +56859,13 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-22",
    "mentions": [],
-   "hf_checked": "2026-12-08",
-   "score": 6.37,
+   "hf_checked": "2026-12-16",
+   "score": 6.38,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "NandiBERT-150M è un encoder bidirezionale open-weight (Apache-2.0) della famiglia NandiBERT, pensato per inglese e lingue indiche in un unico modello. Ha 16K di contesto e un vocabolario multilingue da 100K token con embedding fattorizzati. È adatto a classificazione, NER, reranking e retrieval tramite fine-tuning, con caricamento via Hugging Face transformers (trust_remote_code=True).",
     "features": [
@@ -57025,8 +57074,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 51,
-    "downloads": 6804,
+    "likes": 52,
+    "downloads": 7236,
     "trending": 33,
     "trend_rank": 93
    },
@@ -57148,23 +57197,35 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 760
+     "downloads": 812
     },
     {
      "id": "liodon-ai/Supra2.5-Pro-Instruct-imatrix-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 704
+     "downloads": 767
+    },
+    {
+     "id": "atorsvn/Sophia-Supra2.5-65M-NPC",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 102
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-22",
    "mentions": [],
-   "hf_checked": "2026-12-08",
-   "score": 7.54,
-   "newer": null,
-   "newer_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
+   "score": 7.55,
+   "newer": {
+    "id": "SupraLabs/Supra2.6-Pro-Base",
+    "name": "Supra2.6-Pro-Base",
+    "released": "2026-12-12",
+    "url": "https://huggingface.co/SupraLabs/Supra2.6-Pro-Base"
+   },
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Supra2.5-Pro-Instruct è una versione instruction-tuned (ChatML) di Supra2.5-Pro-Base da 65M parametri, rilasciata con licenza Apache-2.0 e pensata per chat locale leggera. Il testo dichiara esplicitamente che il modello non è stato allineato sulla sicurezza né ottimizzato sulle preferenze, quindi va protetto con un filtro esterno. È adatto a chat di base, coding e matematica elementare, non a task complessi o a uso in produzione senza guardrail.",
     "features": [
@@ -57224,8 +57285,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 47,
-    "downloads": 3916,
+    "likes": 51,
+    "downloads": 5533,
     "trending": 33,
     "trend_rank": 94
    },
@@ -57348,44 +57409,44 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 33456
+     "downloads": 38900
     },
     {
      "id": "tencent/WeMM-Video-35BA3B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": true,
-     "downloads": 1429
+     "downloads": 3261
     },
     {
      "id": "tencent/WeMM-Video-35BA3B-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": true,
-     "downloads": 1406
+     "downloads": 2375
     },
     {
      "id": "tencent/WeMM-Video-35BA3B-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": true,
-     "downloads": 879
+     "downloads": 1384
     },
     {
      "id": "vanch007/WeMM-Video-35BA3B-mlx-8bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 288
+     "downloads": 309
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-22",
    "mentions": [],
-   "hf_checked": "2026-12-08",
-   "score": 8.01,
+   "hf_checked": "2026-12-16",
+   "score": 8.04,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "WeMM-Video-35B-A3B è un checkpoint mixture-of-experts da 35B parametri totali (3B attivi) della famiglia WeMM-Video di Tencent, bilingue cinese-inglese, per la comprensione e il ragionamento congiunti audio-visivo. Accetta testo, immagini, audio e video (con o senza colonna sonora) e genera risposte testuali. Il testo dichiara un nuovo stato dell'arte open-source sulla comprensione omni-modale dei video, con licenza Apache 2.0.",
     "features": [
@@ -66447,8 +66508,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 60,
-    "downloads": 3002,
+    "likes": 67,
+    "downloads": 3875,
     "trending": 38,
     "trend_rank": 81
    },
@@ -66570,26 +66631,26 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 1275
+     "downloads": 2385
     },
     {
      "id": "WaveCut/Kandinsky-6.0-VSR-2.0-distilled2steps-OrbitQuant-W4A8",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 22
+     "downloads": 38
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-30",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.61,
+   "score": 7.65,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Kandinsky-6.0-VSR-2.0-distilled2steps-Diffusers è un bundle Diffusers per la super-risoluzione video (x2, x2.25, x4) basato su un DiT da 1.41B distillato con π-Flow DX a 2 valutazioni del modello per tile, con VAE KVAE e banco di latent upscaler. Rispetto alla VSR 1.0 produce dettagli più naturali e un upscale x4 più pulito (SD → 2K). È adatto a upscaling video in locale, non alla generazione di video o audio.",
     "features": [
@@ -66650,7 +66711,7 @@
    "weights_available": true,
    "signals": {
     "likes": 39,
-    "downloads": 562,
+    "downloads": 645,
     "trending": 61,
     "trend_rank": 85
    },
@@ -66767,13 +66828,13 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-30",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "score": 4.44,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Xing4.1-Preview-MindSpore è un modello MoE open-weight di China Telecom (285B totali / 17B attivi per token) con contesto nativo di 1M token, progettato per agentic coding e task agentici di lunga durata. Il punto distintivo è l'architettura co-progettata per i chip Ascend 910C e il framework MindSpore, con attenzione MLA + DSA; questa è la versione MindSpore, quella PyTorch è in un repository separato. È indicato soprattutto per coding agentico, deep research e lavoro d'ufficio multi-step con documenti.",
     "features": [
@@ -66959,7 +67020,7 @@
    "weights_available": true,
    "signals": {
     "likes": 3,
-    "downloads": 125,
+    "downloads": 179,
     "trending": null,
     "watched_org": true
    },
@@ -67077,16 +67138,16 @@
     "native_ready": null
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-11-30",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
    "score": 6.04,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Innata-0-WAM-RoboCasa365-OriginalCmd è un world action model di BAAI per robotica, specializzato su RoboCasa365 e valutato in simulazione con le istruzioni originali dei task, senza planner né agente di recupero. Ha raggiunto il 63,04% di successo complessivo (1.576 su 2.500 episodi). Il testo lo presenta come adatto alla manipolazione robotica in ambienti domestici simulati, non all'uso come LLM generalista.",
     "features": [
@@ -73150,7 +73211,7 @@
    ],
    "score": 9.4,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Gemini 4 Live e Gemini 4 Live Translate sono modelli audio/voce in tempo reale annunciati da Google, successori di Gemini 3.8 Live e Gemini 3.5 Live Translate. Gemini 4 Live riduce la latenza del primo audio a 0,39 secondi (oltre 3x più veloce) con livelli di thinking regolabili e proactive video; Gemini 4 Live Translate riduce l'attesa di avvio della traduzione simultanea su oltre 70 lingue. Sono pensati per assistenti vocali, traduzione live e occhiali intelligenti, non per l'esecuzione locale.",
     "features": [
@@ -76811,7 +76872,7 @@
    "mentions": [],
    "score": 5.0,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "updated": "2026-12-08"
   },
   "CohereLabs/cohere-transcribe-2.0": {
@@ -76831,8 +76892,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 970,
-    "downloads": 26424,
+    "likes": 1096,
+    "downloads": 33259,
     "trending": 641,
     "trend_rank": 9,
     "watched_org": true
@@ -76955,38 +77016,59 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 73797
+     "downloads": 1590915
     },
     {
      "id": "cstr/cohere-transcribe-2.0-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1241
+     "downloads": 26392
     },
     {
-     "id": "sakasegawa/cohere-transcribe-2.0-GGUF",
+     "id": "ggml-org/cohere-transcribe-2.0-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 201
+     "downloads": 3498
+    },
+    {
+     "id": "IteraCompute/cohere-transcribe-2.0-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 55
+    },
+    {
+     "id": "Haki0x/cohere-transcribe-2.0-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 46
+    },
+    {
+     "id": "IteraCompute/cohere-transcribe-2.0-MXFP4",
+     "format": "MXFP4",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 50
     },
     {
      "id": "mlx-community/cohere-transcribe-2.0-8bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 319
+     "downloads": 2700
     },
     {
      "id": "CohereLabs/cohere-transcribe-2.0-vllm",
      "format": "altro",
      "nvfp4": false,
      "official": true,
-     "downloads": 369
+     "downloads": 3573
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [
     {
@@ -76998,18 +77080,18 @@
      "source": "Hacker News"
     }
    ],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 16.39,
+   "score": 16.44,
    "newer": {
     "id": "CohereLabs/cohere-transcribe-03-2026",
     "name": "cohere-transcribe-03-2026",
     "released": "2026-03-24",
     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
    },
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "updated": "2026-12-08"
   },
   "GensPI/Vidu-S3": {
@@ -77029,7 +77111,7 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 584,
+    "likes": 757,
     "downloads": 0,
     "trending": 319,
     "trend_rank": 18
@@ -77042,13 +77124,13 @@
    "quants_checked": "2026-12-08",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 5.49,
+   "score": 5.59,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Vidu S3 è una famiglia di due modelli video in tempo reale (Avatar e Editing), con supporto anche all'inferenza offline. Avatar genera un personaggio interattivo con lip sync e movimento del corpo; Editing trasforma un feed di camera o un video registrato, seguendo il movimento della sorgente. Il testo indica adattamento a più GPU consumer per lo streaming a 1080p.",
     "features": [
@@ -77088,8 +77170,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 528,
-    "downloads": 20163,
+    "likes": 601,
+    "downloads": 24717,
     "trending": 253,
     "trend_rank": 26,
     "watched_org": true
@@ -77212,47 +77294,47 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 19395
+     "downloads": 467308
     },
     {
      "id": "cstr/cohere-transcribe-2.0-nano-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1184
+     "downloads": 11472
     },
     {
-     "id": "sakasegawa/cohere-transcribe-2.0-nano-GGUF",
+     "id": "ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 232
+     "downloads": 2749
     },
     {
      "id": "mlx-community/cohere-transcribe-2.0-nano-8bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 428
+     "downloads": 2042
     },
     {
      "id": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
      "format": "altro",
      "nvfp4": false,
      "official": true,
-     "downloads": 221
+     "downloads": 1297
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 8.95,
+   "score": 9.0,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "cohere-transcribe-2.0-nano è un modello ASR (riconoscimento vocale) open-weight da 450M parametri, con licenza Apache 2.0, per 14 lingue. Rispetto alla release precedente (cohere-transcribe-03-2026) supera la media su tutte le 14 lingue con un quarto dei parametri, e aggiunge timestamp a livello di parola, rilevamento automatico della lingua e forced alignment. È adatto a trascrizione offline/online e a scenari in cui servono modelli compatti e veloci, con la variante full (2.0) più accurata ma più grande.",
     "features": [
@@ -77401,9 +77483,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 316,
+    "likes": 336,
     "downloads": 0,
-    "trending": 118,
+    "trending": 60,
     "trend_rank": 68
    },
    "links": {
@@ -77520,18 +77602,32 @@
    },
    "quants": [
     {
-     "id": "yykt/Irodori-TTS-v5-Small-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 0
-    },
-    {
      "id": "sakasegawa/Irodori-TTS-v5-Small-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 33056
+    },
+    {
+     "id": "p1atdev/Irodori-TTS-v5-Small-Sref-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 3984
+    },
+    {
+     "id": "yykt/Irodori-TTS-v5-Small-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 1405
+    },
+    {
+     "id": "mlx-community/Irodori-TTS-v5-Small-8bit",
+     "format": "MLX",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 132
     },
     {
      "id": "Aratako/Irodori-TTS-v5-Small-Quantized",
@@ -77541,16 +77637,16 @@
      "downloads": 0
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.25,
+   "score": 7.27,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Irodori-TTS-v5-Small è un modello text-to-speech giapponese da circa 1.19B parametri, basato su un Rectified Flow Diffusion Transformer (RF-DiT) con latenti DACVAE continui. Supporta voice cloning zero-shot, voice design tramite caption testuale, controllo dello stile e dei tag inline, e continuazione di registrazioni esistenti, fino a 60 secondi per generazione. È adatto soprattutto a sintesi vocale in giapponese con controllo fine di emozione, ritmo e suoni non verbali.",
     "features": [
@@ -77737,8 +77833,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 48,
-    "downloads": 3427,
+    "likes": 95,
+    "downloads": 10652,
     "trending": 46,
     "trend_rank": 81
    },
@@ -77863,13 +77959,13 @@
      "downloads": 0
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
-   "score": 6.52,
+   "hf_checked": "2026-12-16",
+   "score": 6.78,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Chronos-3 è una famiglia di modelli pretrainati per il forecasting di serie temporali, in 5 taglie (da 25M a 1.5B parametri), con forecasting zero-shot univariato, multivariato e covariate-informed. chronos-3-base (473M) è dichiarato come near-best accuracy a circa metà costo di large, e richiede una GPU. Rispetto a Chronos-2 aggiunge contesto fino a 32.768, 103 livelli di quantile, aggregazioni (sum/max/min) e steering con testo.",
     "features": [
@@ -78018,8 +78114,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 196,
-    "downloads": 2203,
+    "likes": 311,
+    "downloads": 3117,
     "trending": 95,
     "trend_rank": 82
    },
@@ -78136,16 +78232,16 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.07,
+   "score": 7.24,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "updated": "2026-12-08"
   },
   "frisson-labs/Syte-80M": {
@@ -78185,8 +78281,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 45,
-    "downloads": 95,
+    "likes": 128,
+    "downloads": 562,
     "trending": 44,
     "trend_rank": 84
    },
@@ -78303,13 +78399,13 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
-   "score": 6.5,
+   "hf_checked": "2026-12-16",
+   "score": 6.9,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Syte-80M è una policy da circa 80M parametri per il controllo di Counter-Strike 2 a partire da stato strutturato di gioco, adattata con reinforcement learning online contro bot Elite. Rispetto al modello pre-RL introduce il rinforzo online con regolarizzazione KL e una separazione tra controllo del combattimento in tempo reale e gestione dell'economia in freeze-time. È pensato esclusivamente per server privati/custom e ricerca offline, non per matchmaking ufficiale Valve, server VAC o piattaforme competitive.",
     "features": [
@@ -78370,7 +78466,7 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 7,
+    "likes": 15,
     "downloads": 0,
     "trending": null,
     "watched_org": true
@@ -78383,13 +78479,13 @@
    "quants_checked": "2026-12-08",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 4.31,
+   "score": 4.58,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Vernier è un modello di Ai2 che, partendo dalle previsioni HRRR della NOAA a 3 km, produce mappe a 100 m di temperatura a 2 m, punto di rugiada a 2 m e vento a 10 m fino a 48 ore di anticipo, addestrato su osservazioni delle stazioni meteo. Non è un modello linguistico ma un transformer per dati meteorologici gridati, disponibile in due varianti: Vernier-Det (deterministico) e Vernier-Prob (ensemble per stimare l'incertezza). Il testo lo indica per ricerca sul downscaling meteorologico e per applicazioni come incendi, agricoltura o studi sul calore urbano, non per previsioni operative.",
     "features": [
@@ -78482,8 +78578,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 12,
-    "downloads": 1084,
+    "likes": 13,
+    "downloads": 1297,
     "trending": null,
     "watched_org": true
    },
@@ -78600,16 +78696,16 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.5,
+   "score": 6.53,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "cohere-transcribe-2.0-nano-vllm è una versione dei pesi di Cohere Transcribe 2 Nano reimpacchettata nel layout che vLLM legge, quindi pensata per il servizio di trascrizione audio (ASR) ad alta concorrenza. Il testo non riporta novità architetturali del modello: la novità è il packaging per vLLM e la configurazione del server. Adatto a trascrizione audio con molte richieste parallele e timestamp a livello di parola.",
     "features": [
@@ -78649,8 +78745,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 29,
-    "downloads": 3105,
+    "likes": 31,
+    "downloads": 3573,
     "trending": null,
     "watched_org": true
    },
@@ -78767,16 +78863,16 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.83,
+   "score": 6.85,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Cohere Transcribe 2 (versione repackaged per vLLM, pesi identici al modello CohereLabs/cohere-transcribe-2.0) è un modello di riconoscimento vocale (ASR) con licenza Apache 2.0. Il testo fornisce solo istruzioni per il deploy come server OpenAI-compatibile su vLLM con flag orientati al throughput e rimanda alla model card originale per benchmark e dettagli tecnici. Adatto alla trascrizione audio con molte richieste concorrenti.",
     "features": [
@@ -78829,7 +78925,7 @@
    ],
    "score": 8.7,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Cohere Transcribe 2 Nano è un modello open-weight di riconoscimento vocale (ASR) da 450M parametri, rilasciato sotto Apache 2.0 con pesi su Hugging Face. Rispetto al Transcribe originale raggiunge accuratezza simile con un quarto delle dimensioni, con timestamp a livello di parola, rilevamento automatico della lingua e modalità verbatim/clean. È adatto alla trascrizione rapida e accurata on-device o in cloud privato, anche su laptop di uso quotidiano.",
     "features": [
@@ -78983,7 +79079,7 @@
    ],
    "score": 7.9,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Cohere ASR v2 è un modello di riconoscimento vocale (speech-to-text) di tipo Conformer encoder-decoder, successore di Cohere ASR, disponibile in due taglie: 2.15B parametri e una versione 'nano' da 0.45B. È integrato in transformers v5.27.0 e adatto alla trascrizione multilingue (14 lingue) con timestamp a livello di parola.",
     "features": [
@@ -79023,7 +79119,7 @@
    "weights_available": true,
    "signals": {
     "likes": 700,
-    "downloads": 8813,
+    "downloads": 9788,
     "trending": null
    },
    "links": {
@@ -79144,7 +79240,7 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 3268
+     "downloads": 3709
     },
     {
      "id": "elon-trump/pixtral-12b-2409-w4a16-gptq",
@@ -79154,14 +79250,14 @@
      "downloads": 2
     },
     {
-     "id": "unsloth/Pixtral-12B-2409-unsloth-bnb-4bit",
+     "id": "unsloth/Pixtral-12B-2409-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 818
+     "downloads": 966
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "first_seen": "2026-12-08",
    "mentions": [
     {
@@ -79173,14 +79269,14 @@
      "source": "GitHub"
     }
    ],
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "checks": [
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
    "score": 12.06,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "deep": {
     "tldr": "Il testo fornito non riguarda Pixtral-12B-2409 ma il repository GitHub 'hi-harness', un progetto open source per trasformare Codex, Pi o OpenClaw in un assistente personale proattivo con goal persistenti, memoria a lungo termine e gestione delle notifiche. Non contiene alcun dato tecnico, benchmark o specifica del modello Pixtral.",
     "features": [
@@ -79363,85 +79459,92 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 981,
-    "downloads": 79177,
+    "likes": 980,
+    "downloads": 16237,
     "trending": null
    },
    "gated": false,
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "quants": [
     {
      "id": "vultr/Hy3-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 36032
-    },
-    {
-     "id": "bartowski/Hy3-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 6094
+     "downloads": 35942
     },
     {
      "id": "AngelSlim/Hy3-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 5835
+     "downloads": 5001
+    },
+    {
+     "id": "bartowski/Hy3-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 4161
     },
     {
      "id": "RedHatAI/Hy3-NVFP4-FP8",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 133
+     "downloads": 120
     },
     {
-     "id": "kodelow/Hy3-NVFP4-W4A16",
+     "id": "LibertAIDAI/Hy3-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 60
+     "downloads": 58
     },
     {
      "id": "auroter/Hy3-295B-A21B-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 31
+     "downloads": 28
     },
     {
      "id": "olka-fi/Hy3-MXFP4",
      "format": "MXFP4",
      "nvfp4": false,
      "official": false,
-     "downloads": 61
+     "downloads": 52
     },
     {
      "id": "cyankiwi/Hy3-AWQ-INT4",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 61
+     "downloads": 67
     },
     {
      "id": "AngelSlim/Hy3-GPTQ-Int4",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 139
+     "downloads": 130
     },
     {
      "id": "avlp12/Hy3-Alis-MLX-Dynamic",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 549
+     "downloads": 559
+    },
+    {
+     "id": "turboderp/Hy3-exl3",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 14
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "score": 7.19,
    "newer": {
     "id": "tencent/Hy4-base",
@@ -79449,7 +79552,7 @@
     "released": "2026-11-18",
     "url": "https://huggingface.co/tencent/Hy4-base"
    },
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "aa": {
     "intelligence": null,
     "coding": null,
@@ -79618,87 +79721,87 @@
    "weights_available": true,
    "signals": {
     "likes": 631,
-    "downloads": 111811,
+    "downloads": 95671,
     "trending": null
    },
    "gated": false,
-   "hf_checked": "2026-12-08",
+   "hf_checked": "2026-12-16",
    "quants": [
     {
      "id": "TheDrummer/Cydonia-24B-v4.3-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 173775
+     "downloads": 146071
     },
     {
      "id": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 97147
+     "downloads": 122793
     },
     {
      "id": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 72881
+     "downloads": 81903
     },
     {
      "id": "gratex/mistral-small-3.2-24b-Instruct-2506-NVFP4A16",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 47
+     "downloads": 42
     },
     {
      "id": "stelterlab/Mistral-Small-3.2-24B-Instruct-2506-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 17968
+     "downloads": 18041
     },
     {
      "id": "Infermatic/Cydonia-24B-v4.3-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 51
+     "downloads": 59
     },
     {
      "id": "jeffcookio/Mistral-Small-3.2-24B-Instruct-2506-awq-sym",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 1976
+     "downloads": 1879
     },
     {
      "id": "gratex/mistral-small-3.2-24b-Instruct-GPTQ-W4A16",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 15982
+     "downloads": 16182
     },
     {
      "id": "lmstudio-community/Mistral-Small-3.2-24B-Instruct-2506-MLX-6bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 16753
+     "downloads": 16298
     },
     {
      "id": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 3020
+     "downloads": 2349
     }
    ],
-   "quants_checked": "2026-12-08",
+   "quants_checked": "2026-12-16",
    "score": 9.52,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "aa": {
     "intelligence": null,
     "coding": null,
@@ -79718,7 +79821,7 @@
    "mentions": [],
    "score": 2.0,
    "newer": null,
-   "newer_checked": "2026-12-08",
+   "newer_checked": "2026-12-16",
    "aa": {
     "intelligence": null,
     "coding": null,
@@ -80062,9 +80165,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 519,
-    "downloads": 17995,
-    "trending": 304,
+    "likes": 586,
+    "downloads": 19452,
+    "trending": 290,
     "trend_rank": 38,
     "watched_org": true
    },
@@ -80080,7 +80183,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 6.94,
+   "score": 6.99,
    "newer": null,
    "newer_checked": "2026-12-09",
    "deep": {
@@ -80142,9 +80245,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1515,
-    "downloads": 12974,
-    "trending": 600,
+    "likes": 1590,
+    "downloads": 14787,
+    "trending": 626,
     "trend_rank": 54,
     "watched_org": true
    },
@@ -80308,7 +80411,7 @@
    "first_seen": "2026-12-09",
    "mentions": [],
    "hf_checked": "2026-12-09",
-   "score": 10.36,
+   "score": 10.38,
    "newer": null,
    "newer_checked": "2026-12-09",
    "deep": {
@@ -81098,7 +81201,7 @@
    "weights_available": true,
    "signals": {
     "likes": 28,
-    "downloads": 1157,
+    "downloads": 1344,
     "trending": null,
     "watched_org": true
    },
@@ -81741,9 +81844,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 932,
-    "downloads": 352488,
-    "trending": 536,
+    "likes": 1041,
+    "downloads": 384341,
+    "trending": 571,
     "trend_rank": 65
    },
    "links": {
@@ -81766,7 +81869,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 5.67,
+   "score": 5.72,
    "newer": null,
    "newer_checked": "2026-12-10",
    "updated": "2026-12-10"
@@ -82435,7 +82538,7 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 18,
+    "likes": 19,
     "downloads": 0,
     "trending": null,
     "watched_org": true
@@ -82561,7 +82664,7 @@
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.65,
+   "score": 6.67,
    "newer": null,
    "newer_checked": "2026-12-10",
    "deep": {
@@ -82881,9 +82984,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 208,
-    "downloads": 1973,
-    "trending": 129,
+    "likes": 237,
+    "downloads": 2530,
+    "trending": 133,
     "watched_org": true
    },
    "links": {
@@ -83027,7 +83130,7 @@
     }
    ],
    "hf_checked": "2026-12-11",
-   "score": 16.79,
+   "score": 16.84,
    "newer": null,
    "newer_checked": "2026-12-11",
    "deep": {
@@ -84006,9 +84109,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 374,
-    "downloads": 4565,
-    "trending": 300,
+    "likes": 448,
+    "downloads": 5783,
+    "trending": 320,
     "watched_org": true
    },
    "links": {
@@ -84160,7 +84263,7 @@
     }
    ],
    "hf_checked": "2026-12-12",
-   "score": 14.62,
+   "score": 14.69,
    "newer": null,
    "newer_checked": "2026-12-12",
    "deep": {
@@ -84589,9 +84692,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 334,
-    "downloads": 1537,
-    "trending": 267,
+    "likes": 403,
+    "downloads": 2170,
+    "trending": 281,
     "trend_rank": 47
    },
    "links": {
@@ -84757,7 +84860,7 @@
    "checks": [
     "MoE senza numero di parametri attivi: velocità stimata come modello denso."
    ],
-   "score": 7.27,
+   "score": 7.35,
    "newer": null,
    "newer_checked": "2026-12-13",
    "deep": {
@@ -85016,7 +85119,7 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 11,
+    "likes": 12,
     "downloads": 0,
     "trending": null,
     "watched_org": true
@@ -85033,7 +85136,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 4.47,
+   "score": 4.5,
    "newer": null,
    "newer_checked": "2026-12-14",
    "deep": {
@@ -85203,8 +85306,8 @@
    "context": 1048576,
    "modality": "text+image->text",
    "pricing": {
-    "in": 0.1,
-    "out": 0.4
+    "in": 0.3,
+    "out": 1.2
    },
    "free_on_openrouter": false,
    "knowledge_cutoff": null,
@@ -85276,9 +85379,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 2112,
-    "downloads": 0,
-    "trending": 1911,
+    "likes": 2855,
+    "downloads": 22018,
+    "trending": 2484,
     "trend_rank": 2,
     "watched_org": true
    },
@@ -85468,7 +85571,7 @@
    "checks": [
     "MoE senza numero di parametri attivi: velocità stimata come modello denso."
    ],
-   "score": 19.49,
+   "score": 19.61,
    "newer": null,
    "newer_checked": "2026-12-15",
    "deep": {
@@ -85512,7 +85615,14 @@
     "date": "2026-12-15",
     "by": "anthropic/claude-haiku-5.5"
    },
-   "updated": "2026-12-15"
+   "updated": "2026-12-15",
+   "aa": {
+    "intelligence": 41,
+    "coding": null,
+    "agentic": null,
+    "variant": "Max",
+    "slug": "deepseek/deepseek-v4.1-flash-20261214"
+   }
   },
   "ukisai/Swift-Qwen4-35B-A3B-Basalt": {
    "id": "ukisai/Swift-Qwen4-35B-A3B-Basalt",
@@ -85531,9 +85641,9 @@
    "arch": null,
    "weights_available": false,
    "signals": {
-    "likes": 108,
-    "downloads": 135415,
-    "trending": 75,
+    "likes": 139,
+    "downloads": 183710,
+    "trending": 81,
     "trend_rank": 87
    },
    "links": {
@@ -85544,7 +85654,7 @@
    "first_seen": "2026-12-15",
    "mentions": [],
    "hf_checked": "2026-12-15",
-   "score": 3.83,
+   "score": 3.93,
    "newer": null,
    "newer_checked": "2026-12-15",
    "updated": "2026-12-15"
@@ -85774,16 +85884,1002 @@
    "links": {},
    "first_seen": "2026-12-15",
    "mentions": [],
+   "score": 2.0,
+   "newer": null,
+   "newer_checked": "2026-12-15",
    "aa": {
     "intelligence": null,
     "coding": null,
     "agentic": null,
     "variant": null,
     "slug": "nace-ai/drex-max-v2-20261214"
+   }
+  },
+  "or:google/lyria-4": {
+   "id": "or:google/lyria-4",
+   "name": "Lyria 4",
+   "org": "Google",
+   "kind": "closed",
+   "released": "2026-12-15",
+   "or_id": "google/lyria-4",
+   "hf_id": null,
+   "context": 1048576,
+   "modality": "text+audio->text+audio",
+   "pricing": {
+    "in": 0.0,
+    "out": 0.0
    },
+   "free_on_openrouter": false,
+   "knowledge_cutoff": null,
+   "description": "",
+   "links": {
+    "openrouter": "https://openrouter.ai/google/lyria-4"
+   },
+   "first_seen": "2026-12-16",
+   "mentions": [
+    {
+     "item": "ae32fbd774cb",
+     "rel": 5,
+     "date": "2026-12-15",
+     "title": "Google DeepMind presenta Lyria 4 per la co-produzione musicale",
+     "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "source": "Google DeepMind"
+    }
+   ],
+   "score": 10.5,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "Lyria 4 è il nuovo modello di generazione musicale di Google, pensato come collaboratore in studio: pianifica una struttura timestampata del brano prima di generare l'audio, permette di partire da registrazioni proprie e di modificare singole sezioni o stem senza rigenerare tutto. È destinato a musicisti e produttori, con accesso tramite Google Flow Music, Gemini API, Google AI Studio e app Gemini per abbonati Google AI Ultra idonei.",
+    "features": [
+     "Pianificazione strutturata: analisi dell'audio in sezioni timestampate e creazione di un outline con BPM, strumentazione, stile e testi prima della generazione, per brani da 45 secondi a 5 minuti",
+     "Input audio di riferimento: possibilità di caricare uno stem (beat di batteria, loop di chitarra, linea di synth, take vocale), una melodia canticchiata o un clip di stile di 5-20 secondi come ancora per la generazione",
+     "Editing nativo: in-painting di finestre temporali specifiche (testi o passaggi strumentali), stem swap con isolamento/sostituzione di strumenti attorno a voce o melodia, genre flip su un intero brano",
+     "Traduzione dei testi tra inglese, spagnolo, francese, italiano, portoghese e giapponese mantenendo timbro, melodia e cadenza del cantante",
+     "Audio a 48kHz con brani fino a cinque minuti; watermark audio SynthID su ogni brano generato o modificato",
+     "Disponibilità su Google Flow Music (già disponibile), Gemini API e Google AI Studio (caricamenti solo strumentali, vocali in arrivo), Gemini app per abbonati Ultra in anteprima, Gemini for business via API in private preview, YouTube Dream Track"
+    ],
+    "benchmarks": [],
+    "params": "",
+    "context": "",
+    "availability": "Accesso tramite Google Flow Music, Gemini API, Google AI Studio, app Gemini (anteprima per abbonati Google AI Ultra idonei) e Gemini for business via API in private preview; prezzi non indicati nel testo; pesi aperti non dichiarati",
+    "local_tips": "",
+    "hw_claims": "",
+    "source": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "or:juice/juice-1": {
+   "id": "or:juice/juice-1",
+   "name": "Juice 1",
+   "org": "MagicPath",
+   "kind": "closed",
+   "released": "2026-12-15",
+   "or_id": "juice/juice-1",
+   "hf_id": null,
+   "context": 32000,
+   "modality": "text+image->text",
+   "pricing": {
+    "in": 4.0,
+    "out": 22.0
+   },
+   "free_on_openrouter": false,
+   "knowledge_cutoff": null,
+   "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+   "links": {
+    "openrouter": "https://openrouter.ai/juice/juice-1"
+   },
+   "first_seen": "2026-12-16",
+   "mentions": [],
    "score": 2.0,
    "newer": null,
-   "newer_checked": "2026-12-15"
+   "newer_checked": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "or:scaledown/toolcall-fast": {
+   "id": "or:scaledown/toolcall-fast",
+   "name": "Toolcall Fast (free)",
+   "org": "ScaleDown",
+   "kind": "closed",
+   "released": "2026-12-15",
+   "or_id": "scaledown/toolcall-fast",
+   "hf_id": null,
+   "context": 100000,
+   "modality": "text->text",
+   "pricing": {
+    "in": 0.0,
+    "out": 0.0
+   },
+   "free_on_openrouter": true,
+   "knowledge_cutoff": null,
+   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "links": {
+    "openrouter": "https://openrouter.ai/scaledown/toolcall-fast"
+   },
+   "first_seen": "2026-12-16",
+   "mentions": [],
+   "score": 2.0,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  "apple/FLiTo": {
+   "id": "apple/FLiTo",
+   "name": "FLiTo",
+   "org": "apple",
+   "kind": "open",
+   "released": "2026-12-14",
+   "hf_id": "apple/FLiTo",
+   "pipeline": "image-to-3d",
+   "license": "apple-amlr",
+   "gated": false,
+   "params_b": null,
+   "params_source": null,
+   "active_b": null,
+   "context": null,
+   "arch": null,
+   "weights_available": true,
+   "signals": {
+    "likes": 9,
+    "downloads": 0,
+    "trending": null,
+    "watched_org": true
+   },
+   "links": {
+    "hf": "https://huggingface.co/apple/FLiTo"
+   },
+   "vram": null,
+   "quants": [],
+   "quants_checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "mentions": [],
+   "hf_checked": "2026-12-16",
+   "checks": [
+    "Numero di parametri non determinato: niente stima della VRAM."
+   ],
+   "score": 4.4,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "FLiTo è un modello image-to-3D one-step di Apple, distillato da un teacher flow-matching di LiTo, che genera i token latenti del tokenizer LiTo e li decodifica in 3D Gaussians con aspetto dipendente dal punto di vista e in mesh. Dichiara 0,2 s su B200 e 3,2 s su MacBook M5 Max, quindi è adatto a generazione 3D rapida sia su GPU sia in locale su Mac.",
+    "features": [
+     "Generatore one-step (flito_1step.ckpt) più varianti a 4 step (init DMD o MF) e un teacher flow-matching a 25 step Heun con CFG 3.0",
+     "Output: 3D Gaussians con aspetto view-dependent e mesh, tramite il tokenizer LiTo (Surface Light Field Tokenization)",
+     "Input di 518 x 518 per tutti i generatori",
+     "Demo FastAPI con --checkpoint_url per selezionare altri modelli e --enable_pbr_mesh per la mesh PBR (work in progress)",
+     "Licenza Apple Machine Learning Research Model; dipendenze runtime (DINOv2 Apache-2.0, BRIA RMBG-2.0 solo non commerciale) con licenze proprie"
+    ],
+    "benchmarks": [],
+    "params": "",
+    "context": "",
+    "availability": "Pesi aperti su Hugging Face (apple/FLiTo) con licenza apple-amlr; codice su GitHub (apple-aiml-research/ml-flito); setup su Mac o Linux con GPU NVIDIA; demo e recipe di training scaricano i checkpoint in artifacts/checkpoints/",
+    "local_tips": "Eseguire la demo con: pixi run python demos/flito/fastapi_flito_demo.py --port 8000; per altri checkpoint usare --checkpoint_url con URL o path locale; download con: pixi run hf download apple/FLiTo <file> --local-dir checkpoints; i generatori richiedono immagini 518 x 518",
+    "hw_claims": "Tempi dichiarati (media su 50 oggetti Objaverse, da immagine a 3D Gaussians, esclusi background removal e salvataggio): flito_1step 0,2 s su B200 e 3,2 s su M5 Max; flito_4step_dmdinit 0,3 s su B200 e 8,5 s su M5 Max; flito_4step_mfinit 0,4 s su B200 e 9 s su M5 Max; flito_teacher_fm 5,1 s su B200 e 188 s su M5 Max. Dimensioni file: flito_1step 4,1 GB; flito_4step_dmdinit 3,6 GB;…",
+    "source": "https://huggingface.co/apple/FLiTo",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "openbmb/VoxCPM2": {
+   "id": "openbmb/VoxCPM2",
+   "name": "VoxCPM2",
+   "org": "openbmb",
+   "kind": "open",
+   "released": "2026-04-03",
+   "hf_id": "openbmb/VoxCPM2",
+   "pipeline": "text-to-speech",
+   "license": "apache-2.0",
+   "gated": false,
+   "params_b": 2.29,
+   "params_source": "safetensors",
+   "active_b": null,
+   "context": null,
+   "arch": null,
+   "weights_available": true,
+   "signals": {
+    "likes": 1368,
+    "downloads": 1279542,
+    "trending": null
+   },
+   "links": {
+    "hf": "https://huggingface.co/openbmb/VoxCPM2"
+   },
+   "vram": {
+    "level": "ok",
+    "mode": "bf16",
+    "label": "BF16 nativo",
+    "text": "Gira su RTX 5090 senza quantizzare (BF16), 4.3 GB di pesi",
+    "best_quant": "BF16",
+    "quantized": false,
+    "native_best": "FP8",
+    "gguf_best": "BF16",
+    "tight": null,
+    "native_gb": 4.3,
+    "ref_ctx": 32768,
+    "tok_s": null,
+    "kv_known": false,
+    "is_moe": false,
+    "offload": null,
+    "options": [
+     {
+      "q": "BF16",
+      "native": false,
+      "gb": 5.1,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q8_0",
+      "native": false,
+      "gb": 3.1,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q6_K",
+      "native": false,
+      "gb": 2.5,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q5_K_M",
+      "native": false,
+      "gb": 2.3,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q4_K_M",
+      "native": false,
+      "gb": 2.1,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "IQ4_XS",
+      "native": false,
+      "gb": 1.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "Q3_K_M",
+      "native": false,
+      "gb": 1.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "IQ2_M",
+      "native": false,
+      "gb": 1.5,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "FP8",
+      "native": true,
+      "gb": 3.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     },
+     {
+      "q": "NVFP4",
+      "native": true,
+      "gb": 2.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": null,
+      "tok_s": null
+     }
+    ]
+   },
+   "quants": [
+    {
+     "id": "DennisHuang648/VoxCPM2-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 72387
+    },
+    {
+     "id": "ggml-org/VoxCPM2-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 67691
+    },
+    {
+     "id": "cstr/voxcpm2-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 22079
+    },
+    {
+     "id": "ShinePixelOrg/VoxCPM2-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 53
+    },
+    {
+     "id": "ajh-code/VoxCPM2-FP8-W8A8",
+     "format": "FP8",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 46
+    },
+    {
+     "id": "aufklarer/VoxCPM2-MLX-int4",
+     "format": "MLX",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 738
+    },
+    {
+     "id": "mlboydaisuke/VoxCPM2-CoreAI",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 614
+    }
+   ],
+   "quants_checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "mentions": [
+    {
+     "item": "105411298a1f",
+     "rel": 6,
+     "date": "2026-12-15",
+     "title": "localdive: computer use audio completamente locale per Mac, Windows e Linux",
+     "url": "https://github.com/EschatiaLabs/localdive",
+     "source": "GitHub"
+    }
+   ],
+   "hf_checked": "2026-12-16",
+   "checks": [
+    "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
+   ],
+   "score": 11.62,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "Il testo non è una model card di VoxCPM2 ma il README di localdive, un assistente desktop locale open source (Apache-2.0) che combina quattro componenti: VoxCPM o un voice locale per parlare, Deixis per vedere e cliccare, un decision model che sceglie le azioni e un modello linguistico per le risposte. VoxCPM è citato come opzione per voce e voice cloning, ma il testo non ne descrive architettura o novità. Adatto a chi vuole un computer use vocale completamente on-device su Mac, Windows e Linux.",
+    "features": [
+     "localdive è un assistente desktop vocale locale, con quattro parti intercambiabili: voce (VoxCPM o sherpa-onnx con Kokoro/Piper e Moonshine), Deixis per vedere e puntare/cliccare, decision model per scegliere ogni azione con un forward pass e una probabilità,…",
+     "Modalità Do (esegue il task: click, digitazione, scroll, drag, apertura app, tasti) e modalità Show me (indica il controllo e spiega il passo successivo senza cliccare)",
+     "Decision model con profili per lingua: Deem-4B (inglese), Karar-4B (turco), Wähler-4B (tedesco), oppure modelli Qwen standard; il decider legge i logprobs del primo token e richiede Ollama 0.12.11 o superiore",
+     "Voce opzionale con full-duplex: l'utente può interrompere l'assistente parlando, correggere durante un task e usare la voce o la digitazione",
+     "Integrazione con MCP (Claude Desktop, Claude Code) e plugin nativo per Hermes Agent con 12 tool",
+     "Privacy dichiarata: con endpoint locali screenshot, audio e prompt restano sul computer; nessuna telemetria e nessun account; il download iniziale dei modelli richiede rete",
+     "Licenza Apache-2.0 per il software; pesi dei modelli e asset vocali hanno licenze proprie elencate nel registry dei modelli"
+    ],
+    "benchmarks": [],
+    "params": "",
+    "context": "",
+    "availability": "localdive è distribuito via npm (npx localdive), Homebrew, Scoop, uv, pipx, pnpm, Bun o da sorgente; supporta macOS, Windows e Linux (Wayland con limitazioni, consigliato X11); i modelli girano via Ollama o endpoint compatibili OpenAI",
+    "local_tips": "Installare Ollama 0.12.11+; eseguire `localdive setup` per approvare i download dei modelli del profilo consigliato; su Debian/Ubuntu installare libportaudio2, libegl1, libgl1, libxkbcommon-x11-0, libxcb-cursor0; su Linux usare sessione X11",
+    "hw_claims": "",
+    "source": "https://github.com/EschatiaLabs/localdive",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16": {
+   "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "name": "NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "org": "nvidia",
+   "kind": "open",
+   "released": "2026-11-06",
+   "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "pipeline": "feature-extraction",
+   "license": "openmdw-1.1",
+   "gated": false,
+   "params_b": 8.49,
+   "params_source": "safetensors",
+   "active_b": null,
+   "context": 262144,
+   "arch": {
+    "layers": 34,
+    "hidden": 4096,
+    "heads": 32,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "full_layers": 34,
+    "sliding_layers": 0,
+    "window": null,
+    "linear_layers": 0,
+    "linear_state_bytes": 0,
+    "mla_dim": null,
+    "experts": null,
+    "experts_active": null,
+    "moe_inter": null,
+    "dense_layers": 0,
+    "inter": 14336,
+    "vocab": 131072,
+    "tied": false,
+    "max_ctx": 262144
+   },
+   "weights_available": true,
+   "signals": {
+    "likes": 33,
+    "downloads": 939,
+    "trending": null
+   },
+   "links": {
+    "hf": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+   },
+   "vram": {
+    "level": "ok",
+    "mode": "bf16",
+    "label": "BF16 nativo",
+    "text": "Gira su RTX 5090 senza quantizzare (BF16), 15.8 GB di pesi",
+    "best_quant": "BF16",
+    "quantized": false,
+    "native_best": "FP8",
+    "gguf_best": "BF16",
+    "tight": null,
+    "native_gb": 15.8,
+    "ref_ctx": 32768,
+    "tok_s": null,
+    "kv_known": true,
+    "is_moe": false,
+    "offload": null,
+    "options": [
+     {
+      "q": "BF16",
+      "native": false,
+      "gb": 21.1,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 108844,
+      "tok_s": null
+     },
+     {
+      "q": "Q8_0",
+      "native": false,
+      "gb": 13.6,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 167098,
+      "tok_s": null
+     },
+     {
+      "q": "Q6_K",
+      "native": false,
+      "gb": 11.6,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 182172,
+      "tok_s": null
+     },
+     {
+      "q": "Q5_K_M",
+      "native": false,
+      "gb": 10.7,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 188815,
+      "tok_s": null
+     },
+     {
+      "q": "Q4_K_M",
+      "native": false,
+      "gb": 9.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 195458,
+      "tok_s": null
+     },
+     {
+      "q": "IQ4_XS",
+      "native": false,
+      "gb": 9.3,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 200057,
+      "tok_s": null
+     },
+     {
+      "q": "Q3_K_M",
+      "native": false,
+      "gb": 9.0,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 202612,
+      "tok_s": null
+     },
+     {
+      "q": "IQ2_M",
+      "native": false,
+      "gb": 7.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 212066,
+      "tok_s": null
+     },
+     {
+      "q": "FP8",
+      "native": true,
+      "gb": 13.4,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 168886,
+      "tok_s": null
+     },
+     {
+      "q": "NVFP4",
+      "native": true,
+      "gb": 9.5,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 198013,
+      "tok_s": null
+     }
+    ]
+   },
+   "quants": [
+    {
+     "id": "parasite6/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4-GGUF",
+     "format": "GGUF",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 0
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": true,
+     "downloads": 742
+    },
+    {
+     "id": "MrKingLollipop/NVIDIA-Nemotron-3.5-Decision-8B-MLX-8bit",
+     "format": "MLX",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 0
+    }
+   ],
+   "quants_checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "mentions": [
+    {
+     "item": "5bd7598fafbd",
+     "rel": 8,
+     "date": "2026-12-15",
+     "title": "NVIDIA Nemotron 3.5 Decision: decisioni rapide e accurate per agenti AI",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "source": "NVIDIA Developer"
+    }
+   ],
+   "hf_checked": "2026-12-16",
+   "score": 14.28,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "NVIDIA Nemotron 3.5 Decision è un modello open e personalizzabile da 8B che, invece di generare testo, restituisce direttamente una probabilità per ciascuna opzione di una lista definita dall'utente, a partire da uno stato e da una domanda. È pensato per decisioni rapide dentro sistemi agentici (sicurezza, routing, triage, reranking) e può essere post-addestrato su dati propri.",
+    "features": [
+     "Modello di tipo 'decision' (non generativo): legge stato, domanda e opzioni insieme e restituisce una probabilità per ogni opzione, senza generare testo",
+     "Due modalità selezionabili: fast mode (una lettura dello stato per rispondere a più domande) e accurate mode (stato e domanda letti insieme, utile su input lunghi)",
+     "Probabilità in output, utilizzabili per inoltrare le decisioni a bassa confidenza a un modello più grande o a una persona",
+     "Open e post-addestrabile con le ricette open di NVIDIA NeMo AutoModel e PyTorch",
+     "Disponibile in formato NVFP4 (consigliato) e BF16",
+     "Licenza dichiarata nei metadati: openmdw-1.1"
+    ],
+    "benchmarks": [
+     {
+      "name": "Decision Index (Hugging Face) – latenza mediana",
+      "score": "~18 ms per decisione su una…",
+      "vs": []
+     },
+     {
+      "name": "local.ai Decision Index (EXO Labs) su NVIDIA DGX Spark",
+      "score": "posizionato sulla frontiera…",
+      "vs": []
+     },
+     {
+      "name": "CrowdStrike – triage detection cybersecurity",
+      "score": "+15% di accuratezza relativa…",
+      "vs": []
+     },
+     {
+      "name": "Thoughtworks – banking-assistant benchmark",
+      "score": "59 di 66 prompt injection…",
+      "vs": [
+       {
+        "model": "Nemotron 3.5 Lightning (reasoning)",
+        "score": "14,2 s per messaggio sugli…"
+       }
+      ]
+     },
+     {
+      "name": "SAP – invoice-to-pay workflow",
+      "score": "98,7% di 4.062 decisioni…",
+      "vs": []
+     },
+     {
+      "name": "Docusign – classificazione documenti (F1, dopo LoRA breve)",
+      "score": "da ~66% a ~82%",
+      "vs": []
+     },
+     {
+      "name": "Docusign – task legale (accordo con giudizi di riferimento, dopo fine-tune di…",
+      "score": "da ~93% a ~94%",
+      "vs": []
+     },
+     {
+      "name": "Plurai – proprio benchmark decisionale (post-training)",
+      "score": "da 37,6% a 52,3%",
+      "vs": []
+     },
+     {
+      "name": "WRITER – Palmyra Signal (lead scoring e intent)",
+      "score": "+17 punti di accuratezza dopo…",
+      "vs": []
+     }
+    ],
+    "params": "8B (8,49B dichiarati nei dati noti; il testo indica 'open, customizable 8B model')",
+    "context": "",
+    "availability": "Pesi aperti su Hugging Face (NVFP4 consigliato, oppure BF16). Hosted su OpenRouter e BLACKBOX.AI; deploy su Amazon SageMaker JumpStart, Google Cloud (Gemini for business o GKE) e Microsoft Foundry; GPU cloud e provider: Baseten, Crusoe, DeepInfra, GMI Cloud, Lambda. Deploy con NVIDIA NIM su NGC. Prezzi non indicati nel testo.",
+    "local_tips": "Eseguibile in locale o su GPU proprie con vLLM, SGLang o llama.cpp. Formato NVFP4 raccomandato da NVIDIA; nessuna indicazione su sampling o parametri specifici nel testo.",
+    "hw_claims": "Latenza di ~18 ms per decisione misurata su una singola NVIDIA RTX PRO 6000 (dato del Decision Index). Misurazioni su NVIDIA DGX Spark nel benchmark local.ai di EXO Labs (valori numerici non riportati nel testo). Nessun requisito di VRAM o RAM dichiarato.",
+    "source": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "gradium/phonon-31m-en": {
+   "id": "gradium/phonon-31m-en",
+   "name": "phonon-31m-en",
+   "org": "gradium",
+   "kind": "open",
+   "released": "2026-10-19",
+   "hf_id": "gradium/phonon-31m-en",
+   "pipeline": "text-to-speech",
+   "license": "apache-2.0",
+   "gated": false,
+   "params_b": 0.04,
+   "params_source": "safetensors",
+   "active_b": null,
+   "context": 8192,
+   "arch": {
+    "layers": 6,
+    "hidden": 512,
+    "heads": 8,
+    "kv_heads": 8,
+    "head_dim": 64,
+    "full_layers": 6,
+    "sliding_layers": 0,
+    "window": null,
+    "linear_layers": 0,
+    "linear_state_bytes": 0,
+    "mla_dim": null,
+    "experts": null,
+    "experts_active": null,
+    "moe_inter": null,
+    "dense_layers": 0,
+    "inter": 2048,
+    "vocab": 4001,
+    "tied": false,
+    "max_ctx": 8192
+   },
+   "weights_available": true,
+   "signals": {
+    "likes": 214,
+    "downloads": 454332,
+    "trending": null
+   },
+   "links": {
+    "hf": "https://huggingface.co/gradium/phonon-31m-en"
+   },
+   "vram": {
+    "level": "ok",
+    "mode": "bf16",
+    "label": "BF16 nativo",
+    "text": "Gira su RTX 5090 senza quantizzare (BF16), 0.1 GB di pesi",
+    "best_quant": "BF16",
+    "quantized": false,
+    "native_best": "FP8",
+    "gguf_best": "BF16",
+    "tight": null,
+    "native_gb": 0.1,
+    "ref_ctx": 8192,
+    "tok_s": null,
+    "kv_known": true,
+    "is_moe": false,
+    "offload": null,
+    "options": [
+     {
+      "q": "BF16",
+      "native": false,
+      "gb": 0.9,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "Q8_0",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "Q6_K",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "Q5_K_M",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "Q4_K_M",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "IQ4_XS",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "Q3_K_M",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "IQ2_M",
+      "native": false,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "FP8",
+      "native": true,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     },
+     {
+      "q": "NVFP4",
+      "native": true,
+      "gb": 0.8,
+      "fits": true,
+      "comfy": true,
+      "max_ctx": 8192,
+      "tok_s": null
+     }
+    ]
+   },
+   "quants": [
+    {
+     "id": "gradium/phonon-31m-en-audiocpp",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": true,
+     "downloads": 36587
+    },
+    {
+     "id": "gradium/phonon-31m-en-llamacpp",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": true,
+     "downloads": 374
+    },
+    {
+     "id": "gradium/phonon-31m-en-compute-flow",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": true,
+     "downloads": 203
+    },
+    {
+     "id": "litert-community/phonon-31m-en",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 17118
+    }
+   ],
+   "quants_checked": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "mentions": [
+    {
+     "item": "a914997cff1f",
+     "rel": 6,
+     "date": "2026-12-15",
+     "title": "Phonon: tre modelli TTS open source da 12 a 22 MB",
+     "url": "https://huggingface.co/blog/phonon-small",
+     "source": "Hugging Face Blog"
+    }
+   ],
+   "hf_checked": "2026-12-16",
+   "score": 10.9,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "Gradium ha rilasciato sotto licenza CC BY-NC 4.0 (uso non commerciale) tre modelli text-to-speech open-weight in inglese da 4.5M, 6.8M e 13M parametri, più piccoli del Phonon 31M di ottobre, con download da 11.5 MB in quantizzazione q8. Il Phonon 13M risulta più accurato e preferito all'ascolto rispetto al 31M, e il modello è adatto a microcontrollori, wearable, browser e dispositivi embedded, con esecuzione completamente locale.",
+    "features": [
+     "Tre varianti: Phonon 4.5M (9 voci integrate nei pesi), Phonon 6.8M e 13M (voci personalizzate clonate o progettate in Gradium Studio)",
+     "Architettura: backbone transformer causale con tokenizer SentencePiece, un frame latente ogni 80 ms, flow-matching head e decoder codec Mimi ridotto da 10.3M a 2.7M parametri",
+     "Il backbone è ridotto con meno layer più stretti, distillato da un teacher Phonon più grande",
+     "Formati disponibili: safetensors full precision e GGUF quantizzato q8 (model.q8.gguf)",
+     "Licenza CC BY-NC 4.0: gratuito per ricerca e uso non commerciale",
+     "Tool e integrazione: uvx ptts per la generazione da riga di comando; supporto dichiarato per Python, browser, Swift, Android e C tramite il repo xn-ptts"
+    ],
+    "benchmarks": [
+     {
+      "name": "Elo (test di ascolto cieco, 1500 = media)",
+      "score": "1512",
+      "vs": [
+       {
+        "model": "Phonon 13M",
+        "score": "1563"
+       }
+      ]
+     }
+    ],
+    "params": "4.5M, 6.8M, 13M (solo rete principale; codec da 2.7M incluso nel file). Phonon 4.5M completo: 7.2M parametri. Phonon…",
+    "context": "8192",
+    "availability": "Pesi aperti su Hugging Face: gradium/phonon-4.5m-en-9voices, gradium/phonon-6.8m-en, gradium/phonon-13m-en. Licenza CC BY-NC 4.0. Nessun dato su API o prezzo nel testo. Piattaforme: Mac, iPhone (Core ML/ANE), WebGPU, CUDA (L4), NPU (VENTUNO Q), Raspberry Pi 5.",
+    "local_tips": "Quantizzazione q8 (model.q8.gguf) disponibile; quella full precision è in safetensors. Installazione e generazione tramite uvx ptts --lang en --model hf://gradium/phonon-13m-en. Integrazione con altri framework tramite il README del repo github.com/gradium-ai/xn-ptts.",
+    "hw_claims": "Dimensioni file: 4.5M 11.5 MB (q8) / 21.9 MB (full); 6.8M 14.6 MB (q8) / 26.2 MB (full); 13M 22.1 MB (q8) / 39.3 MB (full). Velocità (RTF / TTFA): Mac M5 Pro CPU 1 core KleidiAI 4.5M 93.5x/1ms, 6.8M 88.5x/1ms, 13M 82.0x/2ms; Mac M5 Pro WebGPU 288x/2ms, 267x/2ms, 238x/2ms; iPhone 16 Pro Core ML (ANE) 86.2x/4ms, 81.5x/4ms, 77.3x/6ms; L4 CUDA 127x/4ms, 120x/4ms, 114x/4ms; VENTUNO Q NPU 35.6x/6ms,…",
+    "source": "https://huggingface.co/blog/phonon-small",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "ann:geminidecision2": {
+   "id": "ann:geminidecision2",
+   "name": "Gemini Decision 2",
+   "org": "Google",
+   "kind": "announced",
+   "released": "2026-12-15",
+   "links": {
+    "announcement": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+   },
+   "first_seen": "2026-12-16",
+   "mentions": [
+    {
+     "item": "547eb3e54a83",
+     "rel": 8,
+     "date": "2026-12-15",
+     "title": "Google DeepMind annuncia Gemini Decision 2, modello frontier per le decisioni",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "source": "Google DeepMind"
+    }
+   ],
+   "aa": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "variant": null,
+    "slug": "google/gemini-decision-2-20261215"
+   },
+   "score": 9.4,
+   "newer": null,
+   "newer_checked": "2026-12-16",
+   "deep": {
+    "tldr": "Gemini Decision 2 è un modello di decisione (non generativo) di Google DeepMind che, dato un input multimodale (testo, immagini, audio, video, PDF) e un insieme di domande fisse, restituisce direttamente probabilità per ciascuna opzione in un solo passaggio. Rispetto a Gemini Decision 1 è più accurato e più veloce, a parità di prezzo, ed è indicato per valutazioni in massa, classificazione, routing, reranking in RAG e controlli di conformità su documenti lunghi.",
+    "features": [
+     "Modello di decisione: restituisce probabilità per opzioni (sì/no, scelta multipla, punteggio su rubrica) senza generare testo token per token",
+     "Input nativamente multimodale (testo, immagini, audio, video, PDF) con contesto fino a 256K token per richiesta",
+     "Punteggio 79 sull'Artificial Analysis Decision Index, a pari merito al primo posto, con +13 punti rispetto a Gemini Decision 1",
+     "Latenza end-to-end dell'API di 120-170 ms; più domande sullo stesso input vengono valutate in parallelo",
+     "Prezzo di 0,10 USD per 1M token di input e 0 USD per i token di output; nessun costo per thinking token variabile",
+     "Integrazione con Gemini Decisions API (v1beta), Google AI Studio, Gemini for business e framework di terze parti (OpenRouter, LangChain, LiteLLM, Pydantic AI, ecc.)"
+    ],
+    "benchmarks": [
+     {
+      "name": "Artificial Analysis Decision Index",
+      "score": "79",
+      "vs": []
+     }
+    ],
+    "params": "",
+    "context": "256K token",
+    "availability": "API (Gemini Decisions API) tramite Google AI Studio con tier gratuito per prototipazione; pubblico preview in Gemini for business su Google Cloud. Nessun peso aperto dichiarato. Prezzo: 0,10 USD / 1M token di input, 0 USD output.",
+    "local_tips": "",
+    "hw_claims": "",
+    "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-16",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-16"
+  },
+  "or:qwen/qwen3.8-flash": {
+   "id": "or:qwen/qwen3.8-flash",
+   "name": "Qwen3.8 Flash",
+   "org": "Qwen",
+   "kind": "closed",
+   "released": "2026-08-26",
+   "or_id": "qwen/qwen3.8-flash",
+   "hf_id": null,
+   "context": 1000000,
+   "modality": "text+image+video->text",
+   "pricing": {
+    "in": 0.15,
+    "out": 0.47
+   },
+   "free_on_openrouter": false,
+   "knowledge_cutoff": null,
+   "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
+   "links": {
+    "openrouter": "https://openrouter.ai/qwen/qwen3.8-flash"
+   },
+   "first_seen": "2026-12-16",
+   "mentions": [],
+   "aa": {
+    "intelligence": 28,
+    "coding": null,
+    "agentic": null,
+    "variant": null,
+    "slug": "qwen/qwen3.8-flash-20260826"
+   },
+   "or_evals": {
+    "gpqa_diamond": 88.6,
+    "tau_bench_verified_airline": 71.3
+   },
+   "score": 6.5,
+   "newer": null,
+   "newer_checked": "2026-12-16"
   }
  },
  "aliases": {
