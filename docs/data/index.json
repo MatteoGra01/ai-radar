@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "headline": "Ollama 0.40.23 porta Nemotron 3.5 Decision 8B in locale; DeepSeek Flash alza il coding",
+   "n_items": 25,
+   "n_models": 18
+  },
+  {
    "date": "2026-12-16",
    "headline": "Gemini Decision 2, Nemotron 3.5 Decision e Sakana Code: le novità del 16 dicembre",
    "n_items": 35,
@@ -193,7 +199,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-16T01:21:24Z",
+ "updated": "2026-12-17T11:46:02Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -217,9 +223,29 @@
  },
  "status": {
   "sources": {
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 4
+   },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 2
+   },
    "rss:r/LocalLLaMA": {
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
+   "rss:Hugging Face Blog": {
+    "ok": true,
+    "n": 1
+   },
+   "rss:OpenAI News": {
+    "ok": true,
+    "n": 1
+   },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 3
    },
    "rss:Ollama Blog": {
     "ok": true,
@@ -227,31 +253,15 @@
    },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 1
-   },
-   "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 5
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 5
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 8
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 3
+    "n": 4
    },
    "rss:Interconnects": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
-   "rss:NVIDIA Developer": {
+   "hackernews": {
     "ok": true,
-    "n": 2
+    "n": 20
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -261,17 +271,13 @@
     "ok": true,
     "n": 0
    },
-   "hackernews": {
-    "ok": true,
-    "n": 15
-   },
    "github": {
     "ok": true,
-    "n": 55
+    "n": 54
    },
    "openrouter": {
     "ok": true,
-    "n": 473
+    "n": 472
    },
    "hf_trending": {
     "ok": true,
@@ -283,19 +289,19 @@
    },
    "benchmarks:artificial-analysis": {
     "ok": true,
-    "n": 272
+    "n": 274
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 300
+    "n": 298
    },
    "papers:hf": {
     "ok": true,
-    "n": 96
+    "n": 166
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 338
+    "n": 363
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -307,30 +313,30 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 13
+    "n": 16
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 45,
-   "cost_usd": 0.0642,
+   "calls": 52,
+   "cost_usd": 0.0588,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 38,
-    "openrouter/anthropic/claude-haiku-5.5": 7
+    "openrouter/deepseek/deepseek-v4.1-flash": 41,
+    "openrouter/anthropic/claude-haiku-5.5": 11
    },
    "log": []
   },
-  "duration_s": 172
+  "duration_s": 170
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-16T00:00:30.163Z",
+  "as_of": "2026-12-17T00:00:37.191Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
   "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
-  "model_count": 272,
+  "model_count": 274,
   "task_type": null
  },
  "site": {
