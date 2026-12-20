@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "headline": "Ollama aggiunge NemoChonk via MLX; morel-flash nuovo modello lineare open",
+   "n_items": 18,
+   "n_models": 5
+  },
+  {
    "date": "2026-12-19",
    "headline": "Gemini Helium, GPT-Live-1.2 e Muse-Glimmer-1.5-30B NVFP4 per la RTX 5090",
    "n_items": 32,
@@ -211,7 +217,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-19T10:52:04Z",
+ "updated": "2026-12-20T10:55:23Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -235,31 +241,35 @@
  },
  "status": {
   "sources": {
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 3
-   },
    "rss:Simon Willison": {
     "ok": true,
-    "n": 7
-   },
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+    "n": 2
    },
    "rss:Hugging Face Blog": {
     "ok": true,
-    "n": 1
+    "n": 0
+   },
+   "rss:OpenAI News": {
+    "ok": true,
+    "n": 0
    },
    "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:Interconnects": {
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
+   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
-   "rss:Google DeepMind": {
+   "rss:Interconnects": {
+    "ok": true,
+    "n": 1
+   },
+   "rss:NVIDIA Developer": {
     "ok": true,
     "n": 0
    },
@@ -267,17 +277,13 @@
     "ok": true,
     "n": 16
    },
-   "rss:NVIDIA Developer": {
-    "ok": true,
-    "n": 1
-   },
    "rss:Ollama releases": {
     "ok": true,
     "n": 2
    },
    "rss:vLLM releases": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "rss:Transformers releases": {
     "ok": true,
@@ -285,7 +291,7 @@
    },
    "github": {
     "ok": true,
-    "n": 54
+    "n": 52
    },
    "openrouter": {
     "ok": true,
@@ -309,37 +315,37 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 191
+    "n": 143
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 342
+    "n": 314
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 3
+    "n": 4
    },
    "embeddings:mteb": {
     "ok": true,
-    "n": 542
+    "n": 541
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 14
+    "n": 16
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 24,
-   "cost_usd": 0.032,
+   "calls": 17,
+   "cost_usd": 0.0193,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 15,
-    "openrouter/anthropic/claude-haiku-5.5": 9
+    "openrouter/deepseek/deepseek-v4.1-flash": 14,
+    "openrouter/anthropic/claude-haiku-5.5": 3
    },
    "log": []
   },
-  "duration_s": 189
+  "duration_s": 102
  },
  "new_model_days": 10,
  "benchmarks_meta": {
