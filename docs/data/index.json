@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "headline": "GLM-5.4 open-weight, Inferrax su Metal e Nemotron Dory2.0 4B",
+   "n_items": 58,
+   "n_models": 10
+  },
+  {
    "date": "2026-12-23",
    "headline": "Rassegna AI del 23 dicembre 2026: ZONOS3-Small e Nemotron Dory2.0 per la RTX 5090",
    "n_items": 33,
@@ -235,7 +241,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-23T12:28:18Z",
+ "updated": "2026-12-24T12:36:42Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -259,15 +265,11 @@
  },
  "status": {
   "sources": {
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 1
-   },
    "rss:Simon Willison": {
     "ok": true,
-    "n": 5
+    "n": 2
    },
-   "rss:Interconnects": {
+   "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
@@ -275,15 +277,19 @@
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Hugging Face Blog": {
+   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
    "rss:OpenAI News": {
     "ok": true,
-    "n": 2
+    "n": 0
    },
    "rss:Ollama Blog": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
@@ -291,17 +297,17 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama releases": {
+   "rss:vLLM releases": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
    "hackernews": {
     "ok": true,
-    "n": 27
+    "n": 31
    },
-   "rss:vLLM releases": {
+   "rss:Ollama releases": {
     "ok": true,
-    "n": 0
+    "n": 2
    },
    "rss:Transformers releases": {
     "ok": true,
@@ -309,11 +315,11 @@
    },
    "github": {
     "ok": true,
-    "n": 60
+    "n": 105
    },
    "openrouter": {
     "ok": true,
-    "n": 488
+    "n": 490
    },
    "hf_trending": {
     "ok": true,
@@ -333,7 +339,7 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 133
+    "n": 182
    },
    "papers:arxiv": {
     "ok": true,
@@ -341,33 +347,33 @@
    },
    "papers:Alignment Forum": {
     "ok": true,
-    "n": 4
+    "n": 3
    },
    "embeddings:mteb": {
     "ok": true,
-    "n": 542
+    "n": 541
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 10
+    "n": 9
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 45,
-   "cost_usd": 0.0597,
+   "calls": 44,
+   "cost_usd": 0.0505,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 37,
-    "openrouter/anthropic/claude-haiku-5.5": 8
+    "openrouter/deepseek/deepseek-v4.1-flash": 39,
+    "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 152
+  "duration_s": 142
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-23T12:00:25.183Z",
+  "as_of": "2026-12-24T12:00:27.103Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
