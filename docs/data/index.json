@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "headline": "vLLM 0.36 con Qwen4 MoE su NVIDIA, AMD e Intel; Ling-3.3-flash tra i nuovi modelli",
+   "n_items": 26,
+   "n_models": 6
+  },
+  {
    "date": "2026-12-24",
    "headline": "GLM-5.4 open-weight, Inferrax su Metal e Nemotron Dory2.0 4B",
    "n_items": 58,
@@ -241,7 +247,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-24T12:36:42Z",
+ "updated": "2026-12-25T12:22:35Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -277,10 +283,6 @@
     "ok": false,
     "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 0
-   },
    "rss:OpenAI News": {
     "ok": true,
     "n": 0
@@ -293,19 +295,23 @@
     "ok": true,
     "n": 0
    },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
    "rss:NVIDIA Developer": {
     "ok": true,
     "n": 0
    },
-   "rss:vLLM releases": {
+   "hackernews": {
+    "ok": true,
+    "n": 11
+   },
+   "rss:Ollama releases": {
     "ok": true,
     "n": 1
    },
-   "hackernews": {
-    "ok": true,
-    "n": 31
-   },
-   "rss:Ollama releases": {
+   "rss:vLLM releases": {
     "ok": true,
     "n": 2
    },
@@ -315,11 +321,11 @@
    },
    "github": {
     "ok": true,
-    "n": 105
+    "n": 110
    },
    "openrouter": {
     "ok": true,
-    "n": 490
+    "n": 489
    },
    "hf_trending": {
     "ok": true,
@@ -339,11 +345,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 182
+    "n": 227
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 367
+    "n": 369
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -351,29 +357,29 @@
    },
    "embeddings:mteb": {
     "ok": true,
-    "n": 541
+    "n": 543
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 9
+    "n": 7
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 44,
-   "cost_usd": 0.0505,
+   "calls": 36,
+   "cost_usd": 0.0444,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 39,
-    "openrouter/anthropic/claude-haiku-5.5": 5
+    "openrouter/deepseek/deepseek-v4.1-flash": 33,
+    "openrouter/anthropic/claude-haiku-5.5": 3
    },
    "log": []
   },
-  "duration_s": 142
+  "duration_s": 138
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-24T12:00:27.103Z",
+  "as_of": "2026-12-25T00:00:28.890Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
