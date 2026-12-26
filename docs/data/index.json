@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "headline": "Oggi: DeepSeek V4.1 Flash su Mac, llama.blood e il nuovo checkpoint Tencent per la 5090",
+   "n_items": 24,
+   "n_models": 5
+  },
+  {
    "date": "2026-12-25",
    "headline": "vLLM 0.36 con Qwen4 MoE su NVIDIA, AMD e Intel; Ling-3.3-flash tra i nuovi modelli",
    "n_items": 26,
@@ -247,7 +253,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-25T12:22:35Z",
+ "updated": "2026-12-26T11:46:42Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -273,7 +279,7 @@
   "sources": {
    "rss:Simon Willison": {
     "ok": true,
-    "n": 2
+    "n": 3
    },
    "rss:Hugging Face Blog": {
     "ok": true,
@@ -287,11 +293,11 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama Blog": {
+   "rss:Interconnects": {
     "ok": true,
     "n": 0
    },
-   "rss:Interconnects": {
+   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
@@ -305,15 +311,15 @@
    },
    "hackernews": {
     "ok": true,
-    "n": 11
+    "n": 14
    },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 1
+    "n": 0
    },
    "rss:vLLM releases": {
     "ok": true,
-    "n": 2
+    "n": 1
    },
    "rss:Transformers releases": {
     "ok": true,
@@ -321,11 +327,11 @@
    },
    "github": {
     "ok": true,
-    "n": 110
+    "n": 104
    },
    "openrouter": {
     "ok": true,
-    "n": 489
+    "n": 491
    },
    "hf_trending": {
     "ok": true,
@@ -337,19 +343,19 @@
    },
    "benchmarks:artificial-analysis": {
     "ok": true,
-    "n": 274
+    "n": 275
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 297
+    "n": 295
    },
    "papers:hf": {
     "ok": true,
-    "n": 227
+    "n": 194
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 369
+    "n": 353
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -361,30 +367,30 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 7
+    "n": 6
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 36,
-   "cost_usd": 0.0444,
+   "calls": 17,
+   "cost_usd": 0.0172,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 33,
+    "openrouter/deepseek/deepseek-v4.1-flash": 14,
     "openrouter/anthropic/claude-haiku-5.5": 3
    },
    "log": []
   },
-  "duration_s": 138
+  "duration_s": 112
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-25T00:00:28.890Z",
+  "as_of": "2026-12-26T00:00:27.744Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
   "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
-  "model_count": 274,
+  "model_count": 275,
   "task_type": null
  },
  "site": {
