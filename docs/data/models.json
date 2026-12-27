@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:48:34Z",
+ "updated": "2026-12-27T11:55:23Z",
  "models": {
   "inclusionAI/Ling-3.2-flash": {
    "id": "inclusionAI/Ling-3.2-flash",
@@ -12385,7 +12385,7 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 788,
+    "likes": 789,
     "downloads": 8952,
     "trending": null
    },
@@ -12458,7 +12458,7 @@
      "downloads": 191
     }
    ],
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -13958,10 +13958,10 @@
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 3268
+     "downloads": 4397
     }
    ],
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
@@ -14717,8 +14717,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 441,
-    "downloads": 230539,
+    "likes": 442,
+    "downloads": 218413,
     "trending": null
    },
    "score": 9.88,
@@ -14731,7 +14731,7 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 53499
+     "downloads": 56132
     },
     {
      "id": "vultr/NVIDIA-Nemotron-3-Ultra-550B-A55B-GGUF",
@@ -14745,52 +14745,52 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 4382
+     "downloads": 4469
     },
     {
      "id": "OpenYourMind/OpenYourMind-NVIDIA-Nemotron-3-Ultra-550B-A55B-abliterated-uncensored-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 43202
+     "downloads": 34539
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 220
+     "downloads": 223
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-FP8-block",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1037
+     "downloads": 1053
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 426
+     "downloads": 422
     },
     {
      "id": "mlx-community/Nemotron-3-Ultra-550B-A55B-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 477
+     "downloads": 476
     },
     {
      "id": "RedHatAI/NVIDIA-Nemotron-3-Ultra-550B-A55B-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 3966
+     "downloads": 3989
     }
    ],
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
@@ -28630,7 +28630,7 @@
    "weights_available": true,
    "signals": {
     "likes": 253,
-    "downloads": 3610,
+    "downloads": 3501,
     "trending": null
    },
    "score": 8.66,
@@ -28641,26 +28641,26 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 21860
+     "downloads": 22815
     },
     {
      "id": "bartowski/mistralai_Mistral-Large-3-675B-Instruct-2512-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 3321
+     "downloads": 3309
     },
     {
      "id": "DevQuasar/mistralai.Mistral-Large-3-675B-Instruct-2512-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 2341
+     "downloads": 2405
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
@@ -28859,7 +28859,7 @@
    "weights_available": true,
    "signals": {
     "likes": 539,
-    "downloads": 16277,
+    "downloads": 15853,
     "trending": null
    },
    "score": 9.96,
@@ -28870,35 +28870,35 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 86708
+     "downloads": 84756
     },
     {
      "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF-UD",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 6425
+     "downloads": 6434
     },
     {
      "id": "DevQuasar-12/meta-llama.Llama-4-Maverick-17B-128E-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 2998
+     "downloads": 3123
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 343
+     "downloads": 338
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 306
+     "downloads": 307
     },
     {
      "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
@@ -28912,26 +28912,26 @@
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 15
+     "downloads": 16
     },
     {
      "id": "mlx-community/Llama-4-Maverick-17B-16E-Instruct-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 121
+     "downloads": 120
     },
     {
      "id": "RedHatAI/Llama-4-Maverick-17B-128E-Instruct-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 3919
+     "downloads": 3688
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -29038,7 +29038,16 @@
     "hf": "https://huggingface.co/Qwen/Qwen3-32B"
    },
    "first_seen": "2026-11-15",
-   "mentions": [],
+   "mentions": [
+    {
+     "item": "18dc87c001e9",
+     "rel": 6,
+     "date": "2026-12-26",
+     "title": "Il rilevamento di buffer overflow è già pulito in Qwen3-32B?",
+     "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+     "source": "Hacker News"
+    }
+   ],
    "params_b": 32.76,
    "params_source": "safetensors",
    "arch": {
@@ -29180,9 +29189,9 @@
     "downloads": 3842792,
     "trending": null
    },
-   "score": 12.1,
+   "score": 16.9,
    "newer": null,
-   "newer_checked": "2026-12-25",
+   "newer_checked": "2026-12-27",
    "quants": [
     {
      "id": "Qwen/Qwen3-32B-GGUF",
@@ -29268,6 +29277,25 @@
    "or_evals": {
     "gpqa_diamond": 54.7,
     "tau_bench_verified_airline": 44.9
+   },
+   "deep": {
+    "tldr": "Il testo non è una model card né un annuncio ufficiale di Qwen3-32B, ma un post di LessWrong sull'interpretabilità: l'autore individua un cluster di 56 neuroni in Qwen3-32B associato al rilevamento di buffer overflow in piccoli programmi C. Non descrive architettura, benchmark o modalità d'uso del modello, quindi le informazioni sul modello restano limitate ai dati già noti forniti.",
+    "features": [
+     "Analisi di interpretabilità su Qwen3-32B: cluster di 56 neuroni (98% nei layer 35-48) associati al rilevamento di buffer overflow",
+     "Test di ablazione e patching: spegnere il cluster rimuove circa 2/3 del verdetto su programmi campione, mentre neuroni casuali no",
+     "Esperimenti di editing dei pesi del cluster che influenzano anche la qualità del codice generato (più o meno difensivo)",
+     "Dataset basato su coppie di programmi vulnerabili/corretti, inclusa una versione filtrata della suite Juliet 1.3 di NIST",
+     "Limitazioni dichiarate: risultati su codice sintetico corto e su un solo modello; nessun segnale rilevato su codice reale"
+    ],
+    "benchmarks": [],
+    "params": "",
+    "context": "",
+    "availability": "",
+    "local_tips": "",
+    "hw_claims": "Il testo menziona una GPU A100 affittata (a consumo) usata per gli esperimenti di interpretabilità, ma non dichiara requisiti di VRAM o RAM per l'esecuzione locale del modello né velocità di inferenza.",
+    "source": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "date": "2026-12-27",
+    "by": "anthropic/claude-haiku-5.5"
    }
   },
   "mistralai/Ministral-3-14B-Instruct-2512": {
@@ -30483,8 +30511,8 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3214,
-    "downloads": 342840,
+    "likes": 3217,
+    "downloads": 325150,
     "trending": null
    },
    "score": 11.66,
@@ -30495,75 +30523,75 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 184588
+     "downloads": 184006
     },
     {
      "id": "unsloth/Llama-3.3-70B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 54193
+     "downloads": 54307
     },
     {
      "id": "Mungert/watt-tool-70B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 45392
+     "downloads": 45494
     },
     {
      "id": "Xylolabs/Llama-3.3-70B-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 347
+     "downloads": 366
     },
     {
      "id": "RedHatAI/Llama-3.3-70B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 26339
+     "downloads": 25562
     },
     {
      "id": "amd/Llama-3.3-70B-Instruct-FP8-KV",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 4843
+     "downloads": 4379
     },
     {
      "id": "amd/Llama-3.3-70B-Instruct-MXFP4-Preview",
      "format": "MXFP4",
      "nvfp4": false,
      "official": false,
-     "downloads": 859
+     "downloads": 864
     },
     {
      "id": "ibnzterrell/Meta-Llama-3.3-70B-Instruct-AWQ-INT4",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 75611
+     "downloads": 64166
     },
     {
      "id": "mlx-community/Llama-3.3-70B-Instruct-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 4262
+     "downloads": 4157
     },
     {
      "id": "unsloth/Llama-3.3-70B-Instruct-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 6306
+     "downloads": 6218
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -30806,8 +30834,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 2098,
-    "downloads": 258145,
+    "likes": 2100,
+    "downloads": 261961,
     "trending": null
    },
    "score": 18.09,
@@ -30818,68 +30846,68 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 82749
+     "downloads": 81369
     },
     {
      "id": "MaziyarPanahi/gemma-3-27b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 37344
+     "downloads": 26344
     },
     {
      "id": "bartowski/google_gemma-3-27b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 20719
+     "downloads": 20823
     },
     {
      "id": "RedHatAI/gemma-3-27b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 24904
+     "downloads": 24174
     },
     {
      "id": "leon-se/gemma-3-27b-it-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 4131
+     "downloads": 4153
     },
     {
      "id": "gaunernst/gemma-3-27b-it-int4-awq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 577304
+     "downloads": 542429
     },
     {
      "id": "ISTA-DASLab/gemma-3-27b-it-GPTQ-4b-128g",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 241377
+     "downloads": 251747
     },
     {
      "id": "Outlier-Ai/gemma-3-27b-it-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 805
+     "downloads": 782
     },
     {
      "id": "RedHatAI/gemma-3-27b-it-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 7021
+     "downloads": 6931
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-20",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -31320,7 +31348,7 @@
    "weights_available": true,
    "signals": {
     "likes": 1422,
-    "downloads": 85345,
+    "downloads": 84217,
     "trending": null
    },
    "score": 16.94,
@@ -31331,75 +31359,75 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 82051
+     "downloads": 80748
     },
     {
      "id": "bartowski/meta-llama_Llama-4-Scout-17B-16E-Instruct-old-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 10019
+     "downloads": 10211
     },
     {
      "id": "mradermacher/Llama-4-Scout-17B-16E-Instruct-i1-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 7479
+     "downloads": 7592
     },
     {
      "id": "nvidia/Llama-4-Scout-17B-16E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 6264
+     "downloads": 6336
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 911
+     "downloads": 931
     },
     {
      "id": "nvidia/Llama-4-Scout-17B-16E-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 8906
+     "downloads": 8949
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1112
+     "downloads": 1110
     },
     {
      "id": "kishizaki-sci/Llama-4-Scout-17B-16E-Instruct-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 27
+     "downloads": 29
     },
     {
      "id": "lmstudio-community/Llama-4-Scout-17B-16E-MLX-text-8bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 1283
+     "downloads": 1267
     },
     {
      "id": "RedHatAI/Llama-4-Scout-17B-16E-Instruct-quantized.w4a16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 5626
+     "downloads": 5488
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-20",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -31596,8 +31624,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 975,
-    "downloads": 189815,
+    "likes": 977,
+    "downloads": 178611,
     "trending": null
    },
    "score": 12.19,
@@ -31608,49 +31636,49 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 1095
+     "downloads": 1073
     },
     {
      "id": "unsloth/gemma-3-12b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 184619
+     "downloads": 189213
     },
     {
      "id": "bartowski/google_gemma-3-12b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 48075
+     "downloads": 48366
     },
     {
      "id": "NeoChen1024/gemma-3-12b-it-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 721
+     "downloads": 723
     },
     {
      "id": "RedHatAI/gemma-3-12b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 2209
+     "downloads": 2047
     },
     {
      "id": "gaunernst/gemma-3-12b-it-int4-awq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 2787
+     "downloads": 2747
     },
     {
-     "id": "unsloth/gemma-3-12b-it-bnb-4bit",
+     "id": "unsloth/gemma-3-12b-it-unsloth-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 6114
+     "downloads": 5977
     }
    ],
    "newer": {
@@ -31660,7 +31688,7 @@
     "url": "https://huggingface.co/google/gemma-4-12B"
    },
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -32269,8 +32297,8 @@
    "pipeline": "image-text-to-text",
    "weights_available": true,
    "signals": {
-    "likes": 1818,
-    "downloads": 692781,
+    "likes": 1823,
+    "downloads": 688872,
     "trending": null
    },
    "score": 12.43,
@@ -32281,54 +32309,54 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 1489
+     "downloads": 1479
     },
     {
      "id": "unsloth/gemma-3-4b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 209384
+     "downloads": 211032
     },
     {
      "id": "ggml-org/gemma-3-4b-it-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 194363
+     "downloads": 197260
     },
     {
      "id": "RedHatAI/gemma-3-4b-it-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1662
+     "downloads": 1573
     },
     {
      "id": "gaunernst/gemma-3-4b-it-qat-autoawq",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 53737
+     "downloads": 53765
     },
     {
      "id": "positron-ai/google_gemma-3-4b-it-ingest-best-gptq",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 865
+     "downloads": 857
     },
     {
      "id": "unsloth/gemma-3-4b-it-unsloth-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 24970
+     "downloads": 24778
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-25",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
@@ -38023,11 +38051,11 @@
    "pipeline": "text-generation",
    "weights_available": true,
    "signals": {
-    "likes": 3283,
-    "downloads": 491448,
+    "likes": 3285,
+    "downloads": 465698,
     "trending": null
    },
-   "score": 12.66,
+   "score": 12.67,
    "gated": true,
    "quants": [
     {
@@ -38035,40 +38063,40 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 191884
+     "downloads": 196077
     },
     {
      "id": "lmstudio-community/Llama-3.2-3B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 102012
+     "downloads": 92791
     },
     {
      "id": "unsloth/Llama-3.2-3B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 56148
+     "downloads": 57359
     },
     {
      "id": "RedHatAI/Llama-3.2-3B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 914
+     "downloads": 910
     },
     {
      "id": "unsloth/Llama-3.2-3B-Instruct-unsloth-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 29690
+     "downloads": 29356
     }
    ],
    "newer": null,
    "newer_checked": "2026-12-25",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -38397,8 +38425,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 8534,
-    "downloads": 3319167,
+    "likes": 8543,
+    "downloads": 3286821,
     "trending": null
    },
    "links": {
@@ -38519,70 +38547,70 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 347151
+     "downloads": 321130
     },
     {
      "id": "lmstudio-community/Meta-Llama-3.1-8B-Instruct-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 40249
+     "downloads": 40002
     },
     {
-     "id": "MaziyarPanahi/Meta-Llama-3.1-8B-Instruct-GGUF",
+     "id": "mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 39984
+     "downloads": 37220
     },
     {
      "id": "GaleneAI/llama-3.1-nemoguard-8b-content-safety-merged-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 65698
+     "downloads": 60477
     },
     {
      "id": "nvidia/Llama-3.1-8B-Instruct-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 12924
+     "downloads": 12908
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 42174
+     "downloads": 42196
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8-dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 7402
+     "downloads": 7154
     },
     {
      "id": "RedHatAI/Meta-Llama-3.1-8B-Instruct-quantized.w4a16",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 3581
+     "downloads": 3435
     },
     {
      "id": "mlx-community/Llama-3.1-8B-Instruct-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 3608
+     "downloads": 3584
     },
     {
      "id": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 52323
+     "downloads": 50986
     }
    ],
    "first_seen": "2026-11-15",
@@ -38591,7 +38619,7 @@
    "newer": null,
    "newer_checked": "2026-12-25",
    "updated": "2026-11-15",
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -41029,7 +41057,7 @@
    "weights_available": true,
    "signals": {
     "likes": 147,
-    "downloads": 3734,
+    "downloads": 3034,
     "trending": 30.5,
     "trend_rank": 25
    },
@@ -41192,7 +41220,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 4.95,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -41235,8 +41263,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 118,
-    "downloads": 2108,
+    "likes": 117,
+    "downloads": 1326,
     "trending": 49,
     "trend_rank": 41
    },
@@ -41378,8 +41406,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 7.87,
+   "hf_checked": "2026-12-27",
+   "score": 7.86,
    "newer": null,
    "newer_checked": "2026-12-20",
    "updated": "2026-11-17"
@@ -41401,8 +41429,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 57,
-    "downloads": 1085,
+    "likes": 58,
+    "downloads": 281,
     "trending": 49,
     "trend_rank": 70
    },
@@ -41522,7 +41550,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
@@ -41549,8 +41577,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 244,
-    "downloads": 992,
+    "likes": 251,
+    "downloads": 634,
     "trending": 66,
     "trend_rank": 75
    },
@@ -41678,11 +41706,11 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.15,
+   "score": 7.16,
    "newer": null,
    "newer_checked": "2026-12-20",
    "updated": "2026-11-17"
@@ -41705,7 +41733,7 @@
    "weights_available": true,
    "signals": {
     "likes": 48,
-    "downloads": 661,
+    "downloads": 302,
     "trending": 35,
     "trend_rank": 84
    },
@@ -41717,7 +41745,7 @@
    "quants_checked": "2026-11-17",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
@@ -41763,8 +41791,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 56,
-    "downloads": 815,
+    "likes": 57,
+    "downloads": 672,
     "trending": 33,
     "trend_rank": 85
    },
@@ -41885,8 +41913,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 7.58,
+   "hf_checked": "2026-12-27",
+   "score": 7.59,
    "newer": null,
    "newer_checked": "2026-12-20",
    "updated": "2026-11-17"
@@ -41909,7 +41937,7 @@
    "weights_available": false,
    "signals": {
     "likes": 24,
-    "downloads": 18381,
+    "downloads": 12593,
     "trending": null,
     "watched_org": true
    },
@@ -41920,7 +41948,7 @@
    "note": "Repository senza file di pesi (segnaposto o rilascio non ancora avvenuto).",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 2.76,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -41963,8 +41991,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 19,
-    "downloads": 2907,
+    "likes": 24,
+    "downloads": 2656,
     "trending": null,
     "watched_org": true
    },
@@ -42106,8 +42134,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-17",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 7.67,
+   "hf_checked": "2026-12-27",
+   "score": 7.76,
    "newer": null,
    "newer_checked": "2026-12-20",
    "updated": "2026-11-17"
@@ -42149,8 +42177,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1215,
-    "downloads": 2453875,
+    "likes": 1247,
+    "downloads": 2211803,
     "trending": null
    },
    "links": {
@@ -42321,8 +42349,8 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 14.08,
+   "hf_checked": "2026-12-27",
+   "score": 14.09,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -42594,8 +42622,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 2126,
-    "downloads": 3304410,
+    "likes": 2172,
+    "downloads": 3066619,
     "trending": null
    },
    "links": {
@@ -42787,8 +42815,8 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 14.29,
+   "hf_checked": "2026-12-27",
+   "score": 14.3,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -43067,8 +43095,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1817,
-    "downloads": 1424462,
+    "likes": 1849,
+    "downloads": 1353557,
     "trending": null
    },
    "links": {
@@ -43276,10 +43304,10 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 15.03,
+   "hf_checked": "2026-12-27",
+   "score": 15.04,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Gemma 4 12B Unified è un modello open-weight di Google DeepMind (Apache 2.0, circa 11.95B parametri, dense) con input multimodale di testo, immagini, audio e video, nativamente nel decoder senza encoder dedicati. Offre un contesto di 256K token e supporto a oltre 140 lingue, con reasoning configurabile e function calling. È adatto a workstation e GPU consumer per coding, agentic workflow e task multimodali, inclusi ASR e traduzione vocale.",
     "features": [
@@ -43529,7 +43557,7 @@
    "weights_available": true,
    "signals": {
     "likes": 277,
-    "downloads": 6763,
+    "downloads": 6156,
     "trending": null
    },
    "links": {
@@ -43686,7 +43714,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -43713,7 +43741,7 @@
    "weights_available": true,
    "signals": {
     "likes": 576,
-    "downloads": 16538,
+    "downloads": 16388,
     "trending": null
    },
    "links": {
@@ -43902,7 +43930,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
@@ -43953,8 +43981,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 290,
-    "downloads": 4430,
+    "likes": 287,
+    "downloads": 1680,
     "trending": null
    },
    "links": {
@@ -44126,8 +44154,8 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 13.62,
+   "hf_checked": "2026-12-27",
+   "score": 13.61,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -44377,7 +44405,7 @@
    "weights_available": true,
    "signals": {
     "likes": 1097,
-    "downloads": 1401002,
+    "downloads": 1419990,
     "trending": null
    },
    "links": {
@@ -44558,7 +44586,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 19.44,
    "newer": {
     "id": "Qwen/Qwen3.8-27B",
@@ -44594,7 +44622,7 @@
    "weights_available": true,
    "signals": {
     "likes": 584,
-    "downloads": 1208287,
+    "downloads": 1216769,
     "trending": null
    },
    "links": {
@@ -44716,47 +44744,55 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 27452
+     "downloads": 27664
     },
     {
      "id": "IsValorum/Qwen3.8-27B-EfficientThink-VAL-APEX-I-NanoPlus-V3-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1952
+     "downloads": 2037
     },
     {
      "id": "IsValorum/Qwen3.8-27B-EfficientThink-VAL-APEX-I-MiniPlus-V3-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1394
+     "downloads": 1426
     },
     {
      "id": "Atlas3D/Qwen3.8-27B-Coder390-recal-NVFP4-NInfer",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 55
+     "downloads": 54
     },
     {
      "id": "hermitdave/Qwen3.8-27B-Coder390-ET-O5.5-G6A-G4.7-DSV4-K3-RLOO-MTP-DFlash2-oQ4e",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 407
+     "downloads": 395
     },
     {
-     "id": "XyX824/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2-M",
+     "id": "fedesito/Qwen3.8-27B-Coder390-DFlash2-W4A16",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 101
+     "downloads": 91
     }
    ],
-   "quants_checked": "2026-12-24",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-11-17",
    "mentions": [
+    {
+     "item": "209d3e29d40f",
+     "rel": 6,
+     "date": "2026-12-26",
+     "title": "Amazon Ergo batte Opus su DeepSWE, ma è 26° su 27 nella loro eval di coding",
+     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+     "source": "Hacker News"
+    },
     {
      "item": "6c91f7592eaf",
      "rel": 8,
@@ -44806,14 +44842,14 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "Parametri dedotti dal nome del repository (non dai metadati dei pesi).",
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
    "score": 13.89,
    "newer": null,
-   "newer_checked": "2026-12-24",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Qwen3.8-27B-Coder390-EfficientThink è un fine-tune open-weight (Apache-2.0, 27B) del Qwen3.8-27B ufficiale, post-addestrato con SFT e RLOO per ridurre il problema del modello che continua a ragionare senza fermarsi fino al limite di contesto. Il testo dichiara cinque tier safetensors (BF16, FP8, NVFP4, NInfer, INT4/INT8) e varianti GGUF, con scores pari o superiori all'originale su GPQA, MMLU e LiveCodeBench, adatto a chi vuole un modello da 27B per ragionamento e coding eseguibile in locale.",
     "features": [
@@ -44930,7 +44966,7 @@
    "weights_available": true,
    "signals": {
     "likes": 8,
-    "downloads": 2455,
+    "downloads": 2113,
     "trending": null
    },
    "links": {
@@ -45066,7 +45102,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 14.56,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -45129,8 +45165,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 9,
-    "downloads": 3162,
+    "likes": 10,
+    "downloads": 2921,
     "trending": null
    },
    "links": {
@@ -45258,8 +45294,8 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 14.6,
+   "hf_checked": "2026-12-27",
+   "score": 14.64,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -45321,8 +45357,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 318,
-    "downloads": 16305,
+    "likes": 319,
+    "downloads": 15582,
     "trending": null
    },
    "links": {
@@ -45514,7 +45550,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 13.65,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -45742,8 +45778,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 721,
-    "downloads": 27561,
+    "likes": 719,
+    "downloads": 17326,
     "trending": null
    },
    "links": {
@@ -45949,7 +45985,7 @@
      "source": "r/LocalLLaMA"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 15.47,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -53209,7 +53245,7 @@
    "weights_available": true,
    "signals": {
     "likes": 396,
-    "downloads": 2134,
+    "downloads": 2162,
     "trending": null
    },
    "links": {
@@ -53337,66 +53373,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 9546
+     "downloads": 9569
     },
     {
      "id": "mradermacher/c4ai-command-a-03-2025-i1-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1594
+     "downloads": 1591
     },
     {
      "id": "mmnga/c4ai-command-a-03-2025-gguf",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1354
+     "downloads": 1393
     },
     {
      "id": "Firworks/c4ai-command-a-03-2025-nvfp4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 32
+     "downloads": 34
     },
     {
      "id": "aikitoria/c4ai-command-a-03-2025-FP8-Dynamic",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 15
+     "downloads": 16
     },
     {
      "id": "gghfez/c4ai-command-a-03-2025-AWQ",
      "format": "AWQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 13
+     "downloads": 14
     },
     {
      "id": "Bedovyy/c4ai-command-a-03-2025-gptqmodel-4bit",
      "format": "GPTQ",
      "nvfp4": false,
      "official": false,
-     "downloads": 26
+     "downloads": 29
     },
     {
      "id": "mlx-community/c4ai-command-a-03-2025-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 116
+     "downloads": 119
     },
     {
      "id": "unsloth/c4ai-command-a-03-2025-bnb-4bit",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 132
+     "downloads": 137
     }
    ],
-   "quants_checked": "2026-12-26",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-11-19",
    "mentions": [],
    "hf_checked": "2026-12-21",
@@ -60033,8 +60069,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 91,
-    "downloads": 47225,
+    "likes": 92,
+    "downloads": 53196,
     "trending": null
    },
    "vram": {
@@ -60212,7 +60248,7 @@
     }
    ],
    "quants_checked": "2026-12-20",
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 9.27,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -60275,8 +60311,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 215,
-    "downloads": 6355,
+    "likes": 217,
+    "downloads": 6504,
     "trending": 69,
     "trend_rank": 35
    },
@@ -60447,7 +60483,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-25",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 8.1,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -60727,8 +60763,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 629,
-    "downloads": 9626,
+    "likes": 633,
+    "downloads": 10034,
     "trending": 43.5,
     "trend_rank": 66
    },
@@ -60920,7 +60956,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-25",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 9.02,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -60983,8 +61019,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 115,
-    "downloads": 3670,
+    "likes": 119,
+    "downloads": 3909,
     "trending": 37.5,
     "trend_rank": 85
    },
@@ -61141,8 +61177,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-25",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 6.86,
+   "hf_checked": "2026-12-27",
+   "score": 6.87,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -61204,8 +61240,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 72,
-    "downloads": 7118,
+    "likes": 79,
+    "downloads": 9066,
     "trending": 41,
     "trend_rank": 96
    },
@@ -61389,8 +61425,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-11-25",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 8.18,
+   "hf_checked": "2026-12-27",
+   "score": 8.21,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -61473,8 +61509,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 297,
-    "downloads": 12270,
+    "likes": 303,
+    "downloads": 11844,
     "trending": null
    },
    "links": {
@@ -61638,7 +61674,7 @@
      "source": "Transformers releases"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 14.33,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -61697,8 +61733,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 432,
-    "downloads": 53267,
+    "likes": 431,
+    "downloads": 46901,
     "trending": null
    },
    "links": {
@@ -61891,7 +61927,7 @@
      "source": "NVIDIA Developer"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 14.27,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -69433,6 +69469,14 @@
    "first_seen": "2026-12-02",
    "mentions": [
     {
+     "item": "209d3e29d40f",
+     "rel": 6,
+     "date": "2026-12-26",
+     "title": "Amazon Ergo batte Opus su DeepSWE, ma è 26° su 27 nella loro eval di coding",
+     "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+     "source": "Hacker News"
+    },
+    {
      "item": "9dfd42f21d79",
      "rel": 7,
      "date": "2026-12-14",
@@ -69501,8 +69545,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 3456,
-    "downloads": 88506,
+    "likes": 3455,
+    "downloads": 89817,
     "trending": null,
     "trend_rank": 4
    },
@@ -69621,66 +69665,66 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 550209
+     "downloads": 579086
     },
     {
      "id": "Firworks/Ergo-IQ2_S-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 32560
+     "downloads": 32816
     },
     {
      "id": "mrfakename/Ergo-Abliterated",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 24431
+     "downloads": 24960
     },
     {
      "id": "oracomputing/Ergo-Ora-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 248
+     "downloads": 254
     },
     {
      "id": "dealignai/Ergo-UNCENSORED-JANGHT3.0",
      "format": "FP8",
      "nvfp4": false,
      "official": false,
-     "downloads": 1557
+     "downloads": 1586
     },
     {
      "id": "goutam/Ergo-REAP-192E-MXFP4",
      "format": "MXFP4",
      "nvfp4": false,
      "official": false,
-     "downloads": 386
+     "downloads": 393
     },
     {
      "id": "inferencerlabs/Ergo-MLX-Q3i",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 6006
+     "downloads": 6088
     },
     {
      "id": "staccs/Ergo-Qwencoin",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 1033
+     "downloads": 1040
     }
    ],
-   "quants_checked": "2026-12-23",
+   "quants_checked": "2026-12-27",
    "hf_checked": "2026-12-26",
    "checks": [
     "Parametri attivi presi dalla dichiarazione del produttore, non dall'architettura."
    ],
    "score": 17.18,
    "newer": null,
-   "newer_checked": "2026-12-23",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Amazon Ergo è un modello agentico open-weights mixture-of-experts da 1.1T parametri totali (55B attivi per token), con finestra di contesto di 1M token, presentato per software engineering e workflow agentici con enfasi su velocità e costo. Secondo l'annuncio è primo tra i modelli open-weights statunitensi sui benchmark di coding riportati, ma resta dietro ai frontier closed più recenti su vari benchmark.",
     "features": [
@@ -71946,8 +71990,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 449,
-    "downloads": 8385,
+    "likes": 422,
+    "downloads": 10924,
     "trending": 83,
     "trend_rank": 56
    },
@@ -72113,8 +72157,8 @@
     }
    ],
    "quants_checked": "2026-12-20",
-   "hf_checked": "2026-12-19",
-   "score": 8.39,
+   "hf_checked": "2026-12-27",
+   "score": 8.36,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -72207,8 +72251,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 174,
-    "downloads": 3611,
+    "likes": 173,
+    "downloads": 3892,
     "trending": 45,
     "trend_rank": 65
    },
@@ -72336,7 +72380,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 8.02,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -72470,8 +72514,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 106,
-    "downloads": 49291,
+    "likes": 114,
+    "downloads": 52890,
     "trending": 44,
     "trend_rank": 86
    },
@@ -72627,11 +72671,11 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 6.83,
+   "score": 6.85,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -72929,7 +72973,7 @@
    "weights_available": true,
    "signals": {
     "likes": 87,
-    "downloads": 9154,
+    "downloads": 11715,
     "trending": 46,
     "trend_rank": 99
    },
@@ -73064,7 +73108,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 7.75,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -73128,7 +73172,7 @@
    "weights_available": true,
    "signals": {
     "likes": 8,
-    "downloads": 1737,
+    "downloads": 2096,
     "trending": null,
     "watched_org": true
    },
@@ -73256,7 +73300,7 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 6.36,
    "newer": null,
    "newer_checked": "2026-12-20",
@@ -73428,8 +73472,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 11,
-    "downloads": 1778,
+    "likes": 12,
+    "downloads": 2110,
     "trending": null,
     "watched_org": true
    },
@@ -73557,8 +73601,8 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 6.47,
+   "hf_checked": "2026-12-27",
+   "score": 6.5,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -73790,8 +73834,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 26,
-    "downloads": 1362,
+    "likes": 27,
+    "downloads": 1873,
     "trending": null
    },
    "links": {
@@ -73943,11 +73987,11 @@
      "source": "Hugging Face Blog"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 14.99,
+   "score": 15.0,
    "newer": null,
    "newer_checked": "2026-12-26",
    "deep": {
@@ -74441,8 +74485,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 83,
-    "downloads": 2752,
+    "likes": 86,
+    "downloads": 4581,
     "trending": null,
     "watched_org": true
    },
@@ -74562,11 +74606,11 @@
    "quants_checked": "2026-12-20",
    "first_seen": "2026-12-03",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile: KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.23,
+   "score": 7.25,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -83701,8 +83745,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 312,
-    "downloads": 4128,
+    "likes": 317,
+    "downloads": 6116,
     "trending": null,
     "watched_org": true
    },
@@ -83888,10 +83932,10 @@
      "source": "Hacker News"
     }
    ],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "score": 15.95,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "ZAYA1.5-8B-Diffusion è un modello linguistico a diffusione self-speculative (8.8B totali, 1.3B attivi) che usa gli stessi pesi per generare blocchi di token con diffusione mascherata e verificarli autoregressivamente in un unico forward pass, risultando fino a 2.1 volte più veloce del decoding autoregressivo a parità di distribuzione in output. Il modello è pensato per lavori agentici in bulk e per l'esecuzione locale, con licenza Apache 2.0 e supporto day-0 in vLLM.",
     "features": [
@@ -84074,7 +84118,7 @@
    ],
    "score": 7.1,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Qwen-SVG è un modello di Alibaba (Qwen) che genera visione, linguaggio e audio usando una rappresentazione condivisa interamente in codice SVG, con elementi custom come CodeImage, CodeVideo, CodeLanguage e CodeAudio decodificati da JavaScript nel browser. È un'esplorazione iniziale orientata a generazione multimodale controllabile e interpretabile, più che a un modello generalista per uso locale.",
     "features": [
@@ -84118,7 +84162,7 @@
    ],
    "score": 9.4,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Google presenta Gemini Transcribe Live 1 (streaming, 88 lingue, telefonia 8kHz) e Gemini Transcribe 1 (batch, 93 lingue, audio fino a 8 ore con timestamp a livello di parola e separazione fino a 8 speaker). Le novità rispetto ai modelli precedenti sono maggiore accuratezza, biasing lessicale con fino a 1.000 termini personalizzati e il nuovo schema di naming per i modelli audio Gemini. Sono adatti a voice agent in tempo reale, call center, trascrizione di registrazioni lunghe e sottotitoli.",
     "features": [
@@ -84204,8 +84248,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 655,
-    "downloads": 2301,
+    "likes": 654,
+    "downloads": 2194,
     "trending": null
    },
    "links": {
@@ -84333,10 +84377,10 @@
      "source": "Hugging Face Blog"
     }
    ],
-   "hf_checked": "2026-12-19",
-   "score": 13.04,
+   "hf_checked": "2026-12-27",
+   "score": 13.03,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Il testo annuncia la prossima versione di Olmo di Ai2, un modello mixture-of-experts da 72.6 miliardi di parametri totali (4.1 miliardi attivi per token), pretrainato su TPU Google Cloud v4 con 14 trilioni di token. Non riguarda direttamente OLMo-7B: è un annuncio di un modello successivo con rilascio previsto all'inizio del 2027, non ancora disponibile.",
     "features": [
@@ -84806,7 +84850,7 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-12",
    "mentions": [],
    "hf_checked": "2026-12-20",
@@ -85000,38 +85044,38 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 24047
+     "downloads": 27359
     },
     {
      "id": "bartowski/Inkling-2-Mini-Base-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 16383
+     "downloads": 24336
     },
     {
-     "id": "lyraaaa/Inkling-2-Mini-Base-Q4_K_M-GGUF",
+     "id": "LessThanThreeAI/Inkling-2-Mini-Humanlike-Chat-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 1312
+     "downloads": 6982
     },
     {
      "id": "pratikgx/Inkling-2-Mini-Base-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 183
+     "downloads": 219
     },
     {
      "id": "mlboydaisuke/Inkling-2-Mini-Base-LiteRT-LM",
      "format": "altro",
      "nvfp4": false,
      "official": false,
-     "downloads": 13
+     "downloads": 114
     }
    ],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-12",
    "mentions": [
     {
@@ -85217,7 +85261,7 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-12",
    "mentions": [],
    "hf_checked": "2026-12-20",
@@ -85400,7 +85444,7 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-12",
    "mentions": [
     {
@@ -89146,7 +89190,7 @@
    ],
    "score": 12.2,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Mistral 5 Nano è un modello open-weight MoE da 95B parametri totali (7B attivi), presentato in preview il 17 dicembre 2026 insieme a Mistral 5 Flash (422B totali, 24B attivi). Il testo lo descrive come il modello più efficiente per intelligenza per dollaro tra gli open model, eseguibile su una singola GPU NVIDIA Hopper, con forti prestazioni in coding agentico, difesa cyber e rifiuto di richieste malevole. È adatto a workload ad alto volume e sensibili a latenza e costo, e a sviluppo agentico e coding.",
     "features": [
@@ -91613,8 +91657,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 28,
-    "downloads": 2,
+    "likes": 310,
+    "downloads": 4118,
     "trending": null
    },
    "vram": {
@@ -91726,11 +91770,11 @@
      }
     ]
    },
-   "quants_checked": "2026-12-19",
-   "hf_checked": "2026-12-19",
-   "score": 4.32,
+   "quants_checked": "2026-12-27",
+   "hf_checked": "2026-12-27",
+   "score": 5.24,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "INTELLECT-4 è un modello Mixture-of-Experts da 284B parametri totali e 13B attivi, post-addestrato da DeepSeek-V4-Flash-Base per lavoro agentico a lungo orizzonte. È addestrato nativamente come recursive language model (RLM): scrive Python in un kernel persistente, chiama tool da codice, compatta il proprio contesto e delega sotto-task a sub-agenti. È pensato per agenti e coding tools su contesti molto lunghi, usato nativamente con l'harness Prime Agent.",
     "features": [
@@ -91878,7 +91922,58 @@
     "date": "2026-12-19",
     "by": "anthropic/claude-haiku-5.5"
    },
-   "updated": "2026-12-19"
+   "updated": "2026-12-19",
+   "quants": [
+    {
+     "id": "Xylolabs/INTELLECT-4-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 4401
+    },
+    {
+     "id": "Baekpica/INTELLECT-4-VQ-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 1586
+    },
+    {
+     "id": "DevQuasar/PrimeIntellect.INTELLECT-4-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 0
+    },
+    {
+     "id": "Xylolabs/INTELLECT-4-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 272
+    },
+    {
+     "id": "DevQuasar/PrimeIntellect.INTELLECT-4-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 0
+    },
+    {
+     "id": "MrKingLollipop/INTELLECT-4-284B-A13B-MLX-oQ2.5e-MTP",
+     "format": "MLX",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 565
+    },
+    {
+     "id": "Xylolabs/INTELLECT-4-Strata-tt-model",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 0
+    }
+   ]
   },
   "meta-models/Muse-Glimmer-1.5-30B": {
    "id": "meta-models/Muse-Glimmer-1.5-30B",
@@ -91891,7 +91986,7 @@
    "context": 1048576,
    "modality": "text+image+video->text",
    "pricing": {
-    "in": 0.3,
+    "in": 0.29,
     "out": 1.2
    },
    "free_on_openrouter": false,
@@ -91956,8 +92051,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 903,
-    "downloads": 14907,
+    "likes": 2091,
+    "downloads": 74938,
     "trending": 830,
     "trend_rank": 8
    },
@@ -92077,68 +92172,47 @@
      "format": "GGUF",
      "nvfp4": false,
      "official": true,
-     "downloads": 5
+     "downloads": 1864719
     },
     {
-     "id": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+     "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 4087239
     },
     {
      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 3483991
     },
     {
      "id": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
      "format": "NVFP4",
      "nvfp4": true,
      "official": true,
-     "downloads": 1
+     "downloads": 33927
     },
     {
-     "id": "Bzzimmy/Muse-Glimmer-1.5-30B-NVFP4-Uncensored",
-     "format": "NVFP4",
-     "nvfp4": true,
-     "official": false,
-     "downloads": 0
-    },
-    {
-     "id": "abdulaziz-almalki/Muse-Glimmer-1.5-30B-FP8",
-     "format": "FP8",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 0
-    },
-    {
-     "id": "mph/Muse-Glimmer-1.5-30B-MXFP8",
-     "format": "FP8",
-     "nvfp4": false,
-     "official": false,
-     "downloads": 0
-    },
-    {
-     "id": "Duckets/Muse-Glimmer-1.5-30B-MLX-4bit",
+     "id": "mlx-community/Muse-Glimmer-1.5-30B-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 14031
     },
     {
-     "id": "meta-models/Muse-Glimmer-1.5-30B-INT4",
+     "id": "meta-models/Muse-Glimmer-1.5-30B-ExecuTorch",
      "format": "altro",
      "nvfp4": false,
      "official": true,
-     "downloads": 4
+     "downloads": 128094
     }
    ],
-   "quants_checked": "2026-12-19",
-   "hf_checked": "2026-12-19",
-   "score": 17.26,
+   "quants_checked": "2026-12-27",
+   "hf_checked": "2026-12-27",
+   "score": 17.59,
    "newer": null,
    "newer_checked": "2026-12-25",
    "deep": {
@@ -92483,7 +92557,7 @@
    ],
    "score": 12.9,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Gemini Helium è il nuovo modello di Google (annunciato il 18 dicembre 2026) pensato per carichi ad alto volume, esecuzione di subagent paralleli e task agentici multi-step, con prestazioni superiori e latenza/costi inferiori rispetto a Gemini Hydrogen. È posizionato tra i modelli Flash precedenti e i modelli frontier più grandi (Neon, Argon), ed è adatto a coding, automazione di workflow aziendali e routing a bassa latenza. Non è un modello open-weight.",
     "features": [
@@ -92680,8 +92754,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 9,
-    "downloads": 53,
+    "likes": 12,
+    "downloads": 625,
     "trending": null
    },
    "vram": {
@@ -92793,14 +92867,14 @@
      }
     ]
    },
-   "quants_checked": "2026-12-19",
-   "hf_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
+   "hf_checked": "2026-12-27",
    "checks": [
     "MoE senza numero di parametri attivi: velocità stimata come modello denso."
    ],
-   "score": 3.9,
+   "score": 4.0,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Nex-IC è un modello agentico multimodale di Nex-AGI, costruito su DeepSeek-V4.1-Flash-1017 e orientato all'industria dei semiconduttori, pensato per pilotare simulatori di circuiti e tool EDA in workflow a lungo orizzonte. Dichiara miglioramenti rispetto al modello base in design analogico (Analog Design Bench 90.0 vs 77.3; AnalogPortBench 53.7 vs 25.9), in design/verifica digitale e in physical design. È adatto a progettazione analogica e digitale, physical design, computational lithography (OPC) e chip testing.",
     "features": [
@@ -92930,7 +93004,16 @@
     "date": "2026-12-19",
     "by": "anthropic/claude-haiku-5.5"
    },
-   "updated": "2026-12-19"
+   "updated": "2026-12-19",
+   "quants": [
+    {
+     "id": "simoniceberg/Nex-IC-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 1341
+    }
+   ]
   },
   "GeneralReasoning/Relic-Y2K-20B-Chat": {
    "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
@@ -92969,8 +93052,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 534,
-    "downloads": 4526,
+    "likes": 557,
+    "downloads": 5081,
     "trending": 139,
     "trend_rank": 33
    },
@@ -92981,7 +93064,7 @@
     "level": "ok",
     "mode": "quant",
     "label": "FP8 · 128k",
-    "text": "Serve quantizzazione (in BF16 i pesi sono ~38 GB). FP8 (formato nativo della RTX 5090): contesto fino a ~128k, ~59 tok/s · GGUF Q8_0: contesto fino a ~128k, ~57 tok/s — nessun checkpoint FP8 pubblicato: va convertito (es. NVIDIA ModelOpt o llm-compressor)",
+    "text": "Serve quantizzazione (in BF16 i pesi sono ~38 GB). FP8 (formato nativo della RTX 5090): contesto fino a ~128k, ~59 tok/s · GGUF Q8_0: contesto fino a ~128k, ~57 tok/s — checkpoint FP8 già su Hugging Face (IteraCompute/Relic-Y2K-20B-Chat-FP8)",
     "best_quant": "FP8",
     "quantized": true,
     "native_best": "FP8",
@@ -93085,29 +93168,57 @@
       "tok_s": 106
      }
     ],
-    "native_ready": null
+    "native_ready": "IteraCompute/Relic-Y2K-20B-Chat-FP8"
    },
    "quants": [
     {
-     "id": "gghfez/Relic-Y2K-20B-Chat-GGUF",
+     "id": "bartowski/GeneralReasoning_Relic-Y2K-20B-Chat-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 10105
     },
     {
      "id": "ngxson/Relic-Y2K-20B-Chat-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 9560
     },
     {
-     "id": "mlx-community/Relic-Y2K-20B-Chat-nvfp4",
-     "format": "MLX",
+     "id": "ultimatechris/Relic-Y2K-20B-Chat-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 2670
+    },
+    {
+     "id": "IteraCompute/Relic-Y2K-20B-Chat-NVFP4",
+     "format": "NVFP4",
      "nvfp4": true,
      "official": false,
-     "downloads": 0
+     "downloads": 139
+    },
+    {
+     "id": "IteraCompute/Relic-Y2K-20B-Chat-FP8",
+     "format": "FP8",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 78
+    },
+    {
+     "id": "IteraCompute/Relic-Y2K-20B-Chat-MXFP4",
+     "format": "MXFP4",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 71
+    },
+    {
+     "id": "mlx-community/Relic-Y2K-20B-Chat-4bit",
+     "format": "MLX",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 562
     },
     {
      "id": "dad-vibes/ChatY2K-IQ8R-V4-Radiance",
@@ -93117,13 +93228,13 @@
      "downloads": 0
     }
    ],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-19",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 8.46,
+   "hf_checked": "2026-12-27",
+   "score": 8.47,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Relic-Y2K-20B-Chat è un modello open-weight da 20B (Apache 2.0) di General Reasoning, con cutoff di conoscenza al 31 dicembre 1999: è stato pre-addestrato solo su testi precedenti al 2000 e ragiona come se fosse alla vigilia del millennio. Il valore è soprattutto per ricerca su previsioni e verifica storica, con contesto di 131K token; sulle capacità generali resta indietro rispetto ai modelli moderni di dimensioni simili.",
     "features": [
@@ -93296,9 +93407,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 1104,
-    "downloads": 18818,
-    "trending": 669,
+    "likes": 1180,
+    "downloads": 20602,
+    "trending": 575,
     "trend_rank": 45,
     "watched_org": true
    },
@@ -93309,7 +93420,7 @@
     "level": "ok",
     "mode": "quant",
     "label": "NVFP4 · 1024k",
-    "text": "Serve quantizzazione (in BF16 i pesi sono ~59 GB). NVFP4 (formato nativo della RTX 5090): contesto fino a ~1024k, ~244 tok/s · GGUF Q6_K: contesto fino a ~956k, ~170 tok/s — nessun checkpoint NVFP4 pubblicato: va convertito (es. NVIDIA ModelOpt o llm-compressor)",
+    "text": "Serve quantizzazione (in BF16 i pesi sono ~59 GB). NVFP4 (formato nativo della RTX 5090): contesto fino a ~1024k, ~244 tok/s · GGUF Q6_K: contesto fino a ~956k, ~170 tok/s — checkpoint NVFP4 già su Hugging Face (ojas-consulting/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4-Basalt)",
     "best_quant": "NVFP4",
     "quantized": true,
     "native_best": "NVFP4",
@@ -93413,38 +93524,66 @@
       "tok_s": 244
      }
     ],
-    "native_ready": null
+    "native_ready": "ojas-consulting/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4-Basalt"
    },
    "quants": [
+    {
+     "id": "netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 103017
+    },
+    {
+     "id": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
+     "format": "GGUF",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 100176
+    },
     {
      "id": "Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
      "format": "GGUF",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 88580
     },
     {
-     "id": "0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF",
-     "format": "GGUF",
-     "nvfp4": false,
+     "id": "ojas-consulting/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4-Basalt",
+     "format": "NVFP4",
+     "nvfp4": true,
      "official": false,
-     "downloads": 0
+     "downloads": 1332
     },
     {
-     "id": "r44vTriple/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+     "id": "Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-NVFP4",
+     "format": "NVFP4",
+     "nvfp4": true,
+     "official": false,
+     "downloads": 585
+    },
+    {
+     "id": "dsif2012/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
      "format": "MLX",
      "nvfp4": false,
      "official": false,
-     "downloads": 0
+     "downloads": 2038
+    },
+    {
+     "id": "infosave/Nemotron-Labs-Cascade-3-30B-A3B-cmf",
+     "format": "altro",
+     "nvfp4": false,
+     "official": false,
+     "downloads": 1727
     }
    ],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-19",
    "mentions": [],
-   "hf_checked": "2026-12-19",
-   "score": 10.24,
+   "hf_checked": "2026-12-27",
+   "score": 10.27,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "Nemotron-Labs Cascade-3-30B-A3B è un modello open-weight Mixture-of-Experts da circa 30B parametri totali con circa 3B attivi, post-addestrato da NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 tramite Cascade RL e multi-domain on-policy distillation (MOPD). Il punto di forza dichiarato è il coding agentico, con un dataset di quasi 1M ambienti e task su SWE, terminal, front-end, cybersecurity e 3D creation. È indicato per agenti di coding e task agentici con tool use, con licenza OpenMDW 1.1.",
     "features": [
@@ -93682,7 +93821,7 @@
    "weights_available": true,
    "signals": {
     "likes": 24,
-    "downloads": 27,
+    "downloads": 33,
     "trending": null,
     "watched_org": true
    },
@@ -93806,16 +93945,16 @@
     ]
    },
    "quants": [],
-   "quants_checked": "2026-12-19",
+   "quants_checked": "2026-12-27",
    "first_seen": "2026-12-19",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
    "score": 6.76,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "updated": "2026-12-19"
   },
   "Zyphra/zyphra-fusealign-v2": {
@@ -93835,8 +93974,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 2,
-    "downloads": 203,
+    "likes": 4,
+    "downloads": 399,
     "trending": null,
     "watched_org": true
    },
@@ -93848,13 +93987,13 @@
    "quants_checked": "2026-12-19",
    "first_seen": "2026-12-19",
    "mentions": [],
-   "hf_checked": "2026-12-19",
+   "hf_checked": "2026-12-27",
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 3.93,
+   "score": 4.13,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "FuseAlign v2 è un forced aligner multilingue a livello di parola: data una registrazione e la sua trascrizione, predice inizio e fine di ogni parola su una griglia di 1 ms con una probabilità di presenza. È una riproduzione di FuseAlign di Zyphra, ottenuta fine-tunando v1 su dati olandesi segmentati a mano dal corpus IFA e poi fondendo il risultato con v1 tramite WiSE-FT. È adatto a chi deve allineare audio e trascrizioni a livello di parola, con più precisione sui confini rispetto a v1.",
     "features": [
@@ -94060,7 +94199,7 @@
    ],
    "score": 9.4,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "deep": {
     "tldr": "GPT-Live-1.2 è il nuovo modello vocale di OpenAI con supporto nativo al full-duplex video: può ascoltare, parlare e vedere contemporaneamente durante una conversazione. Rispetto a GPT-Live-1.1 offre maggiore intelligenza, naturalezza e affidabilità nelle risposte. È adatto a assistenza visiva in tempo reale, guida passo-passo, traduzione di testo scritto e agenti audio-visivi costruiti via API.",
     "features": [
@@ -94094,7 +94233,7 @@
    "mentions": [],
    "score": 2.0,
    "newer": null,
-   "newer_checked": "2026-12-19",
+   "newer_checked": "2026-12-27",
    "aa": {
     "intelligence": null,
     "coding": null,
@@ -94120,9 +94259,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 425,
-    "downloads": 594836,
-    "trending": 236,
+    "likes": 470,
+    "downloads": 666356,
+    "trending": 184,
     "trend_rank": 93
    },
    "links": {
@@ -94145,7 +94284,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 5.37,
+   "score": 5.41,
    "newer": null,
    "newer_checked": "2026-12-20",
    "deep": {
@@ -96296,9 +96435,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 234,
-    "downloads": 3866,
-    "trending": 143,
+    "likes": 279,
+    "downloads": 5417,
+    "trending": 161,
     "watched_org": true
    },
    "links": {
@@ -96447,7 +96586,7 @@
    "first_seen": "2026-12-23",
    "mentions": [],
    "hf_checked": "2026-12-23",
-   "score": 9.63,
+   "score": 9.7,
    "newer": null,
    "newer_checked": "2026-12-23",
    "deep": {
@@ -97048,9 +97187,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 371,
-    "downloads": 2967,
-    "trending": 332,
+    "likes": 430,
+    "downloads": 4769,
+    "trending": 363,
     "trend_rank": 26,
     "watched_org": true
    },
@@ -97226,7 +97365,7 @@
    "checks": [
     "Parametri attivi presi dalla dichiarazione del produttore, non dall'architettura."
    ],
-   "score": 8.81,
+   "score": 8.87,
    "newer": null,
    "newer_checked": "2026-12-24",
    "deep": {
@@ -97348,9 +97487,9 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 196,
-    "downloads": 1562,
-    "trending": 150,
+    "likes": 237,
+    "downloads": 2374,
+    "trending": 159,
     "trend_rank": 86
    },
    "links": {
@@ -97365,7 +97504,7 @@
    "checks": [
     "Numero di parametri non determinato: niente stima della VRAM."
    ],
-   "score": 6.07,
+   "score": 6.14,
    "newer": null,
    "newer_checked": "2026-12-24",
    "deep": {
@@ -97407,8 +97546,8 @@
    "arch": null,
    "weights_available": true,
    "signals": {
-    "likes": 16,
-    "downloads": 95,
+    "likes": 17,
+    "downloads": 159,
     "trending": null,
     "watched_org": true
    },
@@ -97533,7 +97672,7 @@
    "checks": [
     "config.json non leggibile (repo gated: servono le condizioni accettate e un HF_TOKEN): KV cache, contesto massimo e parametri attivi non stimabili."
    ],
-   "score": 7.61,
+   "score": 7.63,
    "newer": null,
    "newer_checked": "2026-12-24",
    "updated": "2026-12-24"
@@ -98030,9 +98169,9 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 279,
-    "downloads": 0,
-    "trending": 272,
+    "likes": 400,
+    "downloads": 1283,
+    "trending": 359,
     "watched_org": true
    },
    "links": {
@@ -98152,7 +98291,7 @@
    "first_seen": "2026-12-25",
    "mentions": [],
    "hf_checked": "2026-12-25",
-   "score": 6.7,
+   "score": 6.84,
    "newer": null,
    "newer_checked": "2026-12-25",
    "deep": {
@@ -98460,17 +98599,17 @@
    },
    "first_seen": "2026-12-26",
    "mentions": [],
+   "score": 6.5,
+   "newer": null,
+   "newer_checked": "2026-12-26",
+   "updated": "2026-12-26",
    "aa": {
     "intelligence": 44,
     "coding": null,
     "agentic": null,
     "variant": "Max",
     "slug": "moonshotai/kimi-k3.2-flash-20261221"
-   },
-   "score": 6.5,
-   "newer": null,
-   "newer_checked": "2026-12-26",
-   "updated": "2026-12-26"
+   }
   },
   "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": {
    "id": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
@@ -98509,8 +98648,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 13,
-    "downloads": 0,
+    "likes": 16,
+    "downloads": 288,
     "trending": null,
     "watched_org": true
    },
@@ -98635,7 +98774,7 @@
    "checks": [
     "MoE senza numero di parametri attivi: velocità stimata come modello denso."
    ],
-   "score": 7.53,
+   "score": 7.61,
    "newer": null,
    "newer_checked": "2026-12-26",
    "deep": {
@@ -98796,8 +98935,8 @@
    },
    "weights_available": true,
    "signals": {
-    "likes": 13,
-    "downloads": 20,
+    "likes": 14,
+    "downloads": 310,
     "trending": null,
     "watched_org": true
    },
@@ -98918,7 +99057,7 @@
    "first_seen": "2026-12-26",
    "mentions": [],
    "hf_checked": "2026-12-26",
-   "score": 5.53,
+   "score": 5.56,
    "newer": null,
    "newer_checked": "2026-12-26",
    "deep": {
@@ -99003,6 +99142,158 @@
     "by": "anthropic/claude-haiku-5.5"
    },
    "updated": "2026-12-26"
+  },
+  "ann:superintelligence1": {
+   "id": "ann:superintelligence1",
+   "name": "Superintelligence 1",
+   "org": "",
+   "kind": "announced",
+   "released": "2026-12-26",
+   "links": {
+    "announcement": "https://github.com/CyberTofue/Superintelligence-1"
+   },
+   "note": "Pesi ufficiali non ancora individuati su Hugging Face. Repository correlati (non del produttore o senza pesi, da verificare): plasmova/Superintelligence-1-GGUF.",
+   "first_seen": "2026-12-27",
+   "mentions": [
+    {
+     "item": "2dd5cb59a388",
+     "rel": 7,
+     "date": "2026-12-26",
+     "title": "Superintelligence 1: modello di reasoning frontier da 72,9M parametri SOTA",
+     "url": "https://github.com/CyberTofue/Superintelligence-1",
+     "source": "Hacker News"
+    }
+   ],
+   "score": 7.1,
+   "newer": null,
+   "newer_checked": "2026-12-27",
+   "deep": {
+    "tldr": "Superintelligence 1 è un modello decoder-only da 72.9M parametri (v1.1.0, 20B token di pretraining) presentato come SOTA sub-100M nel ragionamento matematico e scientifico, con architettura basata su Block AttnRes, GQA, FlexAttention e pipeline SFT + RL (SAPO/GRPO/DAPO). Il repository GitHub dichiara un confronto con modelli fino a 2.400x più grandi; è adatto soprattutto a ricerca su modelli piccoli, studio di architetture e sperimentazione di post-training, non a uso generalista di produzione.",
+    "features": [
+     "Architettura: 20 layer, d_model 512, 8Q/2KV GQA, Block AttnRes su 5 blocchi di profondità, Sandwich RMSNorm, SwiGLU, embedding tied, RoPE dual-base (10k/100k)",
+     "Contesto: 2048 token; attenzione ibrida sliding-window (1024) e globale ogni 4 layer, con FlexAttention e KV-cache nativa",
+     "Reasoning con livelli di effort controllabili via system prompt (none, low, medium, high) e blocchi",
+     "Pipeline di training: pretraining 20B token (curriculum 70/30), SFT su CoT concisa e chat multi-turn, RL con SAPO + Dr. GRPO + DAPO, polish KL-ancorato e secondo round RL (v1.1.0)",
+     "Ottimizzatore NorMuon con Polar Switch e Cautious Weight Decay, schedule 1-sqrt WSD, supporto DDP via torchrun",
+     "Export in Hugging Face e GGUF (F16, Q8_0, Q4_K_M); serving via vLLM con plugin dedicato",
+     "Licenza Apache-2.0"
+    ],
+    "benchmarks": [
+     {
+      "name": "GSM8K",
+      "score": "18.95% (23.58% con voting su…",
+      "vs": [
+       {
+        "model": "LLaMA-1 13B",
+        "score": "17.8%"
+       },
+       {
+        "model": "Gemma 1 2B",
+        "score": "17.7%"
+       },
+       {
+        "model": "GPT-3 175B",
+        "score": "15.6%"
+       }
+      ]
+     },
+     {
+      "name": "MATH-500",
+      "score": "4.00% (7.20% maj@8, 19.00%…",
+      "vs": [
+       {
+        "model": "Llama-2 13B",
+        "score": "3.9%"
+       },
+       {
+        "model": "LLaMA-1 13B",
+        "score": "3.9%"
+       },
+       {
+        "model": "GPT-3 175B",
+        "score": "5.2% (con voting su 8…"
+       }
+      ]
+     },
+     {
+      "name": "ARC-Challenge",
+      "score": "27.30%",
+      "vs": [
+       {
+        "model": "BLOOM 1.7B",
+        "score": "26.9%"
+       },
+       {
+        "model": "Pythia 1B",
+        "score": "26.5%"
+       }
+      ]
+     },
+     {
+      "name": "SciQ",
+      "score": "79.40%",
+      "vs": [
+       {
+        "model": "OPT-125M",
+        "score": "75.1%"
+       },
+       {
+        "model": "OPT-350M",
+        "score": "74.8%"
+       }
+      ]
+     },
+     {
+      "name": "ARC-Easy",
+      "score": "47.52%",
+      "vs": [
+       {
+        "model": "OPT-350M",
+        "score": "44.0%"
+       }
+      ]
+     },
+     {
+      "name": "WinoGrande",
+      "score": "50.91%",
+      "vs": [
+       {
+        "model": "BLOOM 560M",
+        "score": "50.4%"
+       }
+      ]
+     },
+     {
+      "name": "HellaSwag",
+      "score": "31.79%",
+      "vs": [
+       {
+        "model": "OPT-125M",
+        "score": "31.3%"
+       }
+      ]
+     },
+     {
+      "name": "PIQA",
+      "score": "58.71%",
+      "vs": [
+       {
+        "model": "Pythia 70M",
+        "score": "53.2%"
+       }
+      ]
+     }
+    ],
+    "params": "72.9M (dense)",
+    "context": "2048 token",
+    "availability": "Pesi su Hugging Face (plasmova/Superintelligence-1), repository di codice GitHub (CyberTofue/Superintelligence-1) con licenza Apache-2.0, GGUF su plasmova/Superintelligence-1-GGUF; nessun prezzo API dichiarato",
+    "local_tips": "Eseguibile su singola GPU con python main.py; serving con vLLM (trust-remote-code, bfloat16) tramite plugin dedicato; conversione GGUF con il branch superintelligence di llama.cpp; quantizzazioni ufficiali F16, Q8_0 e Q4_K_M; prompt di sistema 'Reasoning effort: medium' consigliato per llama-cli",
+    "hw_claims": "Nel testo non sono dichiarati requisiti di VRAM o RAM né velocità misurate; viene indicato solo l'uso di GPU CUDA per il training e DDP su 8 GPU come esempio (--nproc_per_node=8)",
+    "source": "https://github.com/CyberTofue/Superintelligence-1",
+    "date": "2026-12-27",
+    "by": "anthropic/claude-haiku-5.5"
+   },
+   "updated": "2026-12-27"
   }
  },
  "aliases": {
