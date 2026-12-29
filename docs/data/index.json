@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "headline": "Qwen4-35B-A3B a 160 tok/s su RTX 3060 e nuovi modelli per la 5090",
+   "n_items": 19,
+   "n_models": 5
+  },
+  {
    "date": "2026-12-28",
    "headline": "DT-OCR-1.0 sulla RTX 5090 e motori di inferenza locali in primo piano",
    "n_items": 17,
@@ -265,7 +271,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-28T14:32:12Z",
+ "updated": "2026-12-29T13:41:40Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -289,7 +295,11 @@
  },
  "status": {
   "sources": {
-   "rss:Hugging Face Blog": {
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:NVIDIA Developer": {
     "ok": true,
     "n": 0
    },
@@ -297,15 +307,11 @@
     "ok": true,
     "n": 0
    },
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   "rss:Hugging Face Blog": {
+    "ok": true,
+    "n": 0
    },
    "rss:Simon Willison": {
-    "ok": true,
-    "n": 3
-   },
-   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -313,11 +319,11 @@
     "ok": true,
     "n": 0
    },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 1
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
    },
-   "rss:NVIDIA Developer": {
+   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -325,21 +331,21 @@
     "ok": true,
     "n": 0
    },
-   "rss:Transformers releases": {
+   "hackernews": {
     "ok": true,
-    "n": 0
+    "n": 21
    },
    "rss:vLLM releases": {
     "ok": true,
     "n": 0
    },
-   "hackernews": {
+   "rss:Transformers releases": {
     "ok": true,
-    "n": 21
+    "n": 0
    },
    "github": {
     "ok": true,
-    "n": 100
+    "n": 101
    },
    "openrouter": {
     "ok": true,
@@ -363,11 +369,11 @@
    },
    "papers:hf": {
     "ok": true,
-    "n": 101
+    "n": 85
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 133
+    "n": 321
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -384,20 +390,20 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 17,
-   "cost_usd": 0.017,
+   "calls": 41,
+   "cost_usd": 0.0606,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 13,
-    "openrouter/anthropic/claude-haiku-5.5": 4
+    "openrouter/deepseek/deepseek-v4.1-flash": 36,
+    "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 122
+  "duration_s": 152
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-28T12:00:28.313Z",
+  "as_of": "2026-12-29T12:00:29.355Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
