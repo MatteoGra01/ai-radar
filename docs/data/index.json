@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "headline": "Marlin-4B a 115 tok/s, Kanti TTS su CPU e agenti che riscrivono i pesi",
+   "n_items": 18,
+   "n_models": 8
+  },
+  {
    "date": "2026-12-29",
    "headline": "Qwen4-35B-A3B a 160 tok/s su RTX 3060 e nuovi modelli per la 5090",
    "n_items": 19,
@@ -271,7 +277,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-29T13:41:40Z",
+ "updated": "2026-12-30T12:57:07Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -295,27 +301,19 @@
  },
  "status": {
   "sources": {
-   "rss:Google DeepMind": {
+   "rss:Simon Willison": {
     "ok": true,
-    "n": 0
+    "n": 4
    },
-   "rss:NVIDIA Developer": {
+   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
    "rss:Interconnects": {
     "ok": true,
-    "n": 0
+    "n": 1
    },
    "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
@@ -327,13 +325,21 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama releases": {
+   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Ollama releases": {
+    "ok": true,
+    "n": 2
+   },
    "hackernews": {
     "ok": true,
-    "n": 21
+    "n": 25
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -345,7 +351,7 @@
    },
    "github": {
     "ok": true,
-    "n": 101
+    "n": 95
    },
    "openrouter": {
     "ok": true,
@@ -365,15 +371,15 @@
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 295
+    "n": 289
    },
    "papers:hf": {
     "ok": true,
-    "n": 85
+    "n": 90
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 321
+    "n": 338
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -385,25 +391,25 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 9
+    "n": 11
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 41,
-   "cost_usd": 0.0606,
+   "calls": 43,
+   "cost_usd": 0.0546,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 36,
-    "openrouter/anthropic/claude-haiku-5.5": 5
+    "openrouter/deepseek/deepseek-v4.1-flash": 34,
+    "openrouter/anthropic/claude-haiku-5.5": 9
    },
    "log": []
   },
-  "duration_s": 152
+  "duration_s": 160
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-29T12:00:29.355Z",
+  "as_of": "2026-12-30T12:00:30.359Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
