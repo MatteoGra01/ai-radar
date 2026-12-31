@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "headline": "Demiurge: debugger MCP per l'interno di un modello, senza GPU",
+   "n_items": 3,
+   "n_models": 9
+  },
+  {
    "date": "2026-12-30",
    "headline": "Marlin-4B a 115 tok/s, Kanti TTS su CPU e agenti che riscrivono i pesi",
    "n_items": 18,
@@ -277,7 +283,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-30T12:57:07Z",
+ "updated": "2026-12-31T13:15:38Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -301,21 +307,13 @@
  },
  "status": {
   "sources": {
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 4
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 0
-   },
    "rss:Interconnects": {
     "ok": true,
-    "n": 1
-   },
-   "rss:Hugging Face Blog": {
-    "ok": true,
     "n": 0
+   },
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 1
    },
    "rss:r/LocalLLaMA": {
     "ok": false,
@@ -325,21 +323,29 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama Blog": {
+   "rss:Hugging Face Blog": {
     "ok": true,
     "n": 0
    },
-   "rss:NVIDIA Developer": {
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Ollama Blog": {
     "ok": true,
     "n": 0
    },
    "rss:Ollama releases": {
     "ok": true,
-    "n": 2
+    "n": 0
    },
    "hackernews": {
     "ok": true,
-    "n": 25
+    "n": 21
+   },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 0
    },
    "rss:vLLM releases": {
     "ok": true,
@@ -351,11 +357,11 @@
    },
    "github": {
     "ok": true,
-    "n": 95
+    "n": 98
    },
    "openrouter": {
     "ok": true,
-    "n": 491
+    "n": 488
    },
    "hf_trending": {
     "ok": true,
@@ -371,15 +377,15 @@
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 289
+    "n": 257
    },
    "papers:hf": {
     "ok": true,
-    "n": 90
+    "n": 141
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 338
+    "n": 351
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -391,25 +397,25 @@
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 11
+    "n": 5
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 43,
-   "cost_usd": 0.0546,
+   "calls": 42,
+   "cost_usd": 0.0591,
    "failures": 0,
    "models": {
     "openrouter/deepseek/deepseek-v4.1-flash": 34,
-    "openrouter/anthropic/claude-haiku-5.5": 9
+    "openrouter/anthropic/claude-haiku-5.5": 8
    },
    "log": []
   },
-  "duration_s": 160
+  "duration_s": 135
  },
  "new_model_days": 10,
  "benchmarks_meta": {
-  "as_of": "2026-12-30T12:00:30.359Z",
+  "as_of": "2026-12-31T12:00:27.667Z",
   "version": "v1",
   "source": "artificial-analysis",
   "source_url": "https://artificialanalysis.ai",
