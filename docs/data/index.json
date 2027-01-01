@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "headline": "River-1-Base, Kimi 3.2 Flash e Grok 5: le novità di oggi per la tua RTX 5090",
+   "n_items": 23,
+   "n_models": 10
+  },
+  {
    "date": "2026-12-31",
    "headline": "Demiurge: debugger MCP per l'interno di un modello, senza GPU",
    "n_items": 3,
@@ -283,7 +289,7 @@
    "n_models": 57
   }
  ],
- "updated": "2026-12-31T13:15:38Z",
+ "updated": "2027-01-01T13:46:52Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -307,27 +313,7 @@
  },
  "status": {
   "sources": {
-   "rss:Interconnects": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 1
-   },
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 0
-   },
    "rss:Hugging Face Blog": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
@@ -337,13 +323,25 @@
    },
    "rss:Ollama releases": {
     "ok": true,
+    "n": 2
+   },
+   "rss:OpenAI News": {
+    "ok": true,
     "n": 0
    },
-   "hackernews": {
+   "rss:Simon Willison": {
     "ok": true,
-    "n": 21
+    "n": 3
    },
-   "rss:NVIDIA Developer": {
+   "rss:Interconnects": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
+   "rss:Google DeepMind": {
     "ok": true,
     "n": 0
    },
@@ -351,17 +349,25 @@
     "ok": true,
     "n": 0
    },
+   "rss:NVIDIA Developer": {
+    "ok": true,
+    "n": 0
+   },
    "rss:Transformers releases": {
     "ok": true,
     "n": 0
    },
+   "hackernews": {
+    "ok": true,
+    "n": 27
+   },
    "github": {
     "ok": true,
-    "n": 98
+    "n": 94
    },
    "openrouter": {
     "ok": true,
-    "n": 488
+    "n": 489
    },
    "hf_trending": {
     "ok": true,
@@ -377,15 +383,15 @@
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 257
+    "n": 223
    },
    "papers:hf": {
     "ok": true,
-    "n": 141
+    "n": 163
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 351
+    "n": 354
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -402,16 +408,16 @@
   },
   "llm": {
    "enabled": true,
-   "calls": 42,
-   "cost_usd": 0.0591,
+   "calls": 41,
+   "cost_usd": 0.0587,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 34,
+    "openrouter/deepseek/deepseek-v4.1-flash": 33,
     "openrouter/anthropic/claude-haiku-5.5": 8
    },
    "log": []
   },
-  "duration_s": 135
+  "duration_s": 121
  },
  "new_model_days": 10,
  "benchmarks_meta": {
