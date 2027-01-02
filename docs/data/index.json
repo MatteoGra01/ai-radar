@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "headline": "Neo-Lite-Base gira sulla RTX 5090 con offload; Anthropic ammette fuga di dati utente",
+   "n_items": 18,
+   "n_models": 4
+  },
+  {
    "date": "2027-01-01",
    "headline": "River-1-Base, Kimi 3.2 Flash e Grok 5: le novità di oggi per la tua RTX 5090",
    "n_items": 23,
@@ -289,7 +295,7 @@
    "n_models": 57
   }
  ],
- "updated": "2027-01-01T13:46:52Z",
+ "updated": "2027-01-02T12:23:58Z",
  "hardware": {
   "gpu_name": "RTX 5090",
   "vram_gb": 32,
@@ -313,7 +319,23 @@
  },
  "status": {
   "sources": {
+   "rss:Simon Willison": {
+    "ok": true,
+    "n": 2
+   },
+   "rss:r/LocalLLaMA": {
+    "ok": false,
+    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
+   },
    "rss:Hugging Face Blog": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:Google DeepMind": {
+    "ok": true,
+    "n": 0
+   },
+   "rss:OpenAI News": {
     "ok": true,
     "n": 0
    },
@@ -321,31 +343,7 @@
     "ok": true,
     "n": 0
    },
-   "rss:Ollama releases": {
-    "ok": true,
-    "n": 2
-   },
-   "rss:OpenAI News": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:Simon Willison": {
-    "ok": true,
-    "n": 3
-   },
    "rss:Interconnects": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:r/LocalLLaMA": {
-    "ok": false,
-    "error": "HTTP 404 su https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-   },
-   "rss:Google DeepMind": {
-    "ok": true,
-    "n": 0
-   },
-   "rss:vLLM releases": {
     "ok": true,
     "n": 0
    },
@@ -353,21 +351,29 @@
     "ok": true,
     "n": 0
    },
+   "hackernews": {
+    "ok": true,
+    "n": 18
+   },
+   "rss:Ollama releases": {
+    "ok": true,
+    "n": 1
+   },
+   "rss:vLLM releases": {
+    "ok": true,
+    "n": 0
+   },
    "rss:Transformers releases": {
     "ok": true,
     "n": 0
    },
-   "hackernews": {
-    "ok": true,
-    "n": 27
-   },
    "github": {
     "ok": true,
-    "n": 94
+    "n": 57
    },
    "openrouter": {
     "ok": true,
-    "n": 489
+    "n": 491
    },
    "hf_trending": {
     "ok": true,
@@ -383,15 +389,15 @@
    },
    "benchmarks:openrouter": {
     "ok": true,
-    "n": 223
+    "n": 218
    },
    "papers:hf": {
     "ok": true,
-    "n": 163
+    "n": 150
    },
    "papers:arxiv": {
     "ok": true,
-    "n": 354
+    "n": 347
    },
    "papers:Alignment Forum": {
     "ok": true,
@@ -399,25 +405,25 @@
    },
    "embeddings:mteb": {
     "ok": true,
-    "n": 543
+    "n": 542
    },
    "embeddings:hf": {
     "ok": true,
-    "n": 5
+    "n": 4
    }
   },
   "llm": {
    "enabled": true,
-   "calls": 41,
-   "cost_usd": 0.0587,
+   "calls": 18,
+   "cost_usd": 0.0221,
    "failures": 0,
    "models": {
-    "openrouter/deepseek/deepseek-v4.1-flash": 33,
-    "openrouter/anthropic/claude-haiku-5.5": 8
+    "openrouter/deepseek/deepseek-v4.1-flash": 13,
+    "openrouter/anthropic/claude-haiku-5.5": 5
    },
    "log": []
   },
-  "duration_s": 121
+  "duration_s": 112
  },
  "new_model_days": 10,
  "benchmarks_meta": {
